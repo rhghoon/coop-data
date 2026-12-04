@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 1 * * *"    # UTC 01:00 = 한국시간 오전 10시 (GitHub 사정으로 수십 분 늦을 수 있음)
   workflow_dispatch:        # Actions 탭에서 수동 실행 버튼
+  push:                     # 수집 스크립트를 고쳐 push 하면 바로 갱신 (봇 커밋은 games.json 만 바꿔서 반복 안 됨)
+    paths:
+      - scripts/fetch_coop_games.py
 
 permissions:
   contents: write           # games.json 커밋·푸시 권한

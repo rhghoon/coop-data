@@ -43,6 +43,13 @@ GENRE_KO = {
     "29": "대규모 멀티플레이어", "37": "무료", "70": "앞서 해보기",
 }
 
+# Steam 태그 ID → 한국어 이름. Steam 장르에 없는 분류(공포 등)를 태그 검색으로 보충
+# ID 확인: store.steampowered.com/tagdata/populartags/english (2026-12-05 검색 결과로 검증)
+TAG_KO = {
+    1667: "공포", 1662: "생존", 1664: "퍼즐", 1774: "슈팅", 1695: "오픈월드",
+    7108: "파티", 7178: "파티",   # Party + Party Game 둘 다 '파티'
+}
+
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun",
      "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
@@ -73,11 +80,11 @@ def http_get_json(url, params, retries=4):
 
 
 # ───────────────────────── 1) 게임 ID 수집 ─────────────────────────
-def fetch_upcoming_coop_ids(max_count):
-    """Steam 검색 결과에서 '출시 예정 + 온라인 협동' 게임 ID 목록을 인기순으로 가져옴"""
+def fetch_upcoming_coop_ids(max_count, tag=None):
+    """Steam 검색 결과에서 '출시 예정 + 온라인 협동' 게임 ID 목록을 인기순으로 가져옴 (tag: 태그 ID로 좁히기)"""
     ids, start, page_size = [], 0, 100
     while len(ids) < max_count:
-        data = http_get_json(SEARCH_URL, {
+        params = {
             "query": "",
             "start": start,
             "count": page_size,
@@ -88,7 +95,10 @@ def fetch_upcoming_coop_ids(max_count):
             "ndl": 1,
             "cc": "KR",
             "l": "english",
-        })
+        }
+        if tag:
+            params["tags"] = tag
+        data = http_get_json(SEARCH_URL, params)
         if not data or not data.get("results_html"):
             break
         # 검색 결과 HTML 안의 data-ds-appid="12345" 부분만 뽑음 (번들 등 쉼표 포함 값은 제외)
@@ -215,6 +225,14 @@ def parse_korean(supported_languages):
     return {"supported": True, "full_audio": full_audio}
 
 
+def parse_price(data):
+    """가격 문자열 (한국 스토어 기준). 무료 → '무료', 아직 없음 → None"""
+    if data.get("is_free"):
+        return "무료"
+    po = data.get("price_overview") or {}
+    return po.get("final_formatted") or None
+
+
 def build_game(appid, data, manual):
     """appdetails 응답을 앱에서 쓰기 좋은 형태로 정리"""
     release = data.get("release_date") or {}
@@ -238,6 +256,7 @@ def build_game(appid, data, manual):
         "release_precision": rel["precision"],   # day / month / quarter / season / year / unknown
         "release_label_ko": rel["label_ko"],     # 화면 표시용
         "genres_ko": [GENRE_KO.get(str(g.get("id")), g.get("description", "")) for g in genres],
+        "price": parse_price(data),              # 예: '₩ 22,000', 없으면 null
         "korean": parse_korean(data.get("supported_languages", "")),
         "players": players,
         "short_description": strip_html(data.get("short_description", "")),
@@ -304,16 +323,19 @@ def main():
     for i, appid in enumerate(ids, start=1):
         last = fetched_at.get(appid)
         fresh = last and now - datetime.fromisoformat(last) < timedelta(days=CACHE_DAYS)
+        # price 필드 추가 전 캐시는 한도와 상관없이 한 번 다시 조회
+        # shortcut: 1회성 전체 재조회(약 10분), price 없는 캐시가 사라지면 이 줄 삭제 가능
+        outdated = appid in cache and "price" not in cache[appid]
 
         # 최근에 받은 정보가 있거나 호출 한도를 넘었으면 캐시 사용
-        if appid in cache and (fresh or calls >= args.max_details):
+        if appid in cache and not outdated and (fresh or calls >= args.max_details):
             game = cache[appid]
             if appid in manual:  # 직접 입력 인원은 항상 최신 값 반영
                 game["players"] = {**manual[appid], "source": "manual"}
             games.append(game)
             new_fetched[appid] = last
             continue
-        if calls >= args.max_details:
+        if calls >= args.max_details and not outdated:
             continue  # 한도 초과 + 캐시 없음 → 다음 실행 때 조회
 
         calls += 1
@@ -325,6 +347,15 @@ def main():
             print(f"  [{i}/{len(ids)}] O {data.get('name')}")
         else:
             print(f"  [{i}/{len(ids)}] - {appid} 제외(조건 불일치/조회 실패)")
+
+    print("3) 태그별 검색 → tags_ko")
+    tags_by_id = {}
+    for tag_id, ko in TAG_KO.items():
+        for appid in fetch_upcoming_coop_ids(2000, tag=tag_id):
+            tags_by_id.setdefault(appid, set()).add(ko)
+        time.sleep(1.0)
+    for g in games:
+        g["tags_ko"] = sorted(tags_by_id.get(str(g["appid"]), set()))
 
     # 이미 출시돼 사라진 게임은 자동으로 빠짐 (검색 결과에 없으므로)
     games.sort(key=sort_key)
@@ -338,7 +369,7 @@ def main():
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"3) 저장 완료: {OUTPUT_PATH} ({len(games)}개, 이번 상세 조회 {calls}회)")
+    print(f"4) 저장 완료: {OUTPUT_PATH} ({len(games)}개, 이번 상세 조회 {calls}회)")
 
 
 if __name__ == "__main__":
