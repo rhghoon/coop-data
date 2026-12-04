@@ -2,7 +2,7 @@ name: 협동게임 데이터 갱신
 
 on:
   schedule:
-    - cron: "0 19 * * *"   # UTC 19:00 = 한국시간 새벽 4시 (GitHub 사정으로 수십 분 늦을 수 있음)
+    - cron: "0 1 * * *"    # UTC 01:00 = 한국시간 오전 10시 (GitHub 사정으로 수십 분 늦을 수 있음)
   workflow_dispatch:        # Actions 탭에서 수동 실행 버튼
 
 permissions:
@@ -18,9 +18,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 외부 라이브러리 없이 파이썬 기본 기능만 쓰므로 설치 단계 없음
+      # 알림 비교용으로 갱신 전 데이터를 따로 복사
+      - name: 이전 데이터 보관
+        run: cp docs/games.json /tmp/old_games.json
+
+      # 데이터 수집은 파이썬 기본 기능만 사용
       - name: 스크립트 실행
         run: python3 scripts/fetch_coop_games.py
+
+      # 알림 전송에만 필요한 라이브러리 (서비스 계정 인증)
+      - name: 알림 라이브러리 설치
+        run: pip install google-auth requests
+
+      # 실패하면 아래 커밋 단계가 실행 안 됨 → 다음 실행 때 같은 비교로 재시도
+      - name: 찜 알림 보내기
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python3 scripts/notify.py --old /tmp/old_games.json --new docs/games.json
 
       # games.json 이 바뀐 경우에만 커밋
       - name: 변경 시 커밋
