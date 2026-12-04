@@ -1,0 +1,14 @@
+{
+  "_설명": "Steam appid: {min, max}. 자동 추출이 틀리거나 없는 인기 게임만 직접 입력. 이 줄처럼 _로 시작하는 키는 무시됨",
+  "_예시_appid": { "min": 2, "max": 4 },
+  "_1340720": "State of Decay 3 - 'online multiplayer mode with up to four people' + 싱글 지원 (2026-12-04 확인)",
+  "1340720": { "min": 1, "max": 4 },
+  "_4095380": "Soulframe - 'form parties of up to four' + 'solo or with friends' (2026-12-04 확인)",
+  "4095380": { "min": 1, "max": 4 },
+  "_1846700": "Witchbrook - 'up to 4 players', Single-player 카테고리 있음 → 자동값 2~4 수정 (2026-12-04 확인)",
+  "1846700": { "min": 1, "max": 4 },
+  "_3337850": "KYORA - 'up to 8-player online co-op', Single-player 카테고리 있음 → 자동값 2~8 수정 (2026-12-04 확인)",
+  "3337850": { "min": 1, "max": 8 },
+  "_1685960": "Operation Lovecraft - 샌드박스 'up to 10 players', Single-player 카테고리 있음 → 자동값 2~10 수정 (2026-12-04 확인)",
+  "1685960": { "min": 1, "max": 10 }
+}

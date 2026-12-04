@@ -1,0 +1,36 @@
+name: 협동게임 데이터 갱신
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # UTC 19:00 = 한국시간 새벽 4시 (GitHub 사정으로 수십 분 늦을 수 있음)
+  workflow_dispatch:        # Actions 탭에서 수동 실행 버튼
+
+permissions:
+  contents: write           # games.json 커밋·푸시 권한
+
+concurrency:
+  group: update-games       # 동시에 두 번 돌아서 커밋 충돌 나는 것 방지
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # 외부 라이브러리 없이 파이썬 기본 기능만 쓰므로 설치 단계 없음
+      - name: 스크립트 실행
+        run: python3 scripts/fetch_coop_games.py
+
+      # games.json 이 바뀐 경우에만 커밋
+      - name: 변경 시 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/games.json
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "데이터 갱신: $(date -u +%Y-%m-%d)"
+            git push
+          fi

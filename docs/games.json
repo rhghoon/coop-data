@@ -1,0 +1,5034 @@
+{
+ "updated_at": "2026-12-04T01:14:38.385798+00:00",
+ "source": "Steam Store (Valve와 무관한 비공식 앱)",
+ "count": 171,
+ "games": [
+  {
+   "appid": 2512880,
+   "name": "CrisisX",
+   "release_raw": "2026",
+   "release_date": "2026-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2026년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "시뮬레이션",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Immerse yourself into a realistic open world experience and find your way out in the ruins of a dying world. Survive the threats from the Infected, the living and most importantly, the wilderness. Fight or cooperate with others, and establish your territory. Build your own new post-apocalyptic world",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512880/1a3bbd1408093fb8180d736b6d93dea354eaeb7e/header.jpg?t=1795684515",
+   "developers": [
+    "Hero Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2512880/"
+  },
+  {
+   "appid": 4534960,
+   "name": "Dear Passengers",
+   "release_raw": "2026",
+   "release_date": "2026-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2026년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Play in co-op as the crew of the world’s worst airline. Your plane is falling apart, your cargo is illegal, and passenger safety barely makes the list.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/7ddef53346afe3e3d4d479dbed740cdb38cfe09a/header.jpg?t=1787132605",
+   "developers": [
+    "FLEXUS"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4534960/"
+  },
+  {
+   "appid": 4182190,
+   "name": "Too Deep To Quit",
+   "release_raw": "2026",
+   "release_date": "2026-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2026년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Grab your gear and your friends for a hilarious, golden-age co-op adventure! Dive into cursed temples, hunt for the ultimate treasure, and work together to stay alive. Beware of everything and everyone... after all, only the survivors get to split the gold!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182190/5afabc0bdcc2efd0c69d745c291349460c1cffd2/header.jpg?t=1791531119",
+   "developers": [
+    "Demon Max"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4182190/"
+  },
+  {
+   "appid": 2402470,
+   "name": "World of Anterra",
+   "release_raw": "2026",
+   "release_date": "2026-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2026년",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The prophecy foretold your coming, Traveller, but are you here to save Anterra or yourself? Explore an expansive living world, with thriving towns, wild animals, and monster filled dungeons. Discover secrets, lore and mysteries, and uncover the truth about the Eye to become Anterra's Champion.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402470/484806ff256a577a6a33001be44f14c7c958296d/header.jpg?t=1793381322",
+   "developers": [
+    "81monkeys"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2402470/"
+  },
+  {
+   "appid": 3918200,
+   "name": "港警成雙：來自城寨 Dual Fire Walled City",
+   "release_raw": "2026",
+   "release_date": "2026-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2026년",
+   "genres_ko": [
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 2,
+    "source": "auto"
+   },
+   "short_description": "Dual Fire Walled City is a story-driven co-op game for two players. Featuring close friends who grew up together in the Kowloon Walled City, only to be pulled onto vastly different life paths by a twist of fate. Get ready to immerse yourself in a classic Hong Kong-style movie.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3918200/8df2cfb2a4e8c32acc379989e952290c986c0323/header.jpg?t=1790485893",
+   "developers": [
+    "Team DF"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3918200/"
+  },
+  {
+   "appid": 4504970,
+   "name": "AetherCycle",
+   "release_raw": "4 Dec, 2026",
+   "release_date": "2026-12-04",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 4일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "AetherCycle is a first-person action RPG featuring fast-paced combat, character leveling, abilities, and loot-driven gear progression. Explore a vast world, conquer dungeons, and grow stronger solo or in co-op as the Cycle affects the world.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4504970/19f9d20d529582ed0fd4a02fff8d879e609754ce/header.jpg?t=1796292587",
+   "developers": [
+    "DEEP INTERACTIVE"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4504970/"
+  },
+  {
+   "appid": 5275590,
+   "name": "Dirt Town",
+   "release_raw": "4 Dec, 2026",
+   "release_date": "2026-12-04",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 4일",
+   "genres_ko": [
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1795776228",
+   "developers": [
+    "Skyturns"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5275590/"
+  },
+  {
+   "appid": 4139890,
+   "name": "TROLLHEIM: GNOMES",
+   "release_raw": "7 Dec, 2026",
+   "release_date": "2026-12-07",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 7일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 8,
+    "source": "auto"
+   },
+   "short_description": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b2d1931789c4fed61af14e376a6d7204248d01d6/header.jpg?t=1796336842",
+   "developers": [
+    "Trollheim ",
+    "Off-leash Interactive "
+   ],
+   "steam_url": "https://store.steampowered.com/app/4139890/"
+  },
+  {
+   "appid": 3734220,
+   "name": "Guns of Eschaton",
+   "release_raw": "8 Dec, 2026",
+   "release_date": "2026-12-08",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 8일",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "This soulslike FPS pulls you into an apocalyptic Western by the legendary Viktor Antonov: a land of dust, blood, and horror. Study your enemies, count your bullets, forge your own style with gunpowder and prayers. Solo or in co-op—go West, gunslinger, go West and die with the country!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796048823",
+   "developers": [
+    "Eschatology Entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3734220/"
+  },
+  {
+   "appid": 4824220,
+   "name": "Meltdown Crew",
+   "release_raw": "10 Dec, 2026",
+   "release_date": "2026-12-10",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 10일",
+   "genres_ko": [
+    "액션",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 6,
+    "source": "auto"
+   },
+   "short_description": "Run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. Fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1795518602",
+   "developers": [
+    "Meltdown Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4824220/"
+  },
+  {
+   "appid": 4452700,
+   "name": "STAGE TOUR",
+   "release_raw": "10 Dec, 2026",
+   "release_date": "2026-12-10",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 10일",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Build your band, hit the stage, and go on tour in Stage Tour, the next evolution of music rhythm games. Rock over 90 officially licensed tracks, unlock over 180 authentic Gibson®, Epiphone® and Kramer® guitars, and experience five game modes, including the all-new roguelite Tour Mode.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1795002091",
+   "developers": [
+    "RedOctane Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4452700/"
+  },
+  {
+   "appid": 5246700,
+   "name": "Defilade",
+   "release_raw": "15 Dec, 2026",
+   "release_date": "2026-12-15",
+   "release_precision": "day",
+   "release_label_ko": "2026년 12월 15일",
+   "genres_ko": [
+    "전략",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1795706388",
+   "developers": [
+    "RBGames"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "appid": 2692660,
+   "name": "Car Mechanic Simulator 2027",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "캐주얼",
+    "레이싱",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Build, repair, and grow your automotive empire — now also in co-op mode! Run a workshop together, fix cars, and expand your collection. Hundreds of configurations, thousands of parts, and full customization await!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692660/5b62cc8effdd7f4ca34a5a60fae8fc807ffeea9c/header.jpg?t=1794912141",
+   "developers": [
+    "Red Dot Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2692660/"
+  },
+  {
+   "appid": 3086590,
+   "name": "Gods, Death & Reapers",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "액션",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "An innovative ExtrAction RPG set in an afterlife where mythology is real and the gods are dead. Fight through PvPvE, PvE, or as a party to claim valuable loot and bring balance to the shattered realms.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/bf7fdf0fadfd0669380c0b00aad9184d14092419/header.jpg?t=1790343810",
+   "developers": [
+    "WOLCEN Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3086590/"
+  },
+  {
+   "appid": 4440650,
+   "name": "KAGE",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Anime MEGABONK with friends. Unleash anime-style techniques — shout them to activate their true power! Fight hordes of enemies, hunt massive bosses, gather rare loot, and craft insane builds in a fast co-op action game for up to 4 players. Upgrade your village. Become a legend 👹",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4440650/ccd1d5099ef97726e30dd5cbca6c2fb8d9713a17/header.jpg?t=1788710105",
+   "developers": [
+    "Polnoch"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4440650/"
+  },
+  {
+   "appid": 2988120,
+   "name": "Never Be Alone",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Never Be Alone is an open-world zombie survival game for solo play and seamless co-op. Explore a world reclaimed by nature, protect a fragile safezone, and uncover the truth behind your forgotten past 10 years after the outbreak.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988120/f3b6f052317d0b898424877318892499de559319/header.jpg?t=1795814971",
+   "developers": [
+    "Jonas Jensen",
+    "Wes Larkin"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2988120/"
+  },
+  {
+   "appid": 4311530,
+   "name": "Very Safe Dino Park 🦖",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "액션",
+    "시뮬레이션",
+    "전략",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "A chaotic 1 to 4 player dinosaur park sim where feeding the dinos, cleaning the mess, and surviving the chaos are all part of the job.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4311530/6b6790234154984d56694e3c22c9f2ba7b96e6ea/header.jpg?t=1796319310",
+   "developers": [
+    "Panic Stations"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4311530/"
+  },
+  {
+   "appid": 4258290,
+   "name": "We Are So Cooked",
+   "release_raw": "Q1 2027",
+   "release_date": "2027-01-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 1분기",
+   "genres_ko": [
+    "캐주얼",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "You and your friends are in trouble. Big trouble. You’ve accidentally killed someone, and now you have to get rid of the evidence. \"We Are So Cooked\" is a 1-4 player co-op physics-stealth game where the objective is simple: Get the body to the exit. The execution? That’s the hard part.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258290/87d5a0927985c5163d4625e40137060b5de45c11/header.jpg?t=1792393986",
+   "developers": [
+    "Dwarven Brothers"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4258290/"
+  },
+  {
+   "appid": 2179480,
+   "name": "Ardem",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 64,
+    "source": "auto"
+   },
+   "short_description": "The zombies ended the world. You're going to switch it back on. Ardem is an open-world zombie survival game in an immersive handcrafted world. Restore electricity, rebuild vehicles, construct your base, and permanently reshape the world. Solo, co-op, or on up-to-64-player PvE, PvP, and RP servers.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179480/0e2b44486fcdf7b285c249bd919b31c22752360a/header.jpg?t=1790606760",
+   "developers": [
+    "Techtive Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2179480/"
+  },
+  {
+   "appid": 1586260,
+   "name": "BLACKFROST: The Long Dark 2",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "시뮬레이션",
+    "전략",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A year after the Aurora’s appearance & the world went dark, the people of Harmont & its vast wild environs struggle to survive the Quiet Apocalypse. Survive alone or with others against a host of new hazards & a fresh new survival sandbox from a pioneer of the genre. Live together. Die alone.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1784314335",
+   "developers": [
+    "Hinterland Studio Inc."
+   ],
+   "steam_url": "https://store.steampowered.com/app/1586260/"
+  },
+  {
+   "appid": 3606970,
+   "name": "Brass Rain",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "시뮬레이션",
+    "전략",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Join your friends and fight through defining battles of World War II in BRASS RAIN, a co-op combined arms combat game built around infantry, tanks, and heroic last stands. Inspired by real events, each mission recreates a unique historical battle with its own objectives, and unforgettable stories.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606970/1d6c6cb824ca45389fbb82e2de1a710a22fb9221/header.jpg?t=1788935227",
+   "developers": [
+    "Yarnhub Animation Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3606970/"
+  },
+  {
+   "appid": 3765640,
+   "name": "Car For Sale Together",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "인디",
+    "레이싱",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Car For Sale Together is a co-op car trading simulation where you and your friends build a dealership from scratch. Explore the town, find cars, negotiate deals, complete side activities, uncover mysteries, and grow your shared business together.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3765640/52675ffc9aeaace25724b844a50a2834c5371086/header.jpg?t=1796129206",
+   "developers": [
+    "Red Core Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3765640/"
+  },
+  {
+   "appid": 2231020,
+   "name": "Chronicles: Medieval",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "RPG",
+    "전략",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Step into a vast, dynamic medieval sandbox set in the age of the Hundred Years' War. Explore a brutal but beautiful, historically grounded Europe, command armies in massive battles, leave a mark the chroniclers can't ignore as you make your name one fight at a time. What story will you write?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231020/322a3e5e98ce955972508f8ae5a6eb569ee40742/header.jpg?t=1791486435",
+   "developers": [
+    "Raw Power Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2231020/"
+  },
+  {
+   "appid": 3647010,
+   "name": "DRUG Schedule",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "전략",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Build your empire! Cook and make illegal drugs, expand your cartel, and outsmart rivals and law enforcement. Play solo or team up in co-op to dominate the underworld! Your empire, your rules. Rise to power! Don't get high on your own dope!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647010/f2ecbf0f6fcc33dc3f04464eae8f15804d50781a/header.jpg?t=1793874722",
+   "developers": [
+    "CrimsonRoute Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3647010/"
+  },
+  {
+   "appid": 3582810,
+   "name": "Dandelion Void",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Survive the jungle-choked halls of a derelict arkship adrift between the stars. Establish a refuge and forage resources from the skeletal remains of your ancestors. Explore solo or with your friends. Fashion what weapons you can, for the jungle is alive and hostile…",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3582810/ad34c6c015bc128d9cbe8e1edbe08826a98e2ce8/header.jpg?t=1791478174",
+   "developers": [
+    "Manzanita Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3582810/"
+  },
+  {
+   "appid": 4393700,
+   "name": "Elderfeast",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Hunt. Carve. Cook. Elderfeast is a co-op action game where the monsters are the menu. Hunt Lovecraftian horrors across the galaxy and slice them apart for ingredients to make your next meal. The better you cook, the stronger you become, but there's always something more terrifying to hunt next.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393700/9b747f52d4703b6d288dc86622cdb5dd8130cffe/header.jpg?t=1794842219",
+   "developers": [
+    "Lurker Entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4393700/"
+  },
+  {
+   "appid": 2437390,
+   "name": "Enginefall",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Session based survival where players upgrade and live aboard their own personal trains. Team up with friends, make new ones or go solo. Board colossal Titan Trains to fight, build, craft, gather and steal much needed resources. Fortify and stock your personal train fortress. Will you survive?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437390/908cf21a5f3bec81694fcd8ac3c4e2c6f335e94e/header.jpg?t=1792582365",
+   "developers": [
+    "Red Rover Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2437390/"
+  },
+  {
+   "appid": 1670650,
+   "name": "Espiocracy",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Espiocracy is an espionage grand strategy game where you lead the intelligence agency of one of 74 playable countries. Rewrite history from the shadows as you influence ideologies, stage coups, and wage proxy wars. Subterfuge takes center stage as you establish a new world order.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670650/header.jpg?t=1796334364",
+   "developers": [
+    "Ex Vivo Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1670650/"
+  },
+  {
+   "appid": 1891280,
+   "name": "Everbloom",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Everbloom is a cute and cozy social farming sim set in a world of whimsy - grow buckets of popcorn right on the plant and make chocolate milk by feeding your cows candy bars. Grow, care, build, decorate, and explore the world of Everbloom solo or with your friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891280/e4c9dbb41de275cf368ec8fec98ca4b66a7f00b4/header.jpg?t=1796170220",
+   "developers": [
+    "Torbie"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1891280/"
+  },
+  {
+   "appid": 3092530,
+   "name": "Fate Trigger",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Fate Trigger is a 3D Anime-style, hero-based tactical shooter powered by UE5, available across multiple platforms. Dive into a dynamic world of floating islands, become a sharpshooter with extraordinary special skills, and engage in thrilling, spectacular life-or-death showdowns!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092530/800ad99c0ebf32fefccf1d55a248c958116333c0/header.jpg?t=1796115158",
+   "developers": [
+    "Saroasis Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3092530/"
+  },
+  {
+   "appid": 3209660,
+   "name": "Golf With Your Friends 2",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "스포츠"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 12,
+    "source": "auto"
+   },
+   "short_description": "Golf With Your Friends is back, and this time it means fore. Up to 12 players, Chaos Mode, a new level editor, and enough questionable shots to end any friendship.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3209660/28f25b80ca8674d4d581ef95002551d7a1a25d05/header.jpg?t=1793794670",
+   "developers": [
+    "Radical Forge",
+    "Team17"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3209660/"
+  },
+  {
+   "appid": 4910490,
+   "name": "Ignite the Depths",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Ignite the Depths is an atmospheric dark-fantasy PvE dungeon crawler set within a sprawling, hand-crafted labyrinth. Descend into the darkness alone or unite with up to 4 players in a co-op adventure. Will you conquer the Abyss?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910490/75cd79326152c5a254e1b966b7629568cdf27198/header.jpg?t=1793921683",
+   "developers": [
+    "SK Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4910490/"
+  },
+  {
+   "appid": 2024600,
+   "name": "Into The Unwell",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 3,
+    "source": "auto"
+   },
+   "short_description": "Whack-and-slash your inner demons in this third-person roguelite, set in a rubber hose fuelled fever dream! Play 1-3 players as one of several flawed and heavily medicated misfits.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/d08b7b6166af9867fb65aae0b06794fc6e2e78b6/header.jpg?t=1791189403",
+   "developers": [
+    "She Was Such A Good Horse"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2024600/"
+  },
+  {
+   "appid": 2708040,
+   "name": "Keelblade",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 6,
+    "source": "auto"
+   },
+   "short_description": "Sail across a fantasy world in your own pirate ship. Master souls-like combat and powerful magic to hunt deadly bosses. Discover new islands and loot them for hidden treasures to craft upgrades for both you and your ship. (1-6 Players)",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708040/5f1e67ebf6916b7d48c70f365e2339363012766f/header.jpg?t=1792504857",
+   "developers": [
+    "Digital Confectioners"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2708040/"
+  },
+  {
+   "appid": 4713940,
+   "name": "Monster Fantasy",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Hunt giant monsters and build a beautiful home! Monster Fantasy is an action RPG with cozy life-sim elements. As an amnesiac hero, explore Eldoras, battle monsters with companions, befriend villagers, and enjoy fishing, cooking, gathering, and crafting.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4713940/3ec6635b9b7bb0006de8e51fbe8784e5b994932b/header.jpg?t=1793677470",
+   "developers": [
+    "Jotoyo"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4713940/"
+  },
+  {
+   "appid": 3199500,
+   "name": "My Time at Evershine",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Be the Governor of a brand-new settlement on the fringes of the Free Cities, facing the almighty Duvos Empire. Recruit settlers, build infrastructure, tame the wilds, and lead your people to become a new cornerstone for the Alliance in this adventure-packed simulation RPG!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199500/d8e705dee0c7ebbef511320617299d1f3b5dc9b6/header.jpg?t=1794379490",
+   "developers": [
+    "Pathea Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3199500/"
+  },
+  {
+   "appid": 3079190,
+   "name": "PACS - Post Apocalypse Courier Service",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "1-4 players in the postiepocalypse! Drive across treacherous environments, customize your delivery vehicles, and secure 5 star reviews for corporate by supplying the apocalyptic miracle of a package delivered on time.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079190/d70472700ba2c1e6bcd6f54697581f15657ee49b/header.jpg?t=1796147068",
+   "developers": [
+    "Studio 316"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3079190/"
+  },
+  {
+   "appid": 2400840,
+   "name": "Phantom Line",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Join the paranormal SWAT. PHANTOM LINE is a co-op (1-4) shooter set in the post-nuclear European continent. Your mission is to search and contain paranormal events and activities (anomalies) hidden from the public eye, in an open world map full of dynamic events.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400840/0dcdba65f925524136c3b4f01c14e71e470685cd/header.jpg?t=1794930391",
+   "developers": [
+    "Antistatic Studios Inc"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2400840/"
+  },
+  {
+   "appid": 2340970,
+   "name": "Railborn",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "어드벤처",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Railborn is a survival game where you build your train piece by piece. Navigate a world entangled by branching tracks. Find rare plants to cultivate on your farms. Upgrade your train - manage its power systems, direct resource flow, and distribute water. Designed for 1 to 4 players.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340970/93fac97732b31fdb3dd1dcc14047eb7179eb0865/header.jpg?t=1795564498",
+   "developers": [
+    "Washbear Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2340970/"
+  },
+  {
+   "appid": 1940080,
+   "name": "Rooted",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "전략",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "In this solo and multiplayer survival game, explore an ancient overgrown world full of dangers. Salvage, build, craft, hunt,.. and try to survive alone or with your friends in an evolving and fascinating post-apocalyptic environment. Powered by Unreal Engine 5.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940080/header.jpg?t=1781252682",
+   "developers": [
+    "Headlight Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1940080/"
+  },
+  {
+   "appid": 2175840,
+   "name": "Sunkissed City",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Sunkissed City is a life-sim set in an upbeat, sun-kissed seaside metropolis full of funky vibes and quirky characters. Stake out your new life in the city, tending to DIY gardens, learning new skills, and making life-long friends and help bring life back to its once-vibrant streets!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2175840/header.jpg?t=1789463842",
+   "developers": [
+    "Mr. Podunkian"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2175840/"
+  },
+  {
+   "appid": 2411280,
+   "name": "The Bornless",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Welcome to The Bornless, an action horror FPS. Face off against other players, summon demons, and build factions in a Lovecraftian world. Use Black Magick, acquire powerful weapons, upgrade your Safehouse, and strategize to survive.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411280/aa0d7ea57e486283186ec0c897ab9730b70d302b/header.jpg?t=1794383448",
+   "developers": [
+    "Cathedral Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2411280/"
+  },
+  {
+   "appid": 2566700,
+   "name": "The Last General",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Lead thousands of units in this large scale modern war RTS as you manage economy and logistics, build your war machine, and fight across millions of procedurally generated scenarios, or jump into the battlefield controlling any unit in first or third person at any time.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566700/header.jpg?t=1791559808",
+   "developers": [
+    "Wakety"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2566700/"
+  },
+  {
+   "appid": 2814860,
+   "name": "Vindictus: Defying Fate",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Vindictus: Defying Fate is a dark medieval fantasy action RPG inspired by Celtic mythology. Choose a hero with a unique combat style and face colossal bosses alone or alongside other players. In a world where everyone accepts their fate, the power to change the ending is in your hands.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/bef4b3aac33c5c856053133e73e8f93612d4a265/header.jpg?t=1794610818",
+   "developers": [
+    "NEXON"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2814860/"
+  },
+  {
+   "appid": 2353050,
+   "name": "WTF - Waifu Tactical Force",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Multiplayer Anime Movement FPS. Wallrun, parkour, and call down pilotable Mechs in hyperkinetic PvP and PvE combat. No sweats, no battle pass, just ~vibes~ // NEXT PLAYTEST: DEC 15 – JAN 4",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353050/e93a569bc6325ec45d1a11f29d38282ba2fea33c/header.jpg?t=1796245026",
+   "developers": [
+    "Extremely Normal"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2353050/"
+  },
+  {
+   "appid": 3886530,
+   "name": "Westlanders",
+   "release_raw": "2027",
+   "release_date": "2027-01-01",
+   "release_precision": "year",
+   "release_label_ko": "2027년",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Survive a wild-west open world alone or with friends. Travel the land with your wagon, build settlements, fend off foes, and weave a powerful economic network across the wilderness. Forge your legacy in the Westlands.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886530/d56a2d5a20b9be26082c5aceea020757eef920bd/header.jpg?t=1794323705",
+   "developers": [
+    "The Breach Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3886530/"
+  },
+  {
+   "appid": 2348250,
+   "name": "13Z: The Zodiac Trials",
+   "release_raw": "14 Jan, 2027",
+   "release_date": "2027-01-14",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 14일",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Go solo or team up with up to three friends in online co-op for this fast-paced, anime-inspired action roguelike. Master stylish hack and slash combat, craft overpowered builds, and conquer mythological trials to claim the title of the thirteenth Zodiac.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348250/091f6535fe3003030b1fda0cb8cedbcd8b0fd2f1/header.jpg?t=1796142594",
+   "developers": [
+    "Mixed Realms"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2348250/"
+  },
+  {
+   "appid": 4814120,
+   "name": "ANANTA",
+   "release_raw": "14 Jan, 2027",
+   "release_date": "2027-01-14",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 14일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Welcome to ANANTA, an Urban Open World RPG. Play as a variety of characters and explore everything from bustling business districts and hidden alleyways, to quiet tea towns and buzzing old streets. Rub shoulders with a wide-ranging cast of intriguing characters as you assemble a team all your own.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/3bd40cfd93dfe6e7a21d9f825fa3b82ee1c57105/header.jpg?t=1794834281",
+   "developers": [
+    "Naked Rain Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4814120/"
+  },
+  {
+   "appid": 3078150,
+   "name": "Hawthorn",
+   "release_raw": "20 Jan, 2027",
+   "release_date": "2027-01-20",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 20일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Former developers from Bethesda, BioWare, and Naughty Dog bring you the sandbox RPG realm of anthropomorphic animals and fairy creatures. This early Proof-of-Concept Demo is an intentional look back at where Hawthorn's development journey began and an invitation to shape the future of Hawthorn!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078150/cd84f5c1706e73bdd1bcb0a77f43dfdf18434b0a/header.jpg?t=1796220180",
+   "developers": [
+    "NEARstudios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3078150/"
+  },
+  {
+   "appid": 3438920,
+   "name": "VOID DIVER: Escape from the Abyss",
+   "release_raw": "20 Jan, 2027",
+   "release_date": "2027-01-20",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 20일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 3,
+    "source": "auto"
+   },
+   "short_description": "Dive into a city swallowed by the Abyss. Slay aberrations, grab artifacts, and survive until the Diving Booth arrives. A 2.5D pixel art extraction action RPG with up to 3-player co-op. Run the antique shop 'BALUSHA' and uncover the city's secrets.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438920/566f35d41371a2c6102fb92632edb430948aaa9a/header.jpg?t=1796289890",
+   "developers": [
+    "STUDIO NEMO"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3438920/"
+  },
+  {
+   "appid": 3517740,
+   "name": "Frostrail",
+   "release_raw": "21 Jan, 2027",
+   "release_date": "2027-01-21",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 21일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Through the frost, death follows the tracks. Dive into a ruthless survival FPS, solo or co-op. Explore, scavenge, craft and fight to endure a frozen, corrupted world. Operate and upgrade your steam-powered train through an unforgiving wasteland, where every choice is a matter of survival.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517740/28d1bf5419f7e715d062529dcac89b5bece219dd/header.jpg?t=1796329334",
+   "developers": [
+    "FakeFish"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3517740/"
+  },
+  {
+   "appid": 1747470,
+   "name": "Road Diner Simulator",
+   "release_raw": "27 Jan, 2027",
+   "release_date": "2027-01-27",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 27일",
+   "genres_ko": [
+    "액션",
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Start as a cook in Becky’s roadside diner and become her business partner. Cook dozens of dishes, keep guests happy, hire and manage staff, then expand and decorate the place your way. Play solo or in online co-op.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/120bb1fce4e4fa64339231991d1b1800027a05fe/header_alt_assets_15.jpg?t=1796315945",
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1747470/"
+  },
+  {
+   "appid": 3710600,
+   "name": "Warhammer 40,000: Dark Heresy",
+   "release_raw": "28 Jan, 2027",
+   "release_date": "2027-01-28",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 28일",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "RPG",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Lead investigations, uncover grand conspiracies, master tactical combat, and wage a secret war against heresy. Make tough choices as a conduit of the God-Emperor’s will.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1795895048",
+   "developers": [
+    "Owlcat Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3710600/"
+  },
+  {
+   "appid": 1846700,
+   "name": "Witchbrook",
+   "release_raw": "28 Jan, 2027",
+   "release_date": "2027-01-28",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 28일",
+   "genres_ko": [
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "manual"
+   },
+   "short_description": "Discover magic and mystery in Witchbrook, a spellbinding witch life-sim for up to 4-players! Start your life as the newest resident witch in the bustling seaside town of Mossport. Make friends, find love, and discover a world filled with wonder and charm on the road to graduation and beyond...",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/957b7e61bf8cb5e91f5dce21403a4288d78fb7b7/header.jpg?t=1795105957",
+   "developers": [
+    "Chucklefish",
+    "Robotality"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1846700/"
+  },
+  {
+   "appid": 2849490,
+   "name": "Outward 2",
+   "release_raw": "7 Feb, 2027",
+   "release_date": "2027-02-07",
+   "release_precision": "day",
+   "release_label_ko": "2027년 2월 7일",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Outward 2 is a challenging action RPG with survival elements, focusing around a grounded experience. There’s no hand-holding, no scaled encounters, no divine blessings to make you tower over your enemies. Eat your meal, check your map, grab your backpack: an unforgiving, rewarding adventure awaits.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849490/8c4c2ce64e17967617a5a155920561d54b5fe351/header.jpg?t=1791475432",
+   "developers": [
+    "Nine Dots Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2849490/"
+  },
+  {
+   "appid": 2365790,
+   "name": "Let's Build a Dungeon",
+   "release_raw": "11 Feb, 2027",
+   "release_date": "2027-02-11",
+   "release_precision": "day",
+   "release_label_ko": "2027년 2월 11일",
+   "genres_ko": [
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Manage a game studio making the world’s greatest MMORPG. Hire designers, coders, and testers, create a fantasy world, then welcome hundreds of virtual players. If they get bored they will cancel their subscription and your investors will have your head. You can even play the game you create.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365790/571d930eb0c001f3ddf00b98978e1e2e0f64061a/header.jpg?t=1790154101",
+   "developers": [
+    "Springloaded"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2365790/"
+  },
+  {
+   "appid": 3802140,
+   "name": "Cassette Beasts 2002",
+   "release_raw": "March 2027",
+   "release_date": "2027-03-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 3월",
+   "genres_ko": [
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Record, battle, and fuse with 250+ beasts as you adventure alongside diverse companions in this monster-collecting RPG. Set in London in 2002, play in single-player or online to unmask an enigmatic occultist who threatens the realms of man and beast! When worlds collide, take the leap beyond!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3802140/e0be1cf638b8e24fcc65092980f1ff6ffca636fc/header.jpg?t=1795785320",
+   "developers": [
+    "Bytten Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3802140/"
+  },
+  {
+   "appid": 3401960,
+   "name": "JOIN US",
+   "release_raw": "March 2027",
+   "release_date": "2027-03-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 3월",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Start a doomsday cult of your very own! Recruit followers, build your compound, customize your cult’s beliefs, and defeat enemies in this 1-4 player co-op, action-packed, open-world survival experience. Can you survive the Apocalypse?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401960/8d6f3ab1edcf0145fce796c7e329f86edb4730af/header.jpg?t=1794590505",
+   "developers": [
+    "Wolf Haus Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3401960/"
+  },
+  {
+   "appid": 1340720,
+   "name": "State of Decay 3",
+   "release_raw": "2 Mar, 2027",
+   "release_date": "2027-03-02",
+   "release_precision": "day",
+   "release_label_ko": "2027년 3월 2일",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "manual"
+   },
+   "short_description": "Play as a community of survivors, build up your settlements with friends, and destroy zombies in State of Decay 3, the latest in the franchise from developer Undead Labs.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796230949",
+   "developers": [
+    "Undead Labs"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1340720/"
+  },
+  {
+   "appid": 1963680,
+   "name": "GUNDAM ROGUE ORBIT",
+   "release_raw": "4 Mar, 2027",
+   "release_date": "2027-03-04",
+   "release_precision": "day",
+   "release_label_ko": "2027년 3월 4일",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Become the pilot you were born to be. Change humanity’s fate in GUNDAM ROGUE ORBIT, a high-mobility action game that delivers a bold new take on Gundam, blending a fast-paced cinematic story with intense, hard-hitting combat in an all-new universe.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963680/401a6de47a6fd341b81450034dc3b5d86e657ee3/header.jpg?t=1792422532",
+   "developers": [
+    "Bandai Namco Studios Inc."
+   ],
+   "steam_url": "https://store.steampowered.com/app/1963680/"
+  },
+  {
+   "appid": 2454980,
+   "name": "Drakantos",
+   "release_raw": "April 2027",
+   "release_date": "2027-04-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 4월",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Drakantos is an MMORPG with a nostalgic pixel art style, combined with exciting action combat and more than 20 unique playable heroes.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454980/header.jpg?t=1796145454",
+   "developers": [
+    "Wingeon Game Studios LLC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2454980/"
+  },
+  {
+   "appid": 3126410,
+   "name": "Expedition: Into Darkness",
+   "release_raw": "Q2 2027",
+   "release_date": "2027-04-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 2분기",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Brave forbidden dungeons in a quest for knowledge and treasure in this medieval PvE co-op extraction looter. Craft weapons, customise gear and join forces with up to four allies. Survive the ruins together—or lose everything you carry.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126410/dd17cd8b3e0cba781e367b3d25e4c72a001df691/header_alt_assets_1.jpg?t=1796121589",
+   "developers": [
+    "Antediluvian Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3126410/"
+  },
+  {
+   "appid": 3545560,
+   "name": "Ironclad",
+   "release_raw": "Q2 2027",
+   "release_date": "2027-04-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 2분기",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 6,
+    "source": "auto"
+   },
+   "short_description": "A co-op horror TANK game. Work together with friends across the various roles to crew an assortment of tanks. Loot, shoot, and survive your way through monster encounters, underground tunnels, and environmental hazards to defeat the Lightbringers.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3545560/fc68514e9c8f69cdefa1b1ee8210813bffafafad/header.jpg?t=1796231939",
+   "developers": [
+    "Trash Planet Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3545560/"
+  },
+  {
+   "appid": 2861080,
+   "name": "Haunted Paws",
+   "release_raw": "May 2027",
+   "release_date": "2027-05-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 5월",
+   "genres_ko": [
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A cozy and spooky co-op adventure where two puppies rescue their owner from a haunted mansion. Customize your puppy, solve puzzles together, and defeat evil creatures. Play locally or invite a friend for free with Friend’s Pass.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861080/5663ddbf2c3536ce85bdde73c9b6eb7381f0896d/header.jpg?t=1793198245",
+   "developers": [
+    "LazyFlock"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2861080/"
+  },
+  {
+   "appid": 3680170,
+   "name": "Mortuus",
+   "release_raw": "July 2027",
+   "release_date": "2027-07-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 7월",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "A round-based co-op zombies FPS for 1 to 4 players. Survive endless hordes in brutalist procedurally generated map. Buy doors, hit the mystery box, upgrade your guns, and uncover the hidden ritual that wakes the Mother.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3680170/e167565742a0839d40027c35f3bdeb6c0a198f5a/header.jpg?t=1795573181",
+   "developers": [
+    "Hamuno"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3680170/"
+  },
+  {
+   "appid": 1872800,
+   "name": "EVE Vanguard",
+   "release_raw": "Q3 2027",
+   "release_date": "2027-07-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 3분기",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "EVE Vanguard is an extraction-adventure FPS set on the ruthless planets of New Eden. Raid crash sites, assault forward bases and seize exotic tech before colossal Nemesis Drones hunt you down. Every mission is a race against time. Every extraction shapes a larger war. This is only the beginning.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/863039483c8c0a0394733374bdbb91f169439b91/header.jpg?t=1794577254",
+   "developers": [
+    "Fenris Creations"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1872800/"
+  },
+  {
+   "appid": 1699050,
+   "name": "Sanctuary: Shattered Sun",
+   "release_raw": "August 2027",
+   "release_date": "2027-08-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 8월",
+   "genres_ko": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Command vast armies across the surface of a star-encompassing Dyson Sphere in this next-gen RTS. Shatter the map itself with superweapons, freeze oceans to create new invasion routes, and control hundreds of units in your quest to dominate humanity's greatest megastructure.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1699050/73efeed529c1b9fad24293ade77285dd167e8fd9/header.jpg?t=1784814821",
+   "developers": [
+    "Enhearten Media"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1699050/"
+  },
+  {
+   "appid": 2708860,
+   "name": "Canyons",
+   "release_raw": "November 2027",
+   "release_date": "2027-11-01",
+   "release_precision": "month",
+   "release_label_ko": "2027년 11월",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Canyons is a third-person action shooter set in a procedurally generated world. Fight mysterious Awakened alone or in co-op for up to 4 players, command giant Crawlers, build your haven, and survive a brutal living world.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708860/9e61f67d4a6230adbb29faa77fd1f1b7104682a6/header.jpg?t=1795284495",
+   "developers": [
+    "RedRuins Softworks"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2708860/"
+  },
+  {
+   "appid": 2800370,
+   "name": "30 Days on Ship",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Take on the role of a castaway on a wrecked container ship. Survive for 30 days, battle storms, hunt animals, build shelter, and maintain your mental health, attempting to endure isolation and pirates in the middle of the Pacific. Can you stay alive?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2800370/header.jpg?t=1786365141",
+   "developers": [
+    "Madnetic Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2800370/"
+  },
+  {
+   "appid": 3355360,
+   "name": "4:LOOP",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "It’s just you and your crew versus an alien invasion. Odds are you’re going to die. A lot. Thankfully, that’s all part of The Plan.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355360/3b7bb97ea9a71b0dce82ee64c25d0c5e1a28df9a/header.jpg?t=1795138855",
+   "developers": [
+    "Bad Robot Games LLC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3355360/"
+  },
+  {
+   "appid": 2050420,
+   "name": "ARK 2",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Survive the past. Tame the future. Suddenly awakened on a primal world filled with dinosaurs and humans struggling for dominance, you must team-up with legendary heroes to confront powerful dark forces. Saddle up, and join the definitive next-gen survival experience with ARK 2!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050420/header.jpg?t=1681748704",
+   "developers": [
+    "Studio Wildcard",
+    "Grove Street Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2050420/"
+  },
+  {
+   "appid": 4920230,
+   "name": "Afterworld",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Lead a tribe of survivors, rediscover ancient technology, manage wasteland settlements and wage wars of conquest and political struggle in Afterworld, an original post-apocalyptic survival grand strategy game from Paradox Development Studio, the creators of Crusader Kings III and Hearts of Iron IV.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920230/c64e5771b07cfb2d18f962ff42170bc8ead84453/header.jpg?t=1793200812",
+   "developers": [
+    "Paradox Development Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4920230/"
+  },
+  {
+   "appid": 1787230,
+   "name": "Ahoy",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 16,
+    "source": "auto"
+   },
+   "short_description": "Ahoy is a multiplayer voyage to the 1780s. Cooperate with fellow captains and officers to explore the West Indies. Trade goods, manage your Player and NPC crew, and engage in ferocious naval battles. Master seamanship to forge a legacy in this historically accurate representation of the Age of Sail.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787230/ad976320ff74c97a3bb8cc1a69c420aabae6d142/header.jpg?t=1749329345",
+   "developers": [
+    "Capstan Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1787230/"
+  },
+  {
+   "appid": 3767320,
+   "name": "Animula Nook",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "RPG",
+    "시뮬레이션",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Shrink down and reimagine your desk as a whimsical world in Animula Nook, a cozy miniature life sim. Craft your homes from odds and ends, grow giant crops, style your OOTD, and explore the enchanting Wupa Woods. Just remember, Minies are always by your side.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3767320/6bc43593805ac27a5b0171c861a580b86e4a9ef5/header.jpg?t=1790056835",
+   "developers": [
+    "LilliLandia Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3767320/"
+  },
+  {
+   "appid": 2131860,
+   "name": "Ashfall",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "무료",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "AI has risen and launched a nuclear war against humanity. As ashes descend upon the ruins of civilization, you are tasked with leaving the safety of your vault to find the key to saving the world. Take up arms in this post-apocalyptic looter shooter and claim back what once was ours!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131860/header.jpg?t=1722500518",
+   "developers": [
+    "NetEase Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2131860/"
+  },
+  {
+   "appid": 895160,
+   "name": "Autonomica",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Autonomica is an open-world survival automation game where failed experiments fractured time. Build supply chains where farming fuels chemistry and mining drives manufacturing. Play solo or co-op, and launch time-jump extractions into unstable futures to recover tech that shouldn't exist yet.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895160/6b647ccf150ad5d2b5a17f12f4fc26df858054d0/header.jpg?t=1794845070",
+   "developers": [
+    "Crytivo"
+   ],
+   "steam_url": "https://store.steampowered.com/app/895160/"
+  },
+  {
+   "appid": 2168390,
+   "name": "Away Team",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Away Team is a new Oxygen Not Included game. Mistakenly shipped off to an alien world, you will need to harness the environment and master temperature, pressure, chemical reactions and more in order to survive, and possibly, thrive.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168390/214079bf0628eb6a385a0fa3d13ee17dbd6650e6/header.jpg?t=1789589864",
+   "developers": [
+    "Klei Entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2168390/"
+  },
+  {
+   "appid": 2192380,
+   "name": "Begone Beast",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Hack, Slash, and Scream with your friends, running through hordes of supernatural beasts. Choose a unique character, pack up some snacks, and power up your flashlights in this top-down, spooky-cute race for survival.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192380/header.jpg?t=1793191702",
+   "developers": [
+    "Tandemi"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2192380/"
+  },
+  {
+   "appid": 1774880,
+   "name": "Blight: Survival",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Blight: Survival is a PvE Action-Horror Game set in a brutal medieval world. Play in solo or team-up with up to 3 friends as you face monsters and men in a tense battle for survival. How far are you willing to go?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774880/fe9504e8a6bf5e904f2b847be82c251838451eea/header.jpg?t=1770903499",
+   "developers": [
+    "Haenir Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1774880/"
+  },
+  {
+   "appid": 3327430,
+   "name": "Carcass Clad",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A visceral co-op tank horror game from the creators of MOUTHWASHING. Featuring weighty physical controls, crew the Yksiö with a team of 3. Fuel is limited and ammo is scarce. The city's saint, long since laid to rest, walks again – gilded and defiled.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327430/f710162086f20d487da02f761235bb0f61f9d9d9/header.jpg?t=1790854542",
+   "developers": [
+    "Wrong Organ"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3327430/"
+  },
+  {
+   "appid": 4614080,
+   "name": "Cartel Pilots Wanted",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Cartel Pilots Wanted is a co-op pilot job sim set in a tropical archipelago controlled by the cartel. Fly smuggling missions with friends, deliver sketchy cargo, and upgrade your aircraft. Master accessible flight physics and explore hidden islands with a chill criminal vibe.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614080/ee7c38ae6bb63b3e425548512b98e0dd34d83dba/header.jpg?t=1794293562",
+   "developers": [
+    "OldYacht"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4614080/"
+  },
+  {
+   "appid": 4328440,
+   "name": "Cat Parents",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "FROM STRAY TO HOME: cat rescue simulator. The streets are full of dangers for these sweet, defenseless creatures. Save cats, give them love, care, and a place to call home. Become a true cat parent alone or with your friend. Discover what true happiness feels like.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4328440/c70e704ad9ea230fa3ae0fff0fac55369bf7fb3b/header.jpg?t=1774263285",
+   "developers": [
+    "GAZE IN GAMES"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4328440/"
+  },
+  {
+   "appid": 4502890,
+   "name": "CheatCheat",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A co-op exam cheating game where you and up to 5 other students explore schools filled with teenage hijinks ran by a demonic faculty. Steal answers, bully nerds, pray to a magic 8 ball - develop your cheating skills all so you can pass the impossible year-end exam by any means necessary.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502890/fdf1eea984fc34b3a251862050a97894de626d65/header.jpg?t=1788197920",
+   "developers": [
+    "CheatDev"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4502890/"
+  },
+  {
+   "appid": 2873440,
+   "name": "Chrono Odyssey",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Chrono Odyssey, A Next-generation Action MMORPG. Game features include awe-inspiring visuals powered by Unreal Engine 5, a vast and intricately designed seamless open world, dynamic action-based combat mechanics based on time manipulation and extensive customization.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2873440/de48f2d77db5eb14226739d563fdd68332c39e30/header.jpg?t=1788925974",
+   "developers": [
+    "Chrono Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2873440/"
+  },
+  {
+   "appid": 3333990,
+   "name": "Covenant",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Covenant is a first-person dark fantasy combat game in which you play as a messenger sent from above. Wield martial arts, secret magic, and ancient weapons to explore a vast interconnected world.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333990/header.jpg?t=1755529072",
+   "developers": [
+    "Legion Studio, Inc"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3333990/"
+  },
+  {
+   "appid": 2468200,
+   "name": "DDoD",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "DDoD is a solo and co-op action-shooter RPG with gunplay that feels right and charming mutants you’ll love, or hate. Explore a massive open world above and underground. Don’t get charmed; get to work and cleanse the Purple Lands!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468200/5763406260a17a92e3eaa79b1bcb7c1fdd3ae535/header.jpg?t=1794518119",
+   "developers": [
+    "The Future Entertainment Company"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2468200/"
+  },
+  {
+   "appid": 2470010,
+   "name": "DEFECT",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "DEFECT is a CYBERPUNK SWAT SIM set in a destructible dystopian world. Play in Single-player, Co-op, or against others in 4v4v4v4 PvP.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470010/header.jpg?t=1792621203",
+   "developers": [
+    "emptyvessel"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2470010/"
+  },
+  {
+   "appid": 3973300,
+   "name": "Dark Craft",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Dark Craft is the first MMORPG in the Souls-like genre! Explore an open world filled with ruined castles, forgotten temples, and enemies waiting for their prey. Play solo or with friends, hunt bosses, join guilds, fight other players, and prove your right to reign supreme.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3973300/daf01a01b00195b4fa87a81b770dcd3ad9be95dd/header.jpg?t=1769544183",
+   "developers": [
+    "Take Top Entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3973300/"
+  },
+  {
+   "appid": 2303200,
+   "name": "DarkSwarm",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "DarkSwarm is a top-down tactical co-op shooter for 1-4 players. Deploy to lost colonies, face thousands of enemies, and extract valuable resources through procedurally generated levels. Combine four distinct classes and watch your fire!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303200/header.jpg?t=1791464428",
+   "developers": [
+    "Bitfire Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2303200/"
+  },
+  {
+   "appid": 3571870,
+   "name": "Darkhaven",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Darkhaven is a next-generation ARPG brought to you by many of the original creators of Diablo and Diablo II. Explore a procedurally generated and fully destructible open world unlike any other in this solo or multiplayer adventure.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3571870/70e60ea26011cc7ce87da08ab542ab4e3d6894e0/header.jpg?t=1782247893",
+   "developers": [
+    "Moonbeast Productions"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3571870/"
+  },
+  {
+   "appid": 1203170,
+   "name": "Darksiders 4",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The legendary saga of the Four Horsemen continues in Darksiders 4, an all-new action-adventure set in an apocalyptic version of earth and continues where the original Darksiders game left off.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203170/1dffc8cc0b74ab4e002e904d9022d54650bc84c8/header.jpg?t=1754915105",
+   "developers": [
+    "Gunfire Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1203170/"
+  },
+  {
+   "appid": 4213030,
+   "name": "Deadhikers",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Deadhikers is a co-op survival horror game set in a remote, isolated wilderness cut off from the outside world. With no base building, players rely on hiking gear, keep moving, explore, and search for a way out together. Something is watching you - survival means escaping this hell.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4213030/152661153e96ebf187c429291e3074828334a599/header.jpg?t=1794320154",
+   "developers": [
+    "Misterial Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4213030/"
+  },
+  {
+   "appid": 4465790,
+   "name": "Deadzone Rogue 2",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 3,
+    "source": "auto"
+   },
+   "short_description": "Fight as Talon 13-10 in this FPS roguelite adventure set on a fallen Earth. Combine weapons, augments, and elements to forge devastating builds, and blast through Monarch’s endless machines. Grow stronger each run, solo or with friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465790/94512b3081218f63a0b4f3d5a053ab7c24a7d7a0/header.jpg?t=1792493592",
+   "developers": [
+    "Prophecy Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4465790/"
+  },
+  {
+   "appid": 1818140,
+   "name": "Den of Wolves",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Den of Wolves is a co-op heist FPS from the creator of PAYDAY: The Heist, PAYDAY 2 and GTFO. In this techno-thriller you and your friends operate as criminals for hire in the conflicts between rival corporations in Midway City. Gather your crew, design the plan, gear up and execute the heist.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818140/7221502e23b0e91387fc97cc4ccd3de407cf1a99/header.jpg?t=1765354273",
+   "developers": [
+    "10 Chambers"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1818140/"
+  },
+  {
+   "appid": 1572000,
+   "name": "Derelicts",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Years after an ancient and enigmatic mechanism flooded Earth with radiation, you and your team are tasked with investigating the source of the incident. Build, craft and explore alone or with friends in this hostile, mysterious wasteland, using the power of electricity and water to survive.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572000/header.jpg?t=1717947695",
+   "developers": [
+    "Romain"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1572000/"
+  },
+  {
+   "appid": 2239770,
+   "name": "Don't Starve Elsewhere",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Don’t Starve returns with an all-new uncompromising survival experience. Band together with friends to craft, farm, build and explore a world filled with strange creatures, lurking shadows, and dynamic environmental dangers.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239770/97f5aeda42c47810ecf38415ec4226fb632fd852/header.jpg?t=1789508225",
+   "developers": [
+    " Klei Entertainment"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2239770/"
+  },
+  {
+   "appid": 3788110,
+   "name": "DungeonBox",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 8,
+    "source": "auto"
+   },
+   "short_description": "A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796323455",
+   "developers": [
+    "Foxtail Games LLC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3788110/"
+  },
+  {
+   "appid": 3767660,
+   "name": "Embers of the Uncrowned",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Embers of the Uncrowned is a dark fantasy MMORPG where fast-paced, satisfying isometric view combat meets brutal, gory visuals. In an epic tale drenched in human blood at the hands of elven invaders, embark on a journey to reignite the house's last ember of hope.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3767660/8c5fad0d08549a092cafff22db71dbbb40429a02/header_alt_assets_1.jpg?t=1796099716",
+   "developers": [
+    "NEXON"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3767660/"
+  },
+  {
+   "appid": 4767090,
+   "name": "Emergency Buddies",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Emergency Buddies is a co-op ambulance sim for up to 4 players about the world's least qualified paramedic crew. Grab a call, floor it across town, and haul your patient to the hospital – alive, ideally! Drive fast and careful, trying to keep patients breathing.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767090/d3a5da24a3b49132119024b09abf36b93758dd9a/header.jpg?t=1796288076",
+   "developers": [
+    "Gestalt Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4767090/"
+  },
+  {
+   "appid": 2177510,
+   "name": "EthrA",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "EthrA is an RPG/Adventure and open world game that revolves around the misadventures of two characters: Bob and Veil. Both will explore the land of EthrA and uncover a thousand year lie the world already forgot about.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177510/header.jpg?t=1791632579",
+   "developers": [
+    "StoneLab Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2177510/"
+  },
+  {
+   "appid": 4039200,
+   "name": "Exterminauts",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 3,
+    "source": "auto"
+   },
+   "short_description": "Exterminauts is a co-op third-person PvE shooter using weaponized power tools and mad-science gadgets to exterminate alien pests. Take on MegaCorp contracts amid energy supremacy clashes, while aliens' thirst for Polymorphic Plasma disrupts plans. Punch In. Clean Up. Get Paid.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039200/0e30505cfcc40d2b2b5aa556ec66c22d4fb46c6f/header.jpg?t=1795174051",
+   "developers": [
+    "Behaviour Interactive Inc."
+   ],
+   "steam_url": "https://store.steampowered.com/app/4039200/"
+  },
+  {
+   "appid": 3560050,
+   "name": "Fourleaf Fields",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Welcome to the tiny world of Fourleaf Fields, a cozy farming life sim where you're no bigger than a carrot. Grow towering crops, care for tiny farm bugs, and uncover a web of secrets fueled by gossip - solo or online with friends!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560050/d7a7835b954b6654cbe556a9184558fe530bfa86/header.jpg?t=1791979447",
+   "developers": [
+    "BEHEMUTT"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3560050/"
+  },
+  {
+   "appid": 4119710,
+   "name": "Give Us A Sign",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Give Us A Sign is a 1-4 player co-op psychological horror simulation. As an investigator, use specialized equipment to detect entities and gather evidence in haunted locations. Every word you speak shapes the haunting around you. Once you ask for a sign, there is no turning back.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4119710/2c8fdd8fa448e1a724673ba863613ada524c449a/header.jpg?t=1795455617",
+   "developers": [
+    "Demir Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4119710/"
+  },
+  {
+   "appid": 2885380,
+   "name": "Gold Mining Simulator 2",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Become a gold miner. Work hard, dig deep, explore the world and become the richest person in Alaska. Use a variety of specialized machines, and before all, cooperate with others in Multiplayer mode!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885380/header.jpg?t=1794565171",
+   "developers": [
+    "Code Horizon"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2885380/"
+  },
+  {
+   "appid": 1579420,
+   "name": "Guardians of the Wild Sky",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 5,
+    "source": "auto"
+   },
+   "short_description": "Survive, build, craft and explore a vast magical world as you capture and bond with powerful Guardians. Captain your own airship and sail the cloud seas. Build everything from cozy homes to flying castles. Explore this world solo or with friends; the skies are yours to conquer!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579420/27fcaa9efd1901cf5af5be428a7f22dbf9380628/header.jpg?t=1787061813",
+   "developers": [
+    "Blue Isle Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1579420/"
+  },
+  {
+   "appid": 4687860,
+   "name": "Guns and Dragons",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Guns & Dragons is an outrageous co-op roguelite where up to 4 players grab their increasingly over-engineered weapons to fight enemy hordes and gather resources. After each run, build your base and power up your weapons for your next attempt. No two runs are ever the same!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687860/e683d4a1be5443ea6fa44feb1a16dfcb5c5d9c04/header.jpg?t=1795420923",
+   "developers": [
+    "ABUTTON Inc."
+   ],
+   "steam_url": "https://store.steampowered.com/app/4687860/"
+  },
+  {
+   "appid": 3524720,
+   "name": "HAEX",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "An anomaly has been detected in the sub-arctic north. The science team sent to investigate has gone missing. Survive an alien-scarred wilderness solo or with up to 3 friends. Push back the mist, reshape the world, craft weapons and gear, and fight to unearth what happened.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3524720/f2b2f31e99d12986502485d9cebff05a10c5c2ac/header.jpg?t=1796297704",
+   "developers": [
+    "Dead Astronauts"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3524720/"
+  },
+  {
+   "appid": 4664240,
+   "name": "Hard Worker",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "An online simulator about the life of working folk in a vast open world. Work side-by-side as a long-haul trucker, farmer, or builder. Climb the career ladder, find loyal companions, and spend quiet evenings by the campfire with a guitar in good company.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664240/c121fec758347c4c91bf32ed4218b0b34a6a86e5/header.jpg?t=1795122386",
+   "developers": [
+    "REGION 23"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4664240/"
+  },
+  {
+   "appid": 4702700,
+   "name": "Heathen",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Enter the keep and hunt down the fallen lord who took everything from you. As you descend, a deeper evil reveals itself—an ancient horror never meant for mortal eyes. Heathen is a dark fantasy dungeon crawler inspired by classic ARPGs. One town. One dungeon. A descent into madness.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702700/c8f10c9732c859f0be8e41e8a29f2e1cfa2233f4/header.jpg?t=1788264330",
+   "developers": [
+    "Christopher Yabsley"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4702700/"
+  },
+  {
+   "appid": 3564490,
+   "name": "Hell Express",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Hell Express is a PVE Co-op isometric shooter for 1-4 players. As a member of an armed delivery company operating between the living world and Limbo, you'll craft, loot, and fight to complete high-stakes deliveries—while uncovering the stories between life and death.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564490/31b0044da08a163e5633e72cc2f1d5ccde681884/header.jpg?t=1795891837",
+   "developers": [
+    "Full Metal Bagel Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3564490/"
+  },
+  {
+   "appid": 3245140,
+   "name": "Hello Sunshine",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A survival mystery set in the ruins of a corporate empire. Walk in the shadow of a giant robot during the sweltering days; stay close to keep warm during the cold nights. Scavenge, craft, upgrade — and piece together the broken puzzle of a world ruled by machines that refuse to shut down.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245140/8128a21ee80137f5998fd3182bf6136b150a37b9/header.jpg?t=1793092204",
+   "developers": [
+    "Red Thread Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3245140/"
+  },
+  {
+   "appid": 4859110,
+   "name": "Horn Of Africa",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Horn of Africa is an open-world survival and piracy game set on the coast of East Africa. Start with a small fishing boat, collect containers at sea, raid ships, trade contraband, and build your own pirate operation.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859110/7ccaa9d110e91b07ddca2841c83969c59daebaae/header.jpg?t=1790082087",
+   "developers": [
+    "Resolet Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4859110/"
+  },
+  {
+   "appid": 1388550,
+   "name": "Human Fall Flat 2",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 9,
+    "source": "auto"
+   },
+   "short_description": "Team up and let your creativity run wild in Human Fall Flat 2, the outrageous new sequel to the much-loved capers of everyone’s favourite physics-based human friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388550/header.jpg?t=1753300201",
+   "developers": [
+    "No Brakes Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1388550/"
+  },
+  {
+   "appid": 1675680,
+   "name": "INSTINCTION",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Experience an Action-Adventure full of prehistoric animals, set in the heart of a lost Mesoamerican land cut off from the world by the Rift. Survive a mysterious organization and ancient creatures to restore stability and unravel one of the most intriguing stories of modern times.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675680/header.jpg?t=1733858237",
+   "developers": [
+    "Hashbane Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1675680/"
+  },
+  {
+   "appid": 2638690,
+   "name": "Imperium  Eternal",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Immerse yourself in the ultimate real-time strategy war game where all of human history is at your command. Create powerful empires across all eras on a scale never seen before.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638690/2689719dc952f6a9d529ede43d08b77c6491f634/header.jpg?t=1787426143",
+   "developers": [
+    "EPO Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2638690/"
+  },
+  {
+   "appid": 3337850,
+   "name": "KYORA",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 8,
+    "source": "manual"
+   },
+   "short_description": "Delve into KYORA, a mystical multiplayer sandbox adventure, where every pixel is yours to shape, mine, build or explode.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337850/header.jpg?t=1778070244",
+   "developers": [
+    "Pugstorm"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3337850/"
+  },
+  {
+   "appid": 3729700,
+   "name": "Kaiju Cleanup",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Relax and unwind by cleaning up the world’s biggest corpses either solo or co-op. In a Cleaning Sim like no other, your job is to slice up and tidy away Kaiju carcasses, leaving the city clean and serene. Until the next Kaiju attack, obviously.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729700/d9dad250a7105a19e4f9ca7b73512ffc4fa13625/header.jpg?t=1793099115",
+   "developers": [
+    "Brightrock Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3729700/"
+  },
+  {
+   "appid": 3942260,
+   "name": "KingFish",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 2,
+    "source": "auto"
+   },
+   "short_description": "A 2-player asymmetric co-op game where a King and a giant Fish, a living island, build a city, travel between islands, and defend their kingdom together. One plans from above. The other fights on the ground. Together they stand.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942260/13e615a1bbe0baecb6e9a84bf5e10a8c91449d8c/header.jpg?t=1782304034",
+   "developers": [
+    "Firevolt"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3942260/"
+  },
+  {
+   "appid": 4822580,
+   "name": "Kingdom III: Rising Realms",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Protect your crown! Kingdom returns in an all-new micro-strategy and tower defense game set in a shattered realm. Embark on an atmospheric adventure across lands of legend to build a lasting legacy and challenge the empowered Greed threat.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822580/e894fcc1cc5f2e2c6e1964bcd3253abd999d0f84/header.jpg?t=1791895651",
+   "developers": [
+    "Fury Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4822580/"
+  },
+  {
+   "appid": 2109770,
+   "name": "Kingmakers",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Go back in time to a war-torn medieval era with a vast arsenal of modern weapons, change the course of history, and save the future in this epic action/strategy sandbox. Build your kingdom, grab a gun, and lead an army of thousands into massive, real-time simulated battles — solo or in co-op.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109770/header.jpg?t=1793718286",
+   "developers": [
+    "Redemption Road"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2109770/"
+  },
+  {
+   "appid": 4369620,
+   "name": "Last Harbor",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Zombie Apocalypse On A Boat. You’re stranded on a boat during a zombie outbreak in the beautiful San Juan islands of Washington State. How will you survive an open-world archipelago, where the living are just as much of a threat as the dead?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369620/5fb12ed0a738c952cac29164efa28aa23c5f3744/header.jpg?t=1785935435",
+   "developers": [
+    "tinyBuild"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4369620/"
+  },
+  {
+   "appid": 5362020,
+   "name": "Left! Left! LEFT!",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "레이싱"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 2,
+    "source": "auto"
+   },
+   "short_description": "One drives blind. One reads a tablet that will not stay in their hands. Mud on the glass, a door that flies open, eurobeat on the dash, and a tree with your name on it. Scream the turns. Pray they hear LEFT!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362020/fdafac6a97129e0bc04895c981b135022f167f90/header.jpg?t=1795812557",
+   "developers": [
+    "Stellux Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5362020/"
+  },
+  {
+   "appid": 2719590,
+   "name": "Light No Fire",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A game about adventure, building, survival and exploration together. Set on a fantasy planet the size of Earth.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719590/header.jpg?t=1761303632",
+   "developers": [
+    "Hello Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2719590/"
+  },
+  {
+   "appid": 4767480,
+   "name": "Lords of the Fallen II",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Lords of the Fallen II is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core. Battle against the darkness in an epic adventure across a shattered kingdom. One world. Two realms. No mercy.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg?t=1794917531",
+   "developers": [
+    "CI Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4767480/"
+  },
+  {
+   "appid": 2710740,
+   "name": "Lost Legions",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Survive the aftermath of the historic Battle of the Teutoburg Forest in this story-driven open-world Roman survival game, with mythological elements. Build camps, free lost legionaries to fight by your side, defend against tribal raids, and explore an ancient Germanic world alone or with friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710740/5b2462f8d4888aa28c1470d8e5063ad0e60c3bba/header.jpg?t=1788272864",
+   "developers": [
+    "Tarock Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2710740/"
+  },
+  {
+   "appid": 862750,
+   "name": "Lost Railway",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "A co-op 2D quota horror game with cute animals and terrifying monsters. Assemble a team of up to 4 players and venture into the depths of the nightmare for valuable loot, tools and secrets. Because the train must always move forward!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/862750/8c8d178e2f9af5a80d21beb84f4f04ce5874ab99/header.jpg?t=1790936045",
+   "developers": [
+    "Crossbridge Game Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/862750/"
+  },
+  {
+   "appid": 1924600,
+   "name": "March of Giants",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "시뮬레이션",
+    "전략",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Free-to-play 4v4 MOBA where you lead an army, not just a hero. Play as a towering Giant, rally hundreds of Soldiers, and deploy Battleworks that turn familiar lanes into shifting front lines. Request access below to join future playtests.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1924600/27901796d47922eca1959e18362107a295429d1f/header.jpg?t=1792421974",
+   "developers": [
+    "March of Giants Team"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1924600/"
+  },
+  {
+   "appid": 2582960,
+   "name": "NAKWON: LAST PARADISE",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "RPG",
+    "시뮬레이션",
+    "전략"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "NAKWON is a multiplayer zombie survival game set in urban South Korea. Venture into the city in the dead of night, and manage your shelter by day. Scavenge resources in a city crawling with the infected and hostile survivors. Survival is the only rule - trust no one, not even the living.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/325d115482fa152d4e71473a98303d0be6fd67ca/header.jpg?t=1796266949",
+   "developers": [
+    "NEXON"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2582960/"
+  },
+  {
+   "appid": 5159870,
+   "name": "Needle In A Haystack Simulator",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The viral one. The one and only. Find 1 needle hidden amongst 5,000,000 pieces of hay.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159870/8980900568ead38e73d1538557fe9ff9d987bedd/header.jpg?t=1794240617",
+   "developers": [
+    "Studio Bitdot"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5159870/"
+  },
+  {
+   "appid": 4788240,
+   "name": "Night Shift Hospital",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "A chaotic co-op job sim for up to 4 players about night-shift doctors. Handle a bizarre stream of patients, diagnose illnesses, and assign people to the correct treatment zones. Work as a team, get through nightly crises, and try your best not to get fired!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788240/474001ad619740bae5fd61912c3287987d46a9c5/header.jpg?t=1783941509",
+   "developers": [
+    "Knitted Cats"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4788240/"
+  },
+  {
+   "appid": 3424730,
+   "name": "ORMOD: Directive",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Shape your own survival experience in an infinite open-world sandbox. Customize world difficulty, rules, and playstyle. Play solo, co-op, or on 24/7 MMO-style servers across PvP, PvE, Hardcore, or Creative modes as you build, automate, fight, and survive. The choice is yours.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424730/53e7a3f14b3c3ece452a3ca63829994e0f1ed5cf/header.jpg?t=1794913059",
+   "developers": [
+    "House 16 Software"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3424730/"
+  },
+  {
+   "appid": 3757140,
+   "name": "Of Peaks and Tides",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Step onto this vast ancient land shaped by intuitive physics, and form a new world born of your imagination. Explore solo or team up online with friends. Reforge the mortal realm devastated by divine wrath. Feel the world shift with your every move. Your lands await. Will you answer?",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3757140/15f596dd123896e7a39760cebee7660785e9b1dd/header.jpg?t=1785841855",
+   "developers": [
+    "CyancookGames"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3757140/"
+  },
+  {
+   "appid": 1685960,
+   "name": "Operation Lovecraft: Fallen Doll",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "전략",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 10,
+    "source": "manual"
+   },
+   "short_description": "A roguelike strategy game featuring squad tactics and deck building, paired with a real-time sexually explicit third person sandbox supporting up to 10 players on the same map. Command glamorous investigators as they battle (and bed) cultists & eldritch horrors from Cthulhu mythos.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1685960/header.jpg?t=1796288481",
+   "developers": [
+    "Project Helius"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1685960/"
+  },
+  {
+   "appid": 3864580,
+   "name": "P.O.N.",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "대규모 멀티플레이어"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "P.O.N. is a co-op superhero horror game where you're just another low-level thug in the criminal underworld. Justice never sleeps. Stick together, watch each other's backs, or be trapped here forever. It's already here. Don't let it find you.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864580/1edd9e7a8f48a168cc270f5c996e983fd53f4eb2/header.jpg?t=1780325656",
+   "developers": [
+    "Team VAC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3864580/"
+  },
+  {
+   "appid": 4031890,
+   "name": "Palworld: Palfarm",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Enjoy a farming life with mysterious creatures known as Pals! Team up with them to grow your farm at your own pace in this brand new creature-collecting farming sim, fully playable in multiplayer!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4031890/92aca012dc905e2a27e47e5f2b669ec9a811ab03/header.jpg?t=1782286523",
+   "developers": [
+    "Pocketpair"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4031890/"
+  },
+  {
+   "appid": 3281420,
+   "name": "Paradise",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "레이싱",
+    "시뮬레이션",
+    "무료",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "PARADISE is a free-to-play life simulation game with limitless possibilities, realistic graphics, and advanced AI. Endless World, Endless Play.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3281420/header.jpg?t=1743681265",
+   "developers": [
+    "Ultra Games",
+    "Ultra Technologies"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3281420/"
+  },
+  {
+   "appid": 2359600,
+   "name": "Perfect New World",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Perfect New World is a Boundless World MMO Action RPG, where you shall become a Soul Tamer and search for the reincarnated Prime! Immerse yourself in the experience without loading screens as you overcome the dangerous challenges and unveil the mysteries this world has to offer!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2359600/header.jpg?t=1698896750",
+   "developers": [
+    "IRONCORE GAME STUDIO"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2359600/"
+  },
+  {
+   "appid": 4221910,
+   "name": "Plague Doctor: Life in Pestilence",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "From an unknown quack to a reputable Plague Doctor, watch the plague unfold before your eyes. Gather ingredients, brew remedies, expand your clinic, and perform surgeries alone or up to 4 player co-op. Will you uphold the Hippocratic Oath... or watch the world rot and darken with every death.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221910/7d83cdb4dbaba542e6163595d305dd85f553b737/header.jpg?t=1793217026",
+   "developers": [
+    "PST Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4221910/"
+  },
+  {
+   "appid": 4174160,
+   "name": "Project: Doors",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "What if every door opened into a world that shouldn’t exist? Project: Doors throws your squad into a shifting maze packed with traps, anomalies, and creatures you’d rather not meet. Stick together, solve strange puzzles - and try to escape in one piece.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4174160/5667599ad193be05f246a955042a5e0dfc66b7d9/header.jpg?t=1795181952",
+   "developers": [
+    "Teletower Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4174160/"
+  },
+  {
+   "appid": 763310,
+   "name": "Projekt Z: Beyond Order",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Battle the undead in this thrilling First-Person Zombie Shooter with robust character progression and weapon customization. Set around World War II, take on fast-paced missions as one of four survivors, each with their own unique abilities and role in Co-Op.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763310/header.jpg?t=1788032969",
+   "developers": [
+    "314 Arts"
+   ],
+   "steam_url": "https://store.steampowered.com/app/763310/"
+  },
+  {
+   "appid": 5072700,
+   "name": "Rerouted",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Stranded deep in the North, you have just one goal: make it home alive. Solo or with friends, fight the cold, hunt for food, set up camps, watch out for wildlife, and... try not to lose anyone along the way.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072700/bd45c7bf7de62fab6835b312d18b3ea5346168c6/header.jpg?t=1790774651",
+   "developers": [
+    "Tooman "
+   ],
+   "steam_url": "https://store.steampowered.com/app/5072700/"
+  },
+  {
+   "appid": 4821880,
+   "name": "Roco Kingdom",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "대규모 멀티플레이어",
+    "RPG",
+    "전략",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Roco Kingdom is a new evolution of open-world creature collecting games, where players become Rocos and set out to meet Jinies in the continent of Carosia. Discover 400+ unique Jinies in this living open world. Form bonds with them as you grow together.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821880/154e7b980954c5c213dc1cb28dd8afc5065bccbc/header.jpg?t=1793712557",
+   "developers": [
+    "Morefun Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4821880/"
+  },
+  {
+   "appid": 1994000,
+   "name": "Rogue Soulstone",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Harness the Rogue Soulstones to escape the grasp of a Void God. In this fast-paced Action RPG, whether playing solo or with friends, every run is unique. Explore different realms, master the playstyles of each Void Hunter and keep your sanity against the corruption of the void.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1994000/b76ccd0591afe7b6ecfae65eac00a09fce15002f/header.jpg?t=1764862441",
+   "developers": [
+    "Game Smithing Limited"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1994000/"
+  },
+  {
+   "appid": 3978820,
+   "name": "Rules of Engagement: The Grey State",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "A horror-infused extraction shooter for squads of three. Crush monster hordes with devastating firepower in co-op PvE, or take on rival squads for The Vertex in PvP. Choose your battle, push as far as you dare, and make it out alive.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3978820/5f8cfdeb9bb78a041d0f9e117b22fee7ea53eb12/header.jpg?t=1785417328",
+   "developers": [
+    "Grey State Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3978820/"
+  },
+  {
+   "appid": 2768300,
+   "name": "SCP",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Infiltrate breached SCP facilities in this tactical co-op horror extraction shooter. Survive surreal anomalies, recover forbidden intel, and escape.. or lose everything. The deeper you go, the stranger and deadlier it gets.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2768300/28e1418b8f61a92bf974c0040e3434a52848602f/header.jpg?t=1788981681",
+   "developers": [
+    "DHOLE."
+   ],
+   "steam_url": "https://store.steampowered.com/app/2768300/"
+  },
+  {
+   "appid": 3617830,
+   "name": "Scary Cargo",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "A co-op survival horror for 1–4 players — deliver cargo, stay alive, and trust no one for too long.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617830/468bd3adc9bd3da5de61647bc08a09f351206eef/header.jpg?t=1790102378",
+   "developers": [
+    "Nihat Özdemir"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3617830/"
+  },
+  {
+   "appid": 1051440,
+   "name": "Ship Builder",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Play with up to three companions and become the best shipwrights on this side of the globe! Explore and gather materials needed to build legendary ships! Soon they will call you a legend as well.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051440/header.jpg?t=1777992148",
+   "developers": [
+    "President Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1051440/"
+  },
+  {
+   "appid": 4095380,
+   "name": "Soulframe",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "무료"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "manual"
+   },
+   "short_description": "From the creators of Warframe emerges a new Fantasy Action RPG. Forge your legend with blade, bow, and magick as you lead the charge against a world-devouring corruption.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095380/3fb8986f870e6c87bb0da141b590b667056c5e59/header.jpg?t=1795193474",
+   "developers": [
+    "Digital Extremes"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4095380/"
+  },
+  {
+   "appid": 1255460,
+   "name": "Space Station 14",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "무료",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Disasters, enemies, and incompetence conspire to make each shift aboard the station a unique and hellish experience. Sign up today to explore intricate game mechanics and enjoy limitless player interaction! (Nanotrasen Inc. is not responsible for injury, death, or worse).",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255460/480dd0bcb786d9ff1372d490229640a82cb40701/header.jpg?t=1794915506",
+   "developers": [
+    "Space Wizards Federation"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1255460/"
+  },
+  {
+   "appid": 3260750,
+   "name": "Stage Fright",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 2,
+    "source": "auto"
+   },
+   "short_description": "From the makers of OVERCOOKED! comes an all new co-operative experience. Take your friend on an amazing adventure as you explore, solve escape rooms, overcome fiendish obstacles and unravel an ancient mystery.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260750/header.jpg?t=1788970696",
+   "developers": [
+    "Ghost Town Games Ltd."
+   ],
+   "steam_url": "https://store.steampowered.com/app/3260750/"
+  },
+  {
+   "appid": 1332100,
+   "name": "Starship Simulator",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "RPG",
+    "시뮬레이션",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Explore a scientifically accurate Milky Way galaxy and discover distant uncharted worlds, while having unrestricted access to every deck of your Magellan Class deep space exploration vessel. Interact with numerous fully simulated ship systems, or simply relax in the bar and watch the stars drift by.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332100/13dcc9e3cf533d5aa6320c170aba231723c48577/header.jpg?t=1782752212",
+   "developers": [
+    "Fleetyard Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1332100/"
+  },
+  {
+   "appid": 2165810,
+   "name": "Streets of Rogue 2",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Streets of Rogue 2 is a crazy, immersive RPG sandbox set in a vast randomly generated open world where freedom and fun are dialed up to 11. Fight, sneak, hack, farm, build, steal, or talk your way to power as you try to topple a corrupt president in countless possible ways – solo or with friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165810/header.jpg?t=1791798606",
+   "developers": [
+    "Matt Dabrowski"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2165810/"
+  },
+  {
+   "appid": 4604540,
+   "name": "TARAE: The Unbound",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": true
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "TARAE: The Unbound is an action RPG set in an Eastern dark fantasy world. Explore Taegwido, an island born upon the shattered boundaries of the Six Realms, and master the distinct combat styles and builds of six unique classes.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4604540/a629a9ec664628d71b542525f442b9926e449a2b/header.jpg?t=1795496326",
+   "developers": [
+    "Boundary"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4604540/"
+  },
+  {
+   "appid": 3516100,
+   "name": "Tenebyss",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "You are a scout of the True Order, an authoritarian regime ruling Teneria. Before you lies a vast realm of ruins, dungeons, and guarded towns, each with their own unique identity. Uncover the secrets of the realm with friends, or venture out alone.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/header.jpg?t=1796088216",
+   "developers": [
+    "Magnix Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3516100/"
+  },
+  {
+   "appid": 3184960,
+   "name": "The Defiant",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Heroic stories from the Chinese battlefields of World War II will be brought to life in the form of a FPS game.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184960/daf3468e52296bead72ad56ae362f7bfcaa5909c/header.jpg?t=1788319819",
+   "developers": [
+    "浩汤科技"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3184960/"
+  },
+  {
+   "appid": 3062170,
+   "name": "The Enigma Cases",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Uncover the truth behind America’s most mysterious murders of the 2000s in a 1–4 player co-op detective experience. Use special equipment to find hidden clues, track suspects in an open world, and interrogate them at the police station.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062170/header.jpg?t=1796127636",
+   "developers": [
+    "Red Core Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3062170/"
+  },
+  {
+   "appid": 3345210,
+   "name": "The Hidden Ones",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "무료"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The Hidden Ones is a 3D cinematic action-fighting game that's an adaptation of the martial arts franchise The Outcast.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345210/header.jpg?t=1792145985",
+   "developers": [
+    "Morefun Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3345210/"
+  },
+  {
+   "appid": 2550530,
+   "name": "The Legend of California",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The Legend of California is an open world, action-survival shooter set on the mythical Island of California during the gold rush era. Explore a vast, untamed frontier and forge your legacy alone or with friends.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550530/f696bb757fa0d384eeb2e828b03e4ca199d65ab4/header.jpg?t=1788227261",
+   "developers": [
+    "Kintsugiyama"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2550530/"
+  },
+  {
+   "appid": 4096780,
+   "name": "The Missing Tail",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "The Missing Tail is a cozy co-op adventure where you play as two cats exploring a lively medieval courtyard and castle.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4096780/54734143a7d48b8ba6d825d402ecefb7d2fdde4d/header.jpg?t=1789141296",
+   "developers": [
+    "Estoty LLC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4096780/"
+  },
+  {
+   "appid": 3223070,
+   "name": "Thief Simulator 3",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 2,
+    "source": "auto"
+   },
+   "short_description": "The Thief is back! Play solo or team up in CO-OP as a duo of thieves, plan the perfect hits, or improvise when things go wrong. From pickpocket to crime boss – only the best gangs will make it to the top.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/432fbe670fe99d153f86c1b6c461ef6ea72f5f2b/header.jpg?t=1791192032",
+   "developers": [
+    "Noble Muffins"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3223070/"
+  },
+  {
+   "appid": 4348760,
+   "name": "Totally Secure Airport",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 2,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Totally Secure Airport is a chaotic co-op sim where you play as an airport security guard. Search through weird luggage and decide who flies and who cries. Documents? Check. Suitcases? Shuffle. Find troublemakers with your friends, but be quick - the airplane is taking off soon!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348760/927c8308024d2461a680ad687efba5d500cc00cc/header.jpg?t=1794293495",
+   "developers": [
+    "Longpines Games"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4348760/"
+  },
+  {
+   "appid": 1967610,
+   "name": "Turok: Origins",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Play as the legendary Turok warriors to face off against ferocious dinosaurs and a terrifying alien threat that seeks to destroy all human life across the galaxy.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967610/2812e87028a98ee3ee38ec107f88c9e343023263/header.jpg?t=1793024519",
+   "developers": [
+    "Saber Interactive"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1967610/"
+  },
+  {
+   "appid": 1667040,
+   "name": "Under a Rock",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 10,
+    "source": "auto"
+   },
+   "short_description": "A procedural open-world survival craft game for 1-10 players. Explore a primitive but dangerous place with a different evolutionary path; here, wildlife is oversized, Neanderthals still exist, and curses are real.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667040/8796cc2b6fd723b428c33e85a26b46821debf675/header.jpg?t=1796043607",
+   "developers": [
+    "Nordic Trolls"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1667040/"
+  },
+  {
+   "appid": 306910,
+   "name": "Vaultbreakers",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "대규모 멀티플레이어",
+    "RPG"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 3,
+    "source": "auto"
+   },
+   "short_description": "Vaultbreakers is a top-down Extraction RPG where you go on PvE or PvPvE adventures. Build your haven, loot ancient artifacts that shape your playstyle, and explore a vast, corrupted world, alone or with friends. Use preparation, knowledge, and skills to clear your path to the Dragonvault.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306910/e7c12d31fdcc562b9ce402b7b1b4b0f7c98b40b6/header.jpg?t=1793959738",
+   "developers": [
+    "BetaDwarf"
+   ],
+   "steam_url": "https://store.steampowered.com/app/306910/"
+  },
+  {
+   "appid": 3511540,
+   "name": "Veil of Ashes",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "인디",
+    "전략"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Veil of Ashes is a real-time strategy game set in a dark universe with steam-powered war machines. Command infantry, tanks, and colossal behemoths across destructible battlefields. Build your army from a variety of units, and experience immersive single-player and multiplayer battles.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511540/978b891a98800bf8e7700f85d7ac4f0fbd4554da/header.jpg?t=1794478604",
+   "developers": [
+    "Greifenmaer"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3511540/"
+  },
+  {
+   "appid": 1792460,
+   "name": "We Kill Monsters",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "We Kill Monsters is a solo or co-op adventure set in a mysterious and massive pit. You are a Husk of Edinu, homunculi created to explore the depths and kill Angels.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792460/header.jpg?t=1778679136",
+   "developers": [
+    "Glass Revolver"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1792460/"
+  },
+  {
+   "appid": 3847920,
+   "name": "Wild n Chill",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "어드벤처",
+    "캐주얼",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "스포츠"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Wild n Chill is a laid-back wilderness escape where ya forage, hunt, and craft the off-grid cabin of your dreams. Far from the noise and nonsense, it’s just you, your trusty companion, and a pal or two.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3847920/a4ceaa7261fb3f8c194e6be0e7c14788d87cc953/header.jpg?t=1793747690",
+   "developers": [
+    "Wombat Brawler"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3847920/"
+  },
+  {
+   "appid": 3642910,
+   "name": "Wyldheart",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "Embark on bite-sized campaigns in this co-op action RPG set in a rustic fantasy world. Start from nothing, and freely build your character as you investigate rumors, explore strange ruins, and survive the dangers threatening the fallen Kingdom of Caerwyn.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3642910/9386115a28ae55011e9dd456efb3a5bcc13b2275/header.jpg?t=1795085225",
+   "developers": [
+    "Wayfinder Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3642910/"
+  },
+  {
+   "appid": 4210060,
+   "name": "ZERO Sievert 2",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": 1,
+    "max": 4,
+    "source": "auto"
+   },
+   "short_description": "ZERO Sievert 2 is a top-down PvE extraction shooter set in the ruined country of Zakov. Hunt alone or with a crew, face anomalies, bandits, and mutants, and make it out alive.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210060/29513774a11dce37cd7e3144d73fea15505e05df/header.jpg?t=1796325553",
+   "developers": [
+    "Underdog"
+   ],
+   "steam_url": "https://store.steampowered.com/app/4210060/"
+  },
+  {
+   "appid": 3371050,
+   "name": "Zeverland",
+   "release_raw": "Coming soon",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "시뮬레이션"
+   ],
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Welcome to Zeverland, survive & craft together with your friends in a deceptively cute apocalypse, with no limits! Everything is interactive like the real world—dismantle toilets, strap zombie heads to bats, or weld a bed to your RV. Then, try to repair bridges, make vaccines, and relight the world!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/7f12a8c631e55c6f7bd091620b09b96b76801e20/header.jpg?t=1796285698",
+   "developers": [
+    "Quantum Quirks"
+   ],
+   "steam_url": "https://store.steampowered.com/app/3371050/"
+  },
+  {
+   "appid": 1416070,
+   "name": "beta decay",
+   "release_raw": "To be announced",
+   "release_date": null,
+   "release_precision": "unknown",
+   "release_label_ko": "출시일 미정",
+   "genres_ko": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "beta decay is a dark, dystopian RPG where you can build spaceships, join factions, and fight for territory in a newly discovered star system. Become an engineer repairing starships, a mech pilot commanding war machines, to a syndicate leader, executing raids deep within a labyrinthic neon city.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416070/header.jpg?t=1780487874",
+   "developers": [
+    "Rotoscope Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/1416070/"
+  }
+ ],
+ "fetched_at": {
+  "4534960": "2026-12-04T01:02:08.962798+00:00",
+  "2719590": "2026-12-04T01:02:08.962798+00:00",
+  "1774880": "2026-12-04T01:02:08.962798+00:00",
+  "2109770": "2026-12-04T01:02:08.962798+00:00",
+  "1846700": "2026-12-04T01:02:08.962798+00:00",
+  "4095380": "2026-12-04T01:02:08.962798+00:00",
+  "2050420": "2026-12-04T01:02:08.962798+00:00",
+  "3710600": "2026-12-04T01:02:08.962798+00:00",
+  "2873440": "2026-12-04T01:02:08.962798+00:00",
+  "1340720": "2026-12-04T01:02:08.962798+00:00",
+  "2814860": "2026-12-04T01:02:08.962798+00:00",
+  "2582960": "2026-12-04T01:02:08.962798+00:00",
+  "2231020": "2026-12-04T01:02:08.962798+00:00",
+  "2340970": "2026-12-04T01:02:08.962798+00:00",
+  "1940080": "2026-12-04T01:02:08.962798+00:00",
+  "3978820": "2026-12-04T01:02:08.962798+00:00",
+  "2179480": "2026-12-04T01:02:08.962798+00:00",
+  "2861080": "2026-12-04T01:02:08.962798+00:00",
+  "1685960": "2026-12-04T01:02:08.962798+00:00",
+  "3864580": "2026-12-04T01:02:08.962798+00:00",
+  "2692660": "2026-12-04T01:02:08.962798+00:00",
+  "3517740": "2026-12-04T01:02:08.962798+00:00",
+  "3642910": "2026-12-04T01:02:08.962798+00:00",
+  "3337850": "2026-12-04T01:02:08.962798+00:00",
+  "3371050": "2026-12-04T01:02:08.962798+00:00",
+  "2239770": "2026-12-04T01:02:08.962798+00:00",
+  "1586260": "2026-12-04T01:02:08.962798+00:00",
+  "2454980": "2026-12-04T01:02:08.962798+00:00",
+  "3281420": "2026-12-04T01:02:08.962798+00:00",
+  "2849490": "2026-12-04T01:14:38.385798+00:00",
+  "4814120": "2026-12-04T01:14:38.385798+00:00",
+  "4767480": "2026-12-04T01:14:38.385798+00:00",
+  "4031890": "2026-12-04T01:14:38.385798+00:00",
+  "1818140": "2026-12-04T01:14:38.385798+00:00",
+  "2165810": "2026-12-04T01:14:38.385798+00:00",
+  "1416070": "2026-12-04T01:14:38.385798+00:00",
+  "5246700": "2026-12-04T01:14:38.385798+00:00",
+  "4258290": "2026-12-04T01:14:38.385798+00:00",
+  "4614080": "2026-12-04T01:14:38.385798+00:00",
+  "4369620": "2026-12-04T01:14:38.385798+00:00",
+  "3078150": "2026-12-04T01:14:38.385798+00:00",
+  "2437390": "2026-12-04T01:14:38.385798+00:00",
+  "1579420": "2026-12-04T01:14:38.385798+00:00",
+  "1667040": "2026-12-04T01:14:38.385798+00:00",
+  "3126410": "2026-12-04T01:14:38.385798+00:00",
+  "2800370": "2026-12-04T01:14:38.385798+00:00",
+  "3199500": "2026-12-04T01:14:38.385798+00:00",
+  "3092530": "2026-12-04T01:14:38.385798+00:00",
+  "3401960": "2026-12-04T01:14:38.385798+00:00",
+  "1572000": "2026-12-04T01:14:38.385798+00:00",
+  "3260750": "2026-12-04T01:14:38.385798+00:00",
+  "1388550": "2026-12-04T01:14:38.385798+00:00",
+  "4348760": "2026-12-04T01:14:38.385798+00:00",
+  "2708860": "2026-12-04T01:14:38.385798+00:00",
+  "4096780": "2026-12-04T01:14:38.385798+00:00",
+  "3767320": "2026-12-04T01:14:38.385798+00:00",
+  "3516100": "2026-12-04T01:14:38.385798+00:00",
+  "1963680": "2026-12-04T01:14:38.385798+00:00",
+  "1203170": "2026-12-04T01:14:38.385798+00:00",
+  "3184960": "2026-12-04T01:14:38.385798+00:00",
+  "3734220": "2026-12-04T01:14:38.385798+00:00",
+  "4910490": "2026-12-04T01:14:38.385798+00:00",
+  "1967610": "2026-12-04T01:14:38.385798+00:00",
+  "3209660": "2026-12-04T01:14:38.385798+00:00",
+  "4210060": "2026-12-04T01:14:38.385798+00:00",
+  "3942260": "2026-12-04T01:14:38.385798+00:00",
+  "2177510": "2026-12-04T01:14:38.385798+00:00",
+  "2885380": "2026-12-04T01:14:38.385798+00:00",
+  "3571870": "2026-12-04T01:14:38.385798+00:00",
+  "1670650": "2026-12-04T01:14:38.385798+00:00",
+  "2470010": "2026-12-04T01:14:38.385798+00:00",
+  "5362020": "2026-12-04T01:14:38.385798+00:00",
+  "306910": "2026-12-04T01:14:38.385798+00:00",
+  "2550530": "2026-12-04T01:14:38.385798+00:00",
+  "2024600": "2026-12-04T01:14:38.385798+00:00",
+  "3327430": "2026-12-04T01:14:38.385798+00:00",
+  "3079190": "2026-12-04T01:14:38.385798+00:00",
+  "2988120": "2026-12-04T01:14:38.385798+00:00",
+  "3524720": "2026-12-04T01:14:38.385798+00:00",
+  "3424730": "2026-12-04T01:14:38.385798+00:00",
+  "2768300": "2026-12-04T01:14:38.385798+00:00",
+  "3973300": "2026-12-04T01:14:38.385798+00:00",
+  "2359600": "2026-12-04T01:14:38.385798+00:00",
+  "895160": "2026-12-04T01:14:38.385798+00:00",
+  "4328440": "2026-12-04T01:14:38.385798+00:00",
+  "4465790": "2026-12-04T01:14:38.385798+00:00",
+  "3438920": "2026-12-04T01:14:38.385798+00:00",
+  "2131860": "2026-12-04T01:14:38.385798+00:00",
+  "2168390": "2026-12-04T01:14:38.385798+00:00",
+  "4920230": "2026-12-04T01:14:38.385798+00:00",
+  "3729700": "2026-12-04T01:14:38.385798+00:00",
+  "4039200": "2026-12-04T01:14:38.385798+00:00",
+  "3767660": "2026-12-04T01:14:38.385798+00:00",
+  "4504970": "2026-12-04T01:14:38.385798+00:00",
+  "4604540": "2026-12-04T01:14:38.385798+00:00",
+  "3847920": "2026-12-04T01:14:38.385798+00:00",
+  "2192380": "2026-12-04T01:14:38.385798+00:00",
+  "4452700": "2026-12-04T01:14:38.385798+00:00",
+  "4311530": "2026-12-04T01:14:38.385798+00:00",
+  "1699050": "2026-12-04T01:14:38.385798+00:00",
+  "2411280": "2026-12-04T01:14:38.385798+00:00",
+  "4221910": "2026-12-04T01:14:38.385798+00:00",
+  "3680170": "2026-12-04T01:14:38.385798+00:00",
+  "5159870": "2026-12-04T01:14:38.385798+00:00",
+  "3245140": "2026-12-04T01:14:38.385798+00:00",
+  "763310": "2026-12-04T01:14:38.385798+00:00",
+  "2402470": "2026-12-04T01:14:38.385798+00:00",
+  "3355360": "2026-12-04T01:14:38.385798+00:00",
+  "2365790": "2026-12-04T01:14:38.385798+00:00",
+  "3765640": "2026-12-04T01:14:38.385798+00:00",
+  "3062170": "2026-12-04T01:14:38.385798+00:00",
+  "3886530": "2026-12-04T01:14:38.385798+00:00",
+  "2512880": "2026-12-04T01:14:38.385798+00:00",
+  "3086590": "2026-12-04T01:14:38.385798+00:00",
+  "4119710": "2026-12-04T01:14:38.385798+00:00",
+  "3757140": "2026-12-04T01:14:38.385798+00:00",
+  "3345210": "2026-12-04T01:14:38.385798+00:00",
+  "3564490": "2026-12-04T01:14:38.385798+00:00",
+  "5275590": "2026-12-04T01:14:38.385798+00:00",
+  "4182190": "2026-12-04T01:14:38.385798+00:00",
+  "4824220": "2026-12-04T01:14:38.385798+00:00",
+  "2400840": "2026-12-04T01:14:38.385798+00:00",
+  "1994000": "2026-12-04T01:14:38.385798+00:00",
+  "2638690": "2026-12-04T01:14:38.385798+00:00",
+  "2303200": "2026-12-04T01:14:38.385798+00:00",
+  "3918200": "2026-12-04T01:14:38.385798+00:00",
+  "4821880": "2026-12-04T01:14:38.385798+00:00",
+  "4687860": "2026-12-04T01:14:38.385798+00:00",
+  "4139890": "2026-12-04T01:14:38.385798+00:00",
+  "4440650": "2026-12-04T01:14:38.385798+00:00",
+  "4213030": "2026-12-04T01:14:38.385798+00:00",
+  "2566700": "2026-12-04T01:14:38.385798+00:00",
+  "1332100": "2026-12-04T01:14:38.385798+00:00",
+  "3582810": "2026-12-04T01:14:38.385798+00:00",
+  "1255460": "2026-12-04T01:14:38.385798+00:00",
+  "4788240": "2026-12-04T01:14:38.385798+00:00",
+  "3617830": "2026-12-04T01:14:38.385798+00:00",
+  "3511540": "2026-12-04T01:14:38.385798+00:00",
+  "2710740": "2026-12-04T01:14:38.385798+00:00",
+  "3545560": "2026-12-04T01:14:38.385798+00:00",
+  "2468200": "2026-12-04T01:14:38.385798+00:00",
+  "3560050": "2026-12-04T01:14:38.385798+00:00",
+  "4502890": "2026-12-04T01:14:38.385798+00:00",
+  "1051440": "2026-12-04T01:14:38.385798+00:00",
+  "5072700": "2026-12-04T01:14:38.385798+00:00",
+  "3223070": "2026-12-04T01:14:38.385798+00:00",
+  "1675680": "2026-12-04T01:14:38.385798+00:00",
+  "1872800": "2026-12-04T01:14:38.385798+00:00",
+  "4174160": "2026-12-04T01:14:38.385798+00:00",
+  "4664240": "2026-12-04T01:14:38.385798+00:00",
+  "3647010": "2026-12-04T01:14:38.385798+00:00",
+  "3788110": "2026-12-04T01:14:38.385798+00:00",
+  "4713940": "2026-12-04T01:14:38.385798+00:00",
+  "1787230": "2026-12-04T01:14:38.385798+00:00",
+  "2353050": "2026-12-04T01:14:38.385798+00:00",
+  "4767090": "2026-12-04T01:14:38.385798+00:00",
+  "862750": "2026-12-04T01:14:38.385798+00:00",
+  "1891280": "2026-12-04T01:14:38.385798+00:00",
+  "2348250": "2026-12-04T01:14:38.385798+00:00",
+  "1747470": "2026-12-04T01:14:38.385798+00:00",
+  "1792460": "2026-12-04T01:14:38.385798+00:00",
+  "1924600": "2026-12-04T01:14:38.385798+00:00",
+  "2175840": "2026-12-04T01:14:38.385798+00:00",
+  "3333990": "2026-12-04T01:14:38.385798+00:00",
+  "4702700": "2026-12-04T01:14:38.385798+00:00",
+  "4822580": "2026-12-04T01:14:38.385798+00:00",
+  "4393700": "2026-12-04T01:14:38.385798+00:00",
+  "2708040": "2026-12-04T01:14:38.385798+00:00",
+  "3606970": "2026-12-04T01:14:38.385798+00:00",
+  "4859110": "2026-12-04T01:14:38.385798+00:00",
+  "3802140": "2026-12-04T01:14:38.385798+00:00"
+ }
+}
