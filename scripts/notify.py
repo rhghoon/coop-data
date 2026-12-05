@@ -57,6 +57,8 @@ def find_events(old, new, today, already_ran_today):
 
         if not (o and n):
             continue  # 새로 생긴 게임 / 사라진 게임은 비교 불가
+        if n.get("released"):
+            continue  # 이미 출시된 게임은 출시일 확정·변경 알림 안 보냄 (출시되며 날짜가 정해지는 경우)
 
         # 2) 출시일 확정
         if o.get("release_precision") != "day" and n.get("release_precision") == "day":
@@ -108,7 +110,7 @@ def main():
     if args.test:
         if not args.test.isdigit():
             parser.error("--test 에는 숫자 appid 만 넣어주세요")
-        events = [(args.test, "🔔 시험 알림", "협동게임 알림 테스트예요. 누르면 게임 화면이 열려요.")]
+        events = [(args.test, "🔔 시험 알림", "같이할래 테스트예요. 누르면 게임 화면이 열려요.")]
     else:
         if not (args.old and args.new):
             parser.error("--old 와 --new 를 함께 주거나 --test 를 주세요")

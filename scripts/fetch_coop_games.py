@@ -1,10 +1,12 @@
 """
-출시 예정 '온라인 협동' Steam 게임 목록을 모아 docs/games.json 으로 저장하는 스크립트
+출시 예정 협동(온라인·로컬) Steam 게임 목록을 모아 docs/games.json 으로 저장하는 스크립트
 
 - 외부 라이브러리 없이 파이썬 기본 기능만 사용 (pip 설치 불필요)
-- 1) Steam 검색(위시리스트 인기순 + 온라인 협동)에서 게임 ID 수집
-- 2) 게임별 상세 정보(appdetails) 조회 → 출시일·장르·한국어 지원·인원 정리
-- 3) 이전 결과(docs/games.json)를 캐시로 재사용해 Steam 호출 횟수 절약
+- 1) Steam 검색(위시리스트 인기순)을 온라인 협동(38)·로컬 협동(39)으로 각각 해서 인기순으로 합침
+     + data/manual_include.json 에 넣은 appid 는 순위와 상관없이 포함
+- 2) 게임별 상세 정보(appdetails) 조회 → 출시일·장르·한국어 지원·인원·협동 방식 정리
+- 3) 출시된 게임은 출시일부터 30일 동안 released: true 로 남기고, 지나면 삭제
+- 4) 이전 결과(docs/games.json)를 캐시로 재사용해 Steam 호출 횟수 절약
 
 실행 예:
     python scripts/fetch_coop_games.py                 # 기본값
@@ -27,11 +29,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent          # 저장소 최상위 폴더
 OUTPUT_PATH = ROOT / "docs" / "games.json"             # GitHub Pages 로 공개될 파일
 MANUAL_PATH = ROOT / "data" / "manual_players.json"    # 직접 입력한 플레이 인원
+INCLUDE_PATH = ROOT / "data" / "manual_include.json"   # 순위와 상관없이 꼭 넣을 appid
 
 SEARCH_URL = "https://store.steampowered.com/search/results/"
 DETAILS_URL = "https://store.steampowered.com/api/appdetails"
 
-ONLINE_COOP_CATEGORY = 38      # Steam 카테고리 ID: 온라인 협동(Online Co-op)
+# Steam 카테고리 ID (It Takes Two appdetails 로 확인, 2026-12-05)
+# 24(Shared/Split Screen)는 경쟁(PvP) 화면 분할도 포함돼서 쓰지 않음
+ONLINE_COOP_CATEGORY = 38      # Online Co-op
+LOCAL_COOP_CATEGORY = 39       # Shared/Split Screen Co-op (한 화면·화면 분할 협동)
+COOP_MODES = {ONLINE_COOP_CATEGORY: "online", LOCAL_COOP_CATEGORY: "local"}
+RELEASED_KEEP_DAYS = 30        # 출시 후 '최근 출시'로 남겨두는 기간
 DETAIL_DELAY_SEC = 1.6         # appdetails 호출 간격 (약 5분 200회 제한 대응)
 CACHE_DAYS = 3                 # 상세 정보를 다시 받기 전까지 재사용하는 기간
 USER_AGENT = "CoopRadarBot/1.0 (+https://github.com/)"  # 봇 식별용
@@ -82,8 +90,8 @@ def http_get_json(url, params, retries=4):
 
 
 # ───────────────────────── 1) 게임 ID 수집 ─────────────────────────
-def fetch_upcoming_coop_ids(max_count, tag=None):
-    """Steam 검색 결과에서 '출시 예정 + 온라인 협동' 게임 ID 목록을 인기순으로 가져옴 (tag: 태그 ID로 좁히기)"""
+def fetch_upcoming_coop_ids(max_count, category=ONLINE_COOP_CATEGORY, tag=None):
+    """Steam 검색 결과에서 '출시 예정 + 협동(category)' 게임 ID 목록을 인기순으로 가져옴 (tag: 태그 ID로 좁히기)"""
     ids, start, page_size = [], 0, 100
     while len(ids) < max_count:
         params = {
@@ -91,7 +99,7 @@ def fetch_upcoming_coop_ids(max_count, tag=None):
             "start": start,
             "count": page_size,
             "filter": "popularwishlist",         # 위시리스트 인기순(출시 예정 위주) — 출시 여부는 appdetails coming_soon 으로 재검사
-            "category3": ONLINE_COOP_CATEGORY,   # 온라인 협동
+            "category3": category,               # 38 온라인 협동 / 39 로컬 협동
             "infinite": 1,                       # JSON 형태로 응답 받기
             "ignore_preferences": 1,
             "ndl": 1,
@@ -117,6 +125,34 @@ def fetch_upcoming_coop_ids(max_count, tag=None):
             break
         time.sleep(1.0)
     return ids[:max_count]
+
+
+def merge_popularity(a, b):
+    """인기순 목록 두 개(온라인·로컬)를 하나의 인기순으로 합침
+    두 검색은 같은 전체 인기순에서 걸러낸 것이라, 양쪽에 다 있는 게임을 기준점으로 삼아
+    한쪽에만 있는 게임을 다음 기준점 바로 앞에 끼워 넣음
+    shortcut: 기준점 사이 순서는 추정, Steam 이 인기 점수를 주면 그걸로 정렬
+    """
+    in_a, pos_b = set(a), {x: i for i, x in enumerate(b)}
+    out, seen, j = [], set(), 0
+
+    def add(x):
+        if x not in seen:
+            seen.add(x)
+            out.append(x)
+
+    for x in a:
+        if x in pos_b and pos_b[x] >= j:   # 기준점: b 에서 그 앞에 있는 b 전용 게임부터 넣기
+            while j < pos_b[x]:
+                if b[j] not in in_a:
+                    add(b[j])
+                j += 1
+            j += 1
+        add(x)
+    for x in b[j:]:
+        if x not in in_a:
+            add(x)
+    return out
 
 
 # ───────────────────────── 2) 상세 정보 정리 ─────────────────────────
@@ -266,24 +302,48 @@ def build_game(appid, data, manual):
         "header_image": data.get("header_image", ""),   # Steam 이미지 링크(직접 저장 안 함)
         "developers": data.get("developers") or [],
         "steam_url": f"https://store.steampowered.com/app/{appid}/",
+        # 협동 방식: online(온라인 협동) / local(한 화면·화면 분할)
+        "coop_modes": coop_modes_of(data),
+        "released": False,
     }
 
 
-def fetch_details(appid):
-    """게임 1개의 상세 정보 조회. 조건에 안 맞으면 None"""
+def coop_modes_of(data):
+    cat_ids = {c.get("id") for c in data.get("categories") or []}
+    return [mode for cat, mode in COOP_MODES.items() if cat in cat_ids]
+
+
+def released_date_of(data, today):
+    """출시된 게임의 출시일 (일 단위 날짜가 없으면 오늘을 출시일로 봄)"""
+    rel = parse_release((data.get("release_date") or {}).get("date", ""))
+    if rel["precision"] == "day" and rel["date"] <= today:
+        return rel["date"]
+    return today
+
+
+def mark_released(game, released_date):
+    game["released"] = True
+    game["released_date"] = released_date
+    game["popularity_rank"] = None   # 인기 순위·TOP 10 은 출시 예정 게임만
+    return game
+
+
+def fetch_details(appid, require_coop=True):
+    """게임 1개의 상세 정보 조회. 정식 게임이 아니거나 협동 카테고리가 없으면 None
+    출시된 게임도 돌려줌 (coming_soon=False) → 호출한 쪽에서 30일 유지 여부 판단
+    require_coop=False: manual_include 게임 (출시 예정 조건만 검사)
+    """
     res = http_get_json(DETAILS_URL, {"appids": appid, "l": "english", "cc": "KR"})
     entry = (res or {}).get(str(appid)) or {}
     if not entry.get("success"):
         return None
     data = entry.get("data") or {}
-    # 정식 게임 + 출시 예정 + 온라인 협동 카테고리인 것만 통과
     if data.get("type") != "game":
         return None
+    if require_coop and not coop_modes_of(data):
+        return None
     if not (data.get("release_date") or {}).get("coming_soon"):
-        return None
-    cat_ids = {c.get("id") for c in data.get("categories") or []}
-    if ONLINE_COOP_CATEGORY not in cat_ids:
-        return None
+        return data   # 출시됨: 한국어 설명은 이전 캐시 것을 그대로 씀
     # 조건 통과한 게임만 한국어 설명을 한 번 더 요청 (번역 없으면 Steam 이 영어를 줌 → 한글 있을 때만 저장)
     time.sleep(DETAIL_DELAY_SEC)
     ko = http_get_json(DETAILS_URL, {"appids": appid, "l": "koreana", "cc": "KR"})
@@ -308,69 +368,114 @@ def sort_key(g):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-search", type=int, default=400, help="검색에서 가져올 최대 게임 수(인기순)")
-    parser.add_argument("--max-details", type=int, default=150, help="한 번 실행 시 새로 조회할 상세 정보 최대 수")
+    parser.add_argument("--max-search", type=int, default=600, help="검색에서 가져올 최대 게임 수(인기순, 온라인·로컬 합친 뒤)")
+    parser.add_argument("--max-details", type=int, default=250, help="한 번 실행 시 새로 조회할 상세 정보 최대 수")
     args = parser.parse_args()
 
     now = datetime.now(timezone.utc)
+    today = now.date().isoformat()
     manual = {str(k): v for k, v in load_json(MANUAL_PATH, {}).items() if not str(k).startswith("_")}
+    includes = [str(x) for x in load_json(INCLUDE_PATH, {}).get("appids", [])]
 
     # 이전 결과를 캐시로 사용 (appid → {game, fetched_at})
     prev = load_json(OUTPUT_PATH, {})
     cache = {str(g["appid"]): g for g in prev.get("games", [])}
     fetched_at = prev.get("fetched_at", {})   # appid → 마지막 조회 시각
 
-    print("1) 출시 예정 온라인 협동 게임 검색")
-    ids = fetch_upcoming_coop_ids(args.max_search)
-    if not ids:
+    print("1) 출시 예정 협동 게임 검색 (온라인 38 / 로컬 39)")
+    online_ids = fetch_upcoming_coop_ids(args.max_search, ONLINE_COOP_CATEGORY)
+    local_ids = fetch_upcoming_coop_ids(args.max_search, LOCAL_COOP_CATEGORY)
+    if not online_ids:
         print("검색 결과 없음 → 기존 파일 유지하고 종료")
         sys.exit(1)
+    ids = merge_popularity(online_ids, local_ids)[:args.max_search]
+    ranked = set(ids)
+    search_modes = {}   # 검색 결과로 알 수 있는 협동 방식 (옛 캐시에 coop_modes 가 없을 때 사용)
+    for appid in online_ids:
+        search_modes.setdefault(appid, set()).add("online")
+    for appid in local_ids:
+        search_modes.setdefault(appid, set()).add("local")
+    # 직접 넣은 게임 + 이전에 있던 게임(출시 여부 확인용)도 같이 처리
+    candidates = ids + [x for x in includes if x not in ranked]
+    candidates += [x for x in cache if x not in set(candidates)]
 
     print(f"2) 상세 정보 조회 (새로 조회 최대 {args.max_details}개)")
     games, new_fetched, calls = [], {}, 0
-    for i, appid in enumerate(ids, start=1):
+    for i, appid in enumerate(candidates, start=1):
+        old = cache.get(appid)
         last = fetched_at.get(appid)
         fresh = last and now - datetime.fromisoformat(last) < timedelta(days=CACHE_DAYS)
-        # 새 필드(short_description_ko) 추가 전 캐시는 한도와 상관없이 한 번 다시 조회
-        # shortcut: 1회성 전체 재조회(약 20분), 옛 캐시가 사라지면 이 줄 삭제 가능
-        outdated = appid in cache and "short_description_ko" not in cache[appid]
+        listed = appid in ranked or appid in includes
 
-        # 최근에 받은 정보가 있거나 호출 한도를 넘었으면 캐시 사용
-        if appid in cache and not outdated and (fresh or calls >= args.max_details):
-            game = cache[appid]
+        # 이미 출시 처리된 게임: 다시 조회하지 않고 30일 지나면 삭제
+        if old and old.get("released"):
+            if date_diff_days(today, old["released_date"]) <= RELEASED_KEEP_DAYS:
+                games.append(old)
+                new_fetched[appid] = last
+            continue
+
+        # 최근에 받은 정보가 있거나 호출 한도를 넘었으면 캐시 사용 (목록에 있는 게임만)
+        if old and listed and (fresh or calls >= args.max_details):
             if appid in manual:  # 직접 입력 인원은 항상 최신 값 반영
-                game["players"] = {**manual[appid], "source": "manual"}
-            games.append(game)
+                old["players"] = {**manual[appid], "source": "manual"}
+            games.append(old)
             new_fetched[appid] = last
             continue
-        if calls >= args.max_details and not outdated:
-            continue  # 한도 초과 + 캐시 없음 → 다음 실행 때 조회
+        # 목록 밖으로 빠진 옛 게임은 한도와 상관없이 확인 (출시됐으면 남기고 아니면 삭제). 새 게임은 한도 안에서만
+        if calls >= args.max_details and not old:
+            continue
 
         calls += 1
-        data = fetch_details(appid)
+        data = fetch_details(appid, require_coop=appid not in includes)
         time.sleep(DETAIL_DELAY_SEC)
-        if data:
+        if not data:
+            print(f"  [{i}/{len(candidates)}] - {appid} 제외(조건 불일치/조회 실패)")
+            continue
+        if (data.get("release_date") or {}).get("coming_soon"):
+            if not listed:
+                continue   # 아직 출시 전인데 인기 목록에서 빠짐 → 삭제
             games.append(build_game(appid, data, manual))
             new_fetched[appid] = now.isoformat()
-            print(f"  [{i}/{len(ids)}] O {data.get('name')}")
-        else:
-            print(f"  [{i}/{len(ids)}] - {appid} 제외(조건 불일치/조회 실패)")
+            print(f"  [{i}/{len(candidates)}] O {data.get('name')}")
+            continue
+        # 출시됨: 출시일부터 30일 안이면 '최근 출시'로 남김 (예전 정보·한국어 설명 유지)
+        released_date = released_date_of(data, today)
+        if date_diff_days(today, released_date) > RELEASED_KEEP_DAYS:
+            continue
+        game = build_game(appid, data, manual)
+        if old:
+            game["short_description_ko"] = old.get("short_description_ko")
+            game["tags_ko"] = old.get("tags_ko", [])
+        games.append(mark_released(game, released_date))
+        new_fetched[appid] = now.isoformat()
+        print(f"  [{i}/{len(candidates)}] ★ 출시됨 {data.get('name')} ({released_date})")
 
-    print("3) 태그별 검색 → tags_ko")
+    # 옛 캐시(coop_modes 없음)는 검색 결과로 협동 방식 채우기. 예전엔 온라인 협동만 모았으므로 기본 online
+    for g in games:
+        modes = set(g["coop_modes"] if "coop_modes" in g else ["online"]) | search_modes.get(str(g["appid"]), set())
+        g["coop_modes"] = [m for m in ("online", "local") if m in modes]
+        g.setdefault("released", False)
+
+    print("3) 태그별 검색 → tags_ko (출시된 게임은 기존 태그 유지)")
     tags_by_id = {}
     for tag_id, ko in TAG_KO.items():
-        for appid in fetch_upcoming_coop_ids(2000, tag=tag_id):
-            tags_by_id.setdefault(appid, set()).add(ko)
-        time.sleep(1.0)
+        for category in COOP_MODES:
+            for appid in fetch_upcoming_coop_ids(2000, category, tag=tag_id):
+                tags_by_id.setdefault(appid, set()).add(ko)
+            time.sleep(1.0)
     for g in games:
-        g["tags_ko"] = sorted(tags_by_id.get(str(g["appid"]), set()))
+        if not g["released"]:
+            g["tags_ko"] = sorted(tags_by_id.get(str(g["appid"]), set()))
 
-    # 인기 순위: 검색(위시리스트 인기순) 결과 순서대로 1위부터. 조건에 안 맞아 빠진 게임은 건너뛰고 번호를 이어 붙임
-    order = {appid: i for i, appid in enumerate(ids)}
-    for rank, g in enumerate(sorted(games, key=lambda g: order[str(g["appid"])]), start=1):
+    # 인기 순위: 출시 예정 게임만, 합친 인기순 그대로 1위부터 (직접 넣은 순위 밖 게임은 맨 뒤)
+    order = {appid: i for i, appid in enumerate(candidates)}
+    upcoming = [g for g in games if not g["released"]]
+    for g in games:
+        if g["released"]:
+            g["popularity_rank"] = None
+    for rank, g in enumerate(sorted(upcoming, key=lambda g: order[str(g["appid"])]), start=1):
         g["popularity_rank"] = rank
 
-    # 이미 출시돼 사라진 게임은 자동으로 빠짐 (검색 결과에 없으므로)
     games.sort(key=sort_key)
     result = {
         "updated_at": now.isoformat(),
@@ -382,7 +487,15 @@ def main():
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"4) 저장 완료: {OUTPUT_PATH} ({len(games)}개, 이번 상세 조회 {calls}회)")
+    local = sum("local" in g["coop_modes"] for g in games)
+    released = sum(g["released"] for g in games)
+    print(f"4) 저장 완료: {OUTPUT_PATH} ({len(games)}개 = 출시 예정 {len(upcoming)} + 최근 출시 {released}, "
+          f"로컬 협동 {local}, 이번 상세 조회 {calls}회)")
+
+
+def date_diff_days(a, b):
+    """a - b 일수 (YYYY-MM-DD)"""
+    return (datetime.fromisoformat(a) - datetime.fromisoformat(b)).days
 
 
 if __name__ == "__main__":

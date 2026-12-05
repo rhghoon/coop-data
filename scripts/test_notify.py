@@ -32,4 +32,8 @@ assert "12월 20일 → 1월 10일" in dict((a, b) for a, _, b in events)["2"]
 again = find_events(old, new, TODAY, already_ran_today=True)
 assert {a for a, _, _ in again} == {"1", "2"}, again
 
+# 출시되며 날짜가 정해진 게임(released)은 '출시일 확정' 알림 안 보냄
+rel_new = {"7": {**g(7, "2026-12-03", "day"), "released": True}}
+assert find_events({"7": g(7, "2026-12-01", "month")}, rel_new, TODAY, False) == []
+
 print("OK")
