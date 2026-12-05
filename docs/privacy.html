@@ -13,9 +13,9 @@
 </head>
 <body>
 <h1>같이할래 개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 5일</p>
+<p class="muted">시행일: 2026년 12월 6일 (광고 관련 내용 추가)</p>
 
-<p>「같이할래」(이하 "앱")는 출시 예정인 온라인 협동 게임 정보를 보여주고, 사용자가 찜한 게임의 출시 소식을 알려주는 무료 앱입니다.
+<p>「같이할래」(이하 "앱")는 출시 예정인 협동 게임 정보를 보여주고, 사용자가 찜한 게임의 출시 소식을 알려주는 무료 앱입니다.
 앱은 회원가입이 없으며, 이름·이메일·전화번호·위치 등 사용자를 직접 알아볼 수 있는 정보를 수집하지 않습니다.</p>
 
 <h2>1. 처리하는 정보</h2>
@@ -36,8 +36,22 @@
     <td>찜 탭 표시</td>
     <td>사용자 기기 안에만 저장 (외부 전송 없음)</td>
   </tr>
+  <tr>
+    <td>광고 ID (Android 광고 ID), IP 주소, 기기·앱 정보, 광고 노출·클릭 기록</td>
+    <td>앱 안 배너 광고 표시, 광고 성과 측정, 부정 클릭 방지 (Google AdMob이 수집·처리)</td>
+    <td>Google</td>
+  </tr>
 </table>
-<p>위 정보는 알림 기능에만 사용하며, 광고·분석·판매 목적으로 사용하거나 제3자에게 판매하지 않습니다. 앱에는 광고와 사용 통계 수집 기능이 없습니다.</p>
+<p>푸시 알림 관련 정보는 알림 기능에만 사용합니다. 개발자는 위 정보를 직접 수집·열람하거나 제3자에게 판매하지 않습니다.
+광고 정보는 Google AdMob이 Google 정책에 따라 처리합니다. 앱에는 별도의 사용 통계 수집 기능이 없습니다.</p>
+
+<h2>광고</h2>
+<p>앱은 무료 운영을 위해 Google AdMob 배너 광고를 표시합니다. AdMob은 광고를 보여주고 성과를 측정하기 위해 광고 ID 등 위 표의 정보를 사용할 수 있으며,
+사용자의 관심사에 맞춘 광고(맞춤 광고)를 보여줄 수 있습니다.</p>
+<ul>
+  <li>맞춤 광고 끄기·광고 ID 삭제: 휴대폰 <b>설정 → Google → 광고</b> (기기마다 메뉴 이름이 다를 수 있음)</li>
+  <li>Google의 광고 데이터 처리: <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+</ul>
 
 <h2>2. 운영 서버 없음</h2>
 <p>앱 개발자는 별도의 서버를 운영하지 않습니다. 게임 정보는 GitHub Pages에 공개된 파일(games.json)에서 내려받고,
@@ -45,6 +59,8 @@
 
 <h2>3. 외부 서비스</h2>
 <ul>
+  <li><b>Google AdMob</b>: 배너 광고 표시 (<a href="https://policies.google.com/technologies/partner-sites">파트너 사이트·앱의 Google 데이터 사용</a>)</li>
+  <li><b>Google ML Kit 번역</b>: 게임 설명을 기기 안에서 한국어로 번역 (번역할 글은 기기 밖으로 보내지 않으며, 처음 한 번 Google 서버에서 번역 모델을 내려받습니다)</li>
   <li><b>Google Firebase Cloud Messaging</b>: 푸시 알림 전송 (<a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a>)</li>
   <li><b>GitHub Pages</b>: 게임 정보 파일 제공 (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>)</li>
   <li><b>Steam 이미지 서버</b>: 게임 이미지 표시를 위해 Steam 서버에서 이미지를 직접 불러옵니다</li>
