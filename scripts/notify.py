@@ -110,7 +110,7 @@ def main():
     if args.test:
         if not args.test.isdigit():
             parser.error("--test 에는 숫자 appid 만 넣어주세요")
-        events = [(args.test, "🔔 시험 알림", "같이할래 테스트예요. 누르면 게임 화면이 열려요.")]
+        events = [(args.test, "🔔 시험 알림", "게임어때 테스트예요. 누르면 게임 화면이 열려요.")]
     else:
         if not (args.old and args.new):
             parser.error("--old 와 --new 를 함께 주거나 --test 를 주세요")
