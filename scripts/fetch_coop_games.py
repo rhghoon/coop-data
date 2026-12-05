@@ -50,6 +50,8 @@ TAG_KO = {
     7108: "파티", 7178: "파티",   # Party + Party Game 둘 다 '파티'
 }
 
+HANGUL = re.compile(r"[가-힣]")
+
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun",
      "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
@@ -260,6 +262,7 @@ def build_game(appid, data, manual):
         "korean": parse_korean(data.get("supported_languages", "")),
         "players": players,
         "short_description": strip_html(data.get("short_description", "")),
+        "short_description_ko": data.get("_short_ko"),   # 한국어 설명 (없으면 null → 앱에서 번역)
         "header_image": data.get("header_image", ""),   # Steam 이미지 링크(직접 저장 안 함)
         "developers": data.get("developers") or [],
         "steam_url": f"https://store.steampowered.com/app/{appid}/",
@@ -281,6 +284,11 @@ def fetch_details(appid):
     cat_ids = {c.get("id") for c in data.get("categories") or []}
     if ONLINE_COOP_CATEGORY not in cat_ids:
         return None
+    # 조건 통과한 게임만 한국어 설명을 한 번 더 요청 (번역 없으면 Steam 이 영어를 줌 → 한글 있을 때만 저장)
+    time.sleep(DETAIL_DELAY_SEC)
+    ko = http_get_json(DETAILS_URL, {"appids": appid, "l": "koreana", "cc": "KR"})
+    ko_desc = strip_html((((ko or {}).get(str(appid)) or {}).get("data") or {}).get("short_description", ""))
+    data["_short_ko"] = ko_desc if HANGUL.search(ko_desc) else None
     return data
 
 
@@ -323,9 +331,9 @@ def main():
     for i, appid in enumerate(ids, start=1):
         last = fetched_at.get(appid)
         fresh = last and now - datetime.fromisoformat(last) < timedelta(days=CACHE_DAYS)
-        # price 필드 추가 전 캐시는 한도와 상관없이 한 번 다시 조회
-        # shortcut: 1회성 전체 재조회(약 10분), price 없는 캐시가 사라지면 이 줄 삭제 가능
-        outdated = appid in cache and "price" not in cache[appid]
+        # 새 필드(short_description_ko) 추가 전 캐시는 한도와 상관없이 한 번 다시 조회
+        # shortcut: 1회성 전체 재조회(약 20분), 옛 캐시가 사라지면 이 줄 삭제 가능
+        outdated = appid in cache and "short_description_ko" not in cache[appid]
 
         # 최근에 받은 정보가 있거나 호출 한도를 넘었으면 캐시 사용
         if appid in cache and not outdated and (fresh or calls >= args.max_details):
