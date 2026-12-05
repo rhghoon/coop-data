@@ -365,6 +365,11 @@ def main():
     for g in games:
         g["tags_ko"] = sorted(tags_by_id.get(str(g["appid"]), set()))
 
+    # 인기 순위: 검색(위시리스트 인기순) 결과 순서대로 1위부터. 조건에 안 맞아 빠진 게임은 건너뛰고 번호를 이어 붙임
+    order = {appid: i for i, appid in enumerate(ids)}
+    for rank, g in enumerate(sorted(games, key=lambda g: order[str(g["appid"])]), start=1):
+        g["popularity_rank"] = rank
+
     # 이미 출시돼 사라진 게임은 자동으로 빠짐 (검색 결과에 없으므로)
     games.sort(key=sort_key)
     result = {
