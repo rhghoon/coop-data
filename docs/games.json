@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T00:14:47.275223+00:00",
+ "updated_at": "2026-12-05T01:43:01.491900+00:00",
  "source": "Steam Store (Valve와 무관한 비공식 앱)",
  "count": 382,
  "games": [
@@ -36,7 +36,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 283
   },
   {
    "appid": 4170840,
@@ -69,7 +70,8 @@
    "steam_url": "https://store.steampowered.com/app/4170840/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 240
   },
   {
    "appid": 2022610,
@@ -102,7 +104,8 @@
    "steam_url": "https://store.steampowered.com/app/2022610/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 364
   },
   {
    "appid": 4534960,
@@ -133,7 +136,8 @@
     "FLEXUS"
    ],
    "steam_url": "https://store.steampowered.com/app/4534960/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 1
   },
   {
    "appid": 1792390,
@@ -170,7 +174,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 379
   },
   {
    "appid": 3810050,
@@ -201,7 +206,8 @@
     "Furkan Sarıhan"
    ],
    "steam_url": "https://store.steampowered.com/app/3810050/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 254
   },
   {
    "appid": 3664440,
@@ -236,7 +242,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 210
   },
   {
    "appid": 2975680,
@@ -270,7 +277,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 236
   },
   {
    "appid": 3939120,
@@ -304,7 +312,8 @@
    "steam_url": "https://store.steampowered.com/app/3939120/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 299
   },
   {
    "appid": 4182190,
@@ -337,7 +346,8 @@
    "steam_url": "https://store.steampowered.com/app/4182190/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 120
   },
   {
    "appid": 2402470,
@@ -370,7 +380,8 @@
    "steam_url": "https://store.steampowered.com/app/2402470/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 107
   },
   {
    "appid": 3918200,
@@ -400,7 +411,8 @@
     "Team DF"
    ],
    "steam_url": "https://store.steampowered.com/app/3918200/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 126
   },
   {
    "appid": 5538020,
@@ -432,7 +444,8 @@
    "steam_url": "https://store.steampowered.com/app/5538020/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 356
   },
   {
    "appid": 4787480,
@@ -469,7 +482,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 341
   },
   {
    "appid": 5117550,
@@ -504,7 +518,8 @@
    "steam_url": "https://store.steampowered.com/app/5117550/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 198
   },
   {
    "appid": 4139890,
@@ -540,7 +555,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 125
   },
   {
    "appid": 3734220,
@@ -572,7 +588,8 @@
    "steam_url": "https://store.steampowered.com/app/3734220/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 60
   },
   {
    "appid": 2481240,
@@ -603,7 +620,8 @@
     "Dionic Software"
    ],
    "steam_url": "https://store.steampowered.com/app/2481240/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 380
   },
   {
    "appid": 5208540,
@@ -636,7 +654,8 @@
    "steam_url": "https://store.steampowered.com/app/5208540/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 183
   },
   {
    "appid": 4824220,
@@ -670,7 +689,8 @@
    "tags_ko": [
     "파티",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 119
   },
   {
    "appid": 4452700,
@@ -699,7 +719,8 @@
     "RedOctane Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4452700/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 98
   },
   {
    "appid": 5246700,
@@ -729,7 +750,8 @@
     "RBGames"
    ],
    "steam_url": "https://store.steampowered.com/app/5246700/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 36
   },
   {
    "appid": 4830110,
@@ -765,7 +787,8 @@
    "tags_ko": [
     "공포",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 276
   },
   {
    "appid": 2786760,
@@ -800,7 +823,8 @@
    "steam_url": "https://store.steampowered.com/app/2786760/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 189
   },
   {
    "appid": 2692660,
@@ -833,7 +857,8 @@
    "steam_url": "https://store.steampowered.com/app/2692660/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 21
   },
   {
    "appid": 2242340,
@@ -867,7 +892,8 @@
    "steam_url": "https://store.steampowered.com/app/2242340/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 366
   },
   {
    "appid": 2958550,
@@ -901,7 +927,8 @@
    "steam_url": "https://store.steampowered.com/app/2958550/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 351
   },
   {
    "appid": 1808160,
@@ -934,7 +961,8 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 309
   },
   {
    "appid": 3086590,
@@ -965,7 +993,8 @@
     "WOLCEN Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/3086590/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 114
   },
   {
    "appid": 2620450,
@@ -1001,7 +1030,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 329
   },
   {
    "appid": 4440650,
@@ -1034,7 +1064,8 @@
     "Polnoch"
    ],
    "steam_url": "https://store.steampowered.com/app/4440650/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 129
   },
   {
    "appid": 4374530,
@@ -1070,7 +1101,8 @@
    "steam_url": "https://store.steampowered.com/app/4374530/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 294
   },
   {
    "appid": 4186890,
@@ -1102,7 +1134,8 @@
     "Outlier"
    ],
    "steam_url": "https://store.steampowered.com/app/4186890/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 235
   },
   {
    "appid": 2988120,
@@ -1139,7 +1172,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 78
   },
   {
    "appid": 4108680,
@@ -1171,7 +1205,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 220
   },
   {
    "appid": 2751070,
@@ -1207,7 +1242,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 242
   },
   {
    "appid": 1482470,
@@ -1241,7 +1277,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 345
   },
   {
    "appid": 3620530,
@@ -1274,7 +1311,8 @@
    "steam_url": "https://store.steampowered.com/app/3620530/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 262
   },
   {
    "appid": 4228630,
@@ -1310,7 +1348,8 @@
     "공포",
     "생존",
     "파티"
-   ]
+   ],
+   "popularity_rank": 266
   },
   {
    "appid": 2915770,
@@ -1343,7 +1382,8 @@
    "steam_url": "https://store.steampowered.com/app/2915770/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 196
   },
   {
    "appid": 3434920,
@@ -1378,7 +1418,8 @@
    "steam_url": "https://store.steampowered.com/app/3434920/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 244
   },
   {
    "appid": 2713380,
@@ -1411,7 +1452,8 @@
    "steam_url": "https://store.steampowered.com/app/2713380/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 305
   },
   {
    "appid": 1362000,
@@ -1448,7 +1490,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 287
   },
   {
    "appid": 3617990,
@@ -1483,7 +1526,8 @@
    "steam_url": "https://store.steampowered.com/app/3617990/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 238
   },
   {
    "appid": 3050090,
@@ -1516,7 +1560,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 301
   },
   {
    "appid": 4311530,
@@ -1548,7 +1593,8 @@
     "Panic Stations"
    ],
    "steam_url": "https://store.steampowered.com/app/4311530/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 95
   },
   {
    "appid": 4258290,
@@ -1580,7 +1626,8 @@
    "steam_url": "https://store.steampowered.com/app/4258290/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 39
   },
   {
    "appid": 3602270,
@@ -1613,7 +1660,8 @@
    "tags_ko": [
     "슈팅",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 263
   },
   {
    "appid": 2478130,
@@ -1650,7 +1698,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 170
   },
   {
    "appid": 2179480,
@@ -1686,7 +1735,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 17
   },
   {
    "appid": 1586260,
@@ -1722,7 +1772,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 28
   },
   {
    "appid": 2852700,
@@ -1754,7 +1805,8 @@
    "steam_url": "https://store.steampowered.com/app/2852700/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 208
   },
   {
    "appid": 3035270,
@@ -1789,7 +1841,8 @@
    "steam_url": "https://store.steampowered.com/app/3035270/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 290
   },
   {
    "appid": 3370270,
@@ -1825,7 +1878,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 373
   },
   {
    "appid": 2974160,
@@ -1856,7 +1910,8 @@
     "Drinkbox Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/2974160/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 215
   },
   {
    "appid": 3606970,
@@ -1890,7 +1945,8 @@
    "steam_url": "https://store.steampowered.com/app/3606970/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 167
   },
   {
    "appid": 4996830,
@@ -1922,7 +1978,8 @@
     "Athena Game"
    ],
    "steam_url": "https://store.steampowered.com/app/4996830/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 320
   },
   {
    "appid": 4438080,
@@ -1956,7 +2013,8 @@
     "Nulldog"
    ],
    "steam_url": "https://store.steampowered.com/app/4438080/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 197
   },
   {
    "appid": 3765640,
@@ -1990,7 +2048,8 @@
    "steam_url": "https://store.steampowered.com/app/3765640/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 110
   },
   {
    "appid": 3631230,
@@ -2023,7 +2082,8 @@
    "tags_ko": [
     "공포",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 191
   },
   {
    "appid": 2231020,
@@ -2058,7 +2118,8 @@
    "steam_url": "https://store.steampowered.com/app/2231020/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 13
   },
   {
    "appid": 2512880,
@@ -2094,7 +2155,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 113
   },
   {
    "appid": 3647010,
@@ -2132,7 +2194,8 @@
    "tags_ko": [
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 150
   },
   {
    "appid": 3582810,
@@ -2168,7 +2231,8 @@
    "steam_url": "https://store.steampowered.com/app/3582810/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 133
   },
   {
    "appid": 4393700,
@@ -2200,7 +2264,8 @@
    "steam_url": "https://store.steampowered.com/app/4393700/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 165
   },
   {
    "appid": 2437390,
@@ -2235,7 +2300,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 43
   },
   {
    "appid": 1670650,
@@ -2267,7 +2333,8 @@
    "steam_url": "https://store.steampowered.com/app/1670650/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 71
   },
   {
    "appid": 1891280,
@@ -2301,7 +2368,8 @@
    "steam_url": "https://store.steampowered.com/app/1891280/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 156
   },
   {
    "appid": 3092530,
@@ -2336,7 +2404,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 49
   },
   {
    "appid": 4908460,
@@ -2367,7 +2436,8 @@
    "steam_url": "https://store.steampowered.com/app/4908460/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 331
   },
   {
    "appid": 5518060,
@@ -2400,7 +2470,8 @@
    "steam_url": "https://store.steampowered.com/app/5518060/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 268
   },
   {
    "appid": 2999670,
@@ -2430,7 +2501,8 @@
     "Cats Who Play"
    ],
    "steam_url": "https://store.steampowered.com/app/2999670/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 298
   },
   {
    "appid": 3081510,
@@ -2466,7 +2538,8 @@
    "steam_url": "https://store.steampowered.com/app/3081510/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 173
   },
   {
    "appid": 3209660,
@@ -2500,7 +2573,8 @@
    "steam_url": "https://store.steampowered.com/app/3209660/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 65
   },
   {
    "appid": 4910490,
@@ -2532,7 +2606,8 @@
     "SK Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/4910490/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 63
   },
   {
    "appid": 2024600,
@@ -2561,7 +2636,8 @@
     "She Was Such A Good Horse"
    ],
    "steam_url": "https://store.steampowered.com/app/2024600/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 76
   },
   {
    "appid": 2708040,
@@ -2593,7 +2669,8 @@
     "Digital Confectioners"
    ],
    "steam_url": "https://store.steampowered.com/app/2708040/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 166
   },
   {
    "appid": 3078760,
@@ -2626,7 +2703,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 211
   },
   {
    "appid": 4631740,
@@ -2661,7 +2739,8 @@
    "tags_ko": [
     "슈팅",
     "파티"
-   ]
+   ],
+   "popularity_rank": 293
   },
   {
    "appid": 4713940,
@@ -2695,7 +2774,8 @@
     "Jotoyo"
    ],
    "steam_url": "https://store.steampowered.com/app/4713940/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 151
   },
   {
    "appid": 3199500,
@@ -2728,7 +2808,8 @@
     "Pathea Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3199500/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 48
   },
   {
    "appid": 3758090,
@@ -2760,7 +2841,8 @@
     "Millennium Bound"
    ],
    "steam_url": "https://store.steampowered.com/app/3758090/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 273
   },
   {
    "appid": 3079190,
@@ -2794,7 +2876,8 @@
    "steam_url": "https://store.steampowered.com/app/3079190/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 79
   },
   {
    "appid": 2400840,
@@ -2829,7 +2912,8 @@
     "공포",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 121
   },
   {
    "appid": 2340970,
@@ -2862,7 +2946,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 14
   },
   {
    "appid": 4061090,
@@ -2894,7 +2979,8 @@
     "glimmerloft"
    ],
    "steam_url": "https://store.steampowered.com/app/4061090/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 251
   },
   {
    "appid": 1940080,
@@ -2932,7 +3018,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 15
   },
   {
    "appid": 4280880,
@@ -2963,7 +3050,8 @@
     "Underdog"
    ],
    "steam_url": "https://store.steampowered.com/app/4280880/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 190
   },
   {
    "appid": 3340880,
@@ -2994,7 +3082,8 @@
     "Garden of Dreams"
    ],
    "steam_url": "https://store.steampowered.com/app/3340880/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 253
   },
   {
    "appid": 2175840,
@@ -3028,7 +3117,8 @@
    "steam_url": "https://store.steampowered.com/app/2175840/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 161
   },
   {
    "appid": 2411280,
@@ -3060,7 +3150,8 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 101
   },
   {
    "appid": 2566700,
@@ -3092,7 +3183,8 @@
     "Wakety"
    ],
    "steam_url": "https://store.steampowered.com/app/2566700/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 131
   },
   {
    "appid": 2814860,
@@ -3125,7 +3217,8 @@
    "steam_url": "https://store.steampowered.com/app/2814860/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 11
   },
   {
    "appid": 2353050,
@@ -3158,7 +3251,8 @@
    "steam_url": "https://store.steampowered.com/app/2353050/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 152
   },
   {
    "appid": 3886530,
@@ -3194,7 +3288,8 @@
    "steam_url": "https://store.steampowered.com/app/3886530/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 112
   },
   {
    "appid": 2156390,
@@ -3229,7 +3324,8 @@
    "steam_url": "https://store.steampowered.com/app/2156390/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 274
   },
   {
    "appid": 5483960,
@@ -3265,7 +3361,8 @@
     "슈팅",
     "파티",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 357
   },
   {
    "appid": 4421670,
@@ -3299,7 +3396,8 @@
    "steam_url": "https://store.steampowered.com/app/4421670/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 350
   },
   {
    "appid": 2348250,
@@ -3329,7 +3427,8 @@
     "Mixed Realms"
    ],
    "steam_url": "https://store.steampowered.com/app/2348250/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 157
   },
   {
    "appid": 4814120,
@@ -3363,7 +3462,8 @@
    "steam_url": "https://store.steampowered.com/app/4814120/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 30
   },
   {
    "appid": 5577160,
@@ -3394,7 +3494,8 @@
     "Loudbox"
    ],
    "steam_url": "https://store.steampowered.com/app/5577160/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 280
   },
   {
    "appid": 4900890,
@@ -3428,7 +3529,8 @@
    "steam_url": "https://store.steampowered.com/app/4900890/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 291
   },
   {
    "appid": 3438920,
@@ -3464,7 +3566,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 88
   },
   {
    "appid": 4308420,
@@ -3497,7 +3600,8 @@
     "공포",
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 250
   },
   {
    "appid": 3517740,
@@ -3534,7 +3638,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 23
   },
   {
    "appid": 3106270,
@@ -3566,7 +3671,8 @@
     "Thing Trunk"
    ],
    "steam_url": "https://store.steampowered.com/app/3106270/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 264
   },
   {
    "appid": 3078150,
@@ -3601,7 +3707,8 @@
    "steam_url": "https://store.steampowered.com/app/3078150/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 42
   },
   {
    "appid": 4180840,
@@ -3630,7 +3737,8 @@
     "Secret Door"
    ],
    "steam_url": "https://store.steampowered.com/app/4180840/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 374
   },
   {
    "appid": 3366370,
@@ -3664,7 +3772,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 381
   },
   {
    "appid": 1837730,
@@ -3696,7 +3805,8 @@
    "steam_url": "https://store.steampowered.com/app/1837730/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 327
   },
   {
    "appid": 3376960,
@@ -3732,7 +3842,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 248
   },
   {
    "appid": 3620610,
@@ -3767,7 +3878,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 300
   },
   {
    "appid": 1747470,
@@ -3799,7 +3911,8 @@
     "DRAGO entertainment"
    ],
    "steam_url": "https://store.steampowered.com/app/1747470/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 158
   },
   {
    "appid": 3644020,
@@ -3833,7 +3946,8 @@
    "steam_url": "https://store.steampowered.com/app/3644020/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 218
   },
   {
    "appid": 3710600,
@@ -3865,7 +3979,8 @@
     "Owlcat Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3710600/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 8
   },
   {
    "appid": 1846700,
@@ -3899,7 +4014,8 @@
    "steam_url": "https://store.steampowered.com/app/1846700/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 5
   },
   {
    "appid": 5344530,
@@ -3929,7 +4045,8 @@
     " Shu'la Lab LLC"
    ],
    "steam_url": "https://store.steampowered.com/app/5344530/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 346
   },
   {
    "appid": 4703930,
@@ -3962,7 +4079,8 @@
    "steam_url": "https://store.steampowered.com/app/4703930/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 310
   },
   {
    "appid": 4430020,
@@ -3993,7 +4111,8 @@
     "2WheelerDev"
    ],
    "steam_url": "https://store.steampowered.com/app/4430020/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 231
   },
   {
    "appid": 2849490,
@@ -4028,7 +4147,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 32
   },
   {
    "appid": 2409660,
@@ -4060,7 +4180,8 @@
     "Runes Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/2409660/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 180
   },
   {
    "appid": 2365790,
@@ -4092,7 +4213,8 @@
     "Springloaded"
    ],
    "steam_url": "https://store.steampowered.com/app/2365790/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 109
   },
   {
    "appid": 3802140,
@@ -4124,7 +4246,8 @@
    "steam_url": "https://store.steampowered.com/app/3802140/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 169
   },
   {
    "appid": 3073940,
@@ -4159,7 +4282,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 22
   },
   {
    "appid": 3401960,
@@ -4194,7 +4318,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 50
   },
   {
    "appid": 3262820,
@@ -4227,7 +4352,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 255
   },
   {
    "appid": 1340720,
@@ -4260,7 +4386,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 10
   },
   {
    "appid": 1963680,
@@ -4290,7 +4417,8 @@
     "Bandai Namco Studios Inc."
    ],
    "steam_url": "https://store.steampowered.com/app/1963680/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 59
   },
   {
    "appid": 2932260,
@@ -4324,7 +4452,8 @@
    "steam_url": "https://store.steampowered.com/app/2932260/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 284
   },
   {
    "appid": 4507990,
@@ -4355,7 +4484,8 @@
     "KOEI TECMO GAMES CO., LTD."
    ],
    "steam_url": "https://store.steampowered.com/app/4507990/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 182
   },
   {
    "appid": 2454980,
@@ -4391,7 +4521,8 @@
    "steam_url": "https://store.steampowered.com/app/2454980/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 29
   },
   {
    "appid": 3126410,
@@ -4424,7 +4555,8 @@
    "steam_url": "https://store.steampowered.com/app/3126410/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 46
   },
   {
    "appid": 4110140,
@@ -4457,7 +4589,8 @@
    "steam_url": "https://store.steampowered.com/app/4110140/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 319
   },
   {
    "appid": 2302120,
@@ -4494,7 +4627,8 @@
    "tags_ko": [
     "공포",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 203
   },
   {
    "appid": 3545560,
@@ -4526,7 +4660,44 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 139
+  },
+  {
+   "appid": 5593090,
+   "name": "Tessera",
+   "release_raw": "Q2 2027",
+   "release_date": "2027-04-01",
+   "release_precision": "quarter",
+   "release_label_ko": "2027년 2분기",
+   "genres_ko": [
+    "어드벤처",
+    "인디",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "price": null,
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Tessera is an open-world sandbox fantasy RPG. Customize your own character, explore a vast continent, gather and craft, take on dungeons, and grow your own territory. Play solo or with friends.",
+   "short_description_ko": "Tessera는 오픈월드 샌드박스 판타지 RPG입니다. 나만의 캐릭터를 만들고, 넓은 대륙을 탐험하며 채집하고 제작하고, 던전에 도전하고, 나만의 영지를 키워 보세요. 혼자서도, 친구와 함께도 즐길 수 있습니다.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593090/d79affc744a9bba74554918fd7ca8df397c179aa/header.jpg?t=1795715469",
+   "developers": [
+    "Donyeong"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5593090/",
+   "tags_ko": [
+    "생존",
+    "오픈월드"
+   ],
+   "popularity_rank": 382
   },
   {
    "appid": 2861080,
@@ -4559,7 +4730,8 @@
    "tags_ko": [
     "공포",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 18
   },
   {
    "appid": 2248150,
@@ -4593,7 +4765,8 @@
    "steam_url": "https://store.steampowered.com/app/2248150/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 205
   },
   {
    "appid": 3475880,
@@ -4624,7 +4797,8 @@
     "Molecular Cohesion"
    ],
    "steam_url": "https://store.steampowered.com/app/3475880/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 311
   },
   {
    "appid": 3680170,
@@ -4657,7 +4831,8 @@
     "공포",
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 103
   },
   {
    "appid": 1872800,
@@ -4690,7 +4865,8 @@
    "steam_url": "https://store.steampowered.com/app/1872800/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 147
   },
   {
    "appid": 1699050,
@@ -4720,7 +4896,8 @@
     "Enhearten Media"
    ],
    "steam_url": "https://store.steampowered.com/app/1699050/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 100
   },
   {
    "appid": 3847920,
@@ -4756,7 +4933,8 @@
    "steam_url": "https://store.steampowered.com/app/3847920/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 96
   },
   {
    "appid": 2708860,
@@ -4791,7 +4969,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 55
   },
   {
    "appid": 2800370,
@@ -4824,7 +5003,8 @@
     "Madnetic Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2800370/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 47
   },
   {
    "appid": 3355360,
@@ -4855,7 +5035,8 @@
    "steam_url": "https://store.steampowered.com/app/3355360/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 108
   },
   {
    "appid": 5437270,
@@ -4886,7 +5067,8 @@
     "aerosetdev"
    ],
    "steam_url": "https://store.steampowered.com/app/5437270/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 359
   },
   {
    "appid": 2050420,
@@ -4923,7 +5105,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 7
   },
   {
    "appid": 1624930,
@@ -4953,7 +5136,8 @@
     "Head On Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/1624930/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 202
   },
   {
    "appid": 1979810,
@@ -4988,7 +5172,8 @@
     "Artix Entertainment, LLC"
    ],
    "steam_url": "https://store.steampowered.com/app/1979810/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 171
   },
   {
    "appid": 2375790,
@@ -5024,7 +5209,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 365
   },
   {
    "appid": 4920230,
@@ -5055,7 +5241,8 @@
    "steam_url": "https://store.steampowered.com/app/4920230/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 91
   },
   {
    "appid": 2643540,
@@ -5087,7 +5274,8 @@
    "steam_url": "https://store.steampowered.com/app/2643540/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 188
   },
   {
    "appid": 4686110,
@@ -5120,7 +5308,8 @@
    "tags_ko": [
     "슈팅",
     "파티"
-   ]
+   ],
+   "popularity_rank": 209
   },
   {
    "appid": 1787230,
@@ -5153,7 +5342,8 @@
    "steam_url": "https://store.steampowered.com/app/1787230/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 153
   },
   {
    "appid": 3767320,
@@ -5186,7 +5376,8 @@
     "LilliLandia Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3767320/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 57
   },
   {
    "appid": 1286190,
@@ -5218,7 +5409,8 @@
     "RocketWerkz"
    ],
    "steam_url": "https://store.steampowered.com/app/1286190/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 344
   },
   {
    "appid": 2131860,
@@ -5251,7 +5443,8 @@
     "NetEase Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2131860/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 89
   },
   {
    "appid": 2564450,
@@ -5285,7 +5478,8 @@
    "steam_url": "https://store.steampowered.com/app/2564450/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 338
   },
   {
    "appid": 895160,
@@ -5320,7 +5514,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 85
   },
   {
    "appid": 2168390,
@@ -5351,7 +5546,8 @@
     "Klei Entertainment"
    ],
    "steam_url": "https://store.steampowered.com/app/2168390/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 90
   },
   {
    "appid": 3334760,
@@ -5383,7 +5579,8 @@
     "17-BIT"
    ],
    "steam_url": "https://store.steampowered.com/app/3334760/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 360
   },
   {
    "appid": 4287480,
@@ -5417,7 +5614,8 @@
    "tags_ko": [
     "공포",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 246
   },
   {
    "appid": 2192380,
@@ -5448,7 +5646,8 @@
    "steam_url": "https://store.steampowered.com/app/2192380/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 99
   },
   {
    "appid": 3397040,
@@ -5480,7 +5679,8 @@
    "steam_url": "https://store.steampowered.com/app/3397040/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 228
   },
   {
    "appid": 3266110,
@@ -5517,7 +5717,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 270
   },
   {
    "appid": 1774880,
@@ -5550,7 +5751,8 @@
    "steam_url": "https://store.steampowered.com/app/1774880/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 3
   },
   {
    "appid": 4997000,
@@ -5579,7 +5781,8 @@
     "Netmarble Neo"
    ],
    "steam_url": "https://store.steampowered.com/app/4997000/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 328
   },
   {
    "appid": 5452900,
@@ -5610,7 +5813,8 @@
     "Crater Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/5452900/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 333
   },
   {
    "appid": 5039630,
@@ -5645,7 +5849,8 @@
    "steam_url": "https://store.steampowered.com/app/5039630/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 370
   },
   {
    "appid": 5081550,
@@ -5675,7 +5880,8 @@
     "SoulGear Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/5081550/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 249
   },
   {
    "appid": 4414560,
@@ -5707,7 +5913,8 @@
    "steam_url": "https://store.steampowered.com/app/4414560/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 172
   },
   {
    "appid": 4269150,
@@ -5743,7 +5950,8 @@
     "생존",
     "오픈월드",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 303
   },
   {
    "appid": 3012300,
@@ -5774,7 +5982,8 @@
     "Hardwired Studios LTD"
    ],
    "steam_url": "https://store.steampowered.com/app/3012300/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 330
   },
   {
    "appid": 3327430,
@@ -5806,7 +6015,8 @@
    "steam_url": "https://store.steampowered.com/app/3327430/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 77
   },
   {
    "appid": 4614080,
@@ -5839,7 +6049,8 @@
    "steam_url": "https://store.steampowered.com/app/4614080/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 40
   },
   {
    "appid": 4328440,
@@ -5872,7 +6083,8 @@
    "steam_url": "https://store.steampowered.com/app/4328440/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 86
   },
   {
    "appid": 4372950,
@@ -5906,7 +6118,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 296
   },
   {
    "appid": 2517940,
@@ -5937,7 +6150,8 @@
    "steam_url": "https://store.steampowered.com/app/2517940/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 317
   },
   {
    "appid": 4502890,
@@ -5968,7 +6182,8 @@
    "steam_url": "https://store.steampowered.com/app/4502890/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 142
   },
   {
    "appid": 2873440,
@@ -6002,7 +6217,8 @@
    "steam_url": "https://store.steampowered.com/app/2873440/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 9
   },
   {
    "appid": 2697620,
@@ -6034,7 +6250,8 @@
     "Punkzilla"
    ],
    "steam_url": "https://store.steampowered.com/app/2697620/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 323
   },
   {
    "appid": 4518240,
@@ -6066,7 +6283,8 @@
    "steam_url": "https://store.steampowered.com/app/4518240/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 178
   },
   {
    "appid": 4691270,
@@ -6096,7 +6314,8 @@
     "Blackbird Interactive"
    ],
    "steam_url": "https://store.steampowered.com/app/4691270/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 223
   },
   {
    "appid": 3333990,
@@ -6128,7 +6347,8 @@
    "steam_url": "https://store.steampowered.com/app/3333990/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 162
   },
   {
    "appid": 4085430,
@@ -6159,7 +6379,8 @@
     "Kitbash Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4085430/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 275
   },
   {
    "appid": 2468200,
@@ -6195,7 +6416,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 140
   },
   {
    "appid": 2470010,
@@ -6226,7 +6448,8 @@
    "steam_url": "https://store.steampowered.com/app/2470010/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 72
   },
   {
    "appid": 3316500,
@@ -6262,7 +6485,8 @@
    "steam_url": "https://store.steampowered.com/app/3316500/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 375
   },
   {
    "appid": 3973300,
@@ -6295,7 +6519,8 @@
     "Take Top Entertainment"
    ],
    "steam_url": "https://store.steampowered.com/app/3973300/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 83
   },
   {
    "appid": 2303200,
@@ -6328,7 +6553,8 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 124
   },
   {
    "appid": 3571870,
@@ -6359,7 +6585,8 @@
    "steam_url": "https://store.steampowered.com/app/3571870/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 70
   },
   {
    "appid": 1203170,
@@ -6393,7 +6620,8 @@
    "tags_ko": [
     "오픈월드",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 61
   },
   {
    "appid": 2405340,
@@ -6427,7 +6655,8 @@
    "steam_url": "https://store.steampowered.com/app/2405340/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 285
   },
   {
    "appid": 4213030,
@@ -6460,7 +6689,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 130
   },
   {
    "appid": 4465790,
@@ -6491,7 +6721,8 @@
    "steam_url": "https://store.steampowered.com/app/4465790/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 87
   },
   {
    "appid": 1818140,
@@ -6522,7 +6753,8 @@
    "steam_url": "https://store.steampowered.com/app/1818140/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 35
   },
   {
    "appid": 1572000,
@@ -6554,7 +6786,8 @@
    "steam_url": "https://store.steampowered.com/app/1572000/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 52
   },
   {
    "appid": 2239770,
@@ -6588,7 +6821,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 27
   },
   {
    "appid": 3587020,
@@ -6624,7 +6858,8 @@
    "tags_ko": [
     "공포",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 219
   },
   {
    "appid": 1468400,
@@ -6656,7 +6891,8 @@
     "Spirit Games Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/1468400/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 362
   },
   {
    "appid": 4420980,
@@ -6690,7 +6926,8 @@
    "tags_ko": [
     "생존",
     "파티"
-   ]
+   ],
+   "popularity_rank": 278
   },
   {
    "appid": 5268340,
@@ -6729,7 +6966,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 212
   },
   {
    "appid": 3718160,
@@ -6761,7 +6999,8 @@
    "tags_ko": [
     "슈팅",
     "파티"
-   ]
+   ],
+   "popularity_rank": 272
   },
   {
    "appid": 3767660,
@@ -6792,7 +7031,8 @@
     "NEXON"
    ],
    "steam_url": "https://store.steampowered.com/app/3767660/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 93
   },
   {
    "appid": 4767090,
@@ -6824,7 +7064,8 @@
     "Gestalt Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/4767090/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 154
   },
   {
    "appid": 2228250,
@@ -6854,7 +7095,8 @@
     "KT Racing"
    ],
    "steam_url": "https://store.steampowered.com/app/2228250/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 271
   },
   {
    "appid": 1937070,
@@ -6889,7 +7131,8 @@
    "steam_url": "https://store.steampowered.com/app/1937070/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 234
   },
   {
    "appid": 3274530,
@@ -6924,41 +7167,8 @@
    "steam_url": "https://store.steampowered.com/app/3274530/",
    "tags_ko": [
     "오픈월드"
-   ]
-  },
-  {
-   "appid": 3121890,
-   "name": "Erased",
-   "release_raw": "Coming soon",
-   "release_date": null,
-   "release_precision": "unknown",
-   "release_label_ko": "출시일 미정",
-   "genres_ko": [
-    "액션",
-    "어드벤처",
-    "인디",
-    "대규모 멀티플레이어"
    ],
-   "price": null,
-   "korean": {
-    "supported": false,
-    "full_audio": false
-   },
-   "players": {
-    "min": null,
-    "max": null,
-    "source": null
-   },
-   "short_description": "“Erased” is an open-world, fighting-game that combines fighting game combat with free-roaming exploration. Teens with erased memories chase a dark truth hidden in their dreams. Parkour the streets, grind the rooftops, and rollerblade through a cyberpunk world infused with hip hop and mystery.",
-   "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3121890/header.jpg?t=1771574204",
-   "developers": [
-    "Jerron Jacques"
-   ],
-   "steam_url": "https://store.steampowered.com/app/3121890/",
-   "tags_ko": [
-    "오픈월드"
-   ]
+   "popularity_rank": 175
   },
   {
    "appid": 3600170,
@@ -6989,7 +7199,8 @@
     "HUXGE Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3600170/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 332
   },
   {
    "appid": 2177510,
@@ -7022,7 +7233,8 @@
    "steam_url": "https://store.steampowered.com/app/2177510/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 68
   },
   {
    "appid": 2700560,
@@ -7062,7 +7274,8 @@
     "생존",
     "오픈월드",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 295
   },
   {
    "appid": 4039200,
@@ -7094,7 +7307,8 @@
    "steam_url": "https://store.steampowered.com/app/4039200/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 92
   },
   {
    "appid": 2573060,
@@ -7127,7 +7341,8 @@
    "steam_url": "https://store.steampowered.com/app/2573060/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 214
   },
   {
    "appid": 1415230,
@@ -7159,7 +7374,8 @@
    "tags_ko": [
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 281
   },
   {
    "appid": 2379820,
@@ -7195,7 +7411,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 358
   },
   {
    "appid": 3560050,
@@ -7228,7 +7445,8 @@
     "BEHEMUTT"
    ],
    "steam_url": "https://store.steampowered.com/app/3560050/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 141
   },
   {
    "appid": 2583660,
@@ -7261,7 +7479,8 @@
     "Tense Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2583660/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 315
   },
   {
    "appid": 3591510,
@@ -7293,7 +7512,8 @@
     "Studio Ginestra"
    ],
    "steam_url": "https://store.steampowered.com/app/3591510/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 181
   },
   {
    "appid": 3833730,
@@ -7326,7 +7546,8 @@
    "steam_url": "https://store.steampowered.com/app/3833730/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 368
   },
   {
    "appid": 4119710,
@@ -7359,7 +7580,8 @@
    "steam_url": "https://store.steampowered.com/app/4119710/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 115
   },
   {
    "appid": 2626570,
@@ -7391,7 +7613,8 @@
     "Melbot"
    ],
    "steam_url": "https://store.steampowered.com/app/2626570/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 308
   },
   {
    "appid": 2885380,
@@ -7424,7 +7647,8 @@
    "steam_url": "https://store.steampowered.com/app/2885380/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 69
   },
   {
    "appid": 1579420,
@@ -7460,7 +7684,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 44
   },
   {
    "appid": 4687860,
@@ -7493,7 +7718,8 @@
    "steam_url": "https://store.steampowered.com/app/4687860/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 128
   },
   {
    "appid": 3524720,
@@ -7528,7 +7754,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 80
   },
   {
    "appid": 4163270,
@@ -7561,7 +7788,8 @@
     "Half Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4163270/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 184
   },
   {
    "appid": 4771290,
@@ -7594,7 +7822,8 @@
     "Resolet Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4771290/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 224
   },
   {
    "appid": 4664240,
@@ -7627,7 +7856,8 @@
    "steam_url": "https://store.steampowered.com/app/4664240/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 149
   },
   {
    "appid": 4702700,
@@ -7659,7 +7889,8 @@
    "steam_url": "https://store.steampowered.com/app/4702700/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 163
   },
   {
    "appid": 3564490,
@@ -7691,7 +7922,8 @@
    "steam_url": "https://store.steampowered.com/app/3564490/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 118
   },
   {
    "appid": 3245140,
@@ -7723,7 +7955,8 @@
    "steam_url": "https://store.steampowered.com/app/3245140/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 105
   },
   {
    "appid": 4043740,
@@ -7756,7 +7989,8 @@
     "LautaroArino"
    ],
    "steam_url": "https://store.steampowered.com/app/4043740/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 247
   },
   {
    "appid": 3883590,
@@ -7788,7 +8022,8 @@
     "Nomad Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3883590/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 367
   },
   {
    "appid": 4498480,
@@ -7822,7 +8057,8 @@
    "steam_url": "https://store.steampowered.com/app/4498480/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 200
   },
   {
    "appid": 4244910,
@@ -7852,7 +8088,8 @@
     "Guerrilla"
    ],
    "steam_url": "https://store.steampowered.com/app/4244910/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 195
   },
   {
    "appid": 4859110,
@@ -7887,7 +8124,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 168
   },
   {
    "appid": 1388550,
@@ -7920,7 +8158,8 @@
    "steam_url": "https://store.steampowered.com/app/1388550/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 53
   },
   {
    "appid": 3694600,
@@ -7954,7 +8193,8 @@
    "steam_url": "https://store.steampowered.com/app/3694600/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 179
   },
   {
    "appid": 1675680,
@@ -7988,7 +8228,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 146
   },
   {
    "appid": 2638690,
@@ -8017,7 +8258,8 @@
     "EPO Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2638690/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 123
   },
   {
    "appid": 2548410,
@@ -8051,7 +8293,8 @@
    "steam_url": "https://store.steampowered.com/app/2548410/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 282
   },
   {
    "appid": 1688640,
@@ -8087,7 +8330,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 225
   },
   {
    "appid": 4314170,
@@ -8118,7 +8362,8 @@
     "Off-Balance Interactive"
    ],
    "steam_url": "https://store.steampowered.com/app/4314170/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 354
   },
   {
    "appid": 612660,
@@ -8154,7 +8399,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 369
   },
   {
    "appid": 3689540,
@@ -8187,7 +8433,8 @@
     "Masangsoft"
    ],
    "steam_url": "https://store.steampowered.com/app/3689540/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 340
   },
   {
    "appid": 3337850,
@@ -8223,7 +8470,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 25
   },
   {
    "appid": 3744040,
@@ -8255,7 +8503,8 @@
    "steam_url": "https://store.steampowered.com/app/3744040/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 216
   },
   {
    "appid": 3688110,
@@ -8289,7 +8538,8 @@
    "steam_url": "https://store.steampowered.com/app/3688110/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 313
   },
   {
    "appid": 3729700,
@@ -8320,7 +8570,8 @@
     "Brightrock Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3729700/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 94
   },
   {
    "appid": 3942260,
@@ -8354,7 +8605,8 @@
     "Firevolt"
    ],
    "steam_url": "https://store.steampowered.com/app/3942260/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 67
   },
   {
    "appid": 4822580,
@@ -8388,7 +8640,8 @@
    "steam_url": "https://store.steampowered.com/app/4822580/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 164
   },
   {
    "appid": 2109770,
@@ -8419,7 +8672,8 @@
     "Redemption Road"
    ],
    "steam_url": "https://store.steampowered.com/app/2109770/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 4
   },
   {
    "appid": 3764400,
@@ -8451,7 +8705,8 @@
     "VIC GAME STUDIOS"
    ],
    "steam_url": "https://store.steampowered.com/app/3764400/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 265
   },
   {
    "appid": 4369620,
@@ -8487,7 +8742,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 41
   },
   {
    "appid": 2743290,
@@ -8527,7 +8783,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 269
   },
   {
    "appid": 5362020,
@@ -8557,7 +8814,8 @@
     "Stellux Interactive"
    ],
    "steam_url": "https://store.steampowered.com/app/5362020/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 73
   },
   {
    "appid": 3504490,
@@ -8589,7 +8847,8 @@
     "Black Banner Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/3504490/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 302
   },
   {
    "appid": 2719590,
@@ -8622,7 +8881,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 2
   },
   {
    "appid": 4767480,
@@ -8655,7 +8915,8 @@
    "steam_url": "https://store.steampowered.com/app/4767480/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 33
   },
   {
    "appid": 2710740,
@@ -8690,7 +8951,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 138
   },
   {
    "appid": 862750,
@@ -8723,7 +8985,8 @@
    "steam_url": "https://store.steampowered.com/app/862750/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 155
   },
   {
    "appid": 4341010,
@@ -8758,7 +9021,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 376
   },
   {
    "appid": 3975260,
@@ -8789,7 +9053,8 @@
    "steam_url": "https://store.steampowered.com/app/3975260/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 261
   },
   {
    "appid": 1924600,
@@ -8821,7 +9086,8 @@
     "March of Giants Team"
    ],
    "steam_url": "https://store.steampowered.com/app/1924600/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 160
   },
   {
    "appid": 2621540,
@@ -8858,7 +9124,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 348
   },
   {
    "appid": 3107290,
@@ -8891,7 +9158,8 @@
    "steam_url": "https://store.steampowered.com/app/3107290/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 201
   },
   {
    "appid": 4633090,
@@ -8926,7 +9194,8 @@
    "steam_url": "https://store.steampowered.com/app/4633090/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 292
   },
   {
    "appid": 669270,
@@ -8959,7 +9228,8 @@
     "Momentum Team"
    ],
    "steam_url": "https://store.steampowered.com/app/669270/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 318
   },
   {
    "appid": 4123070,
@@ -8995,7 +9265,8 @@
    "steam_url": "https://store.steampowered.com/app/4123070/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 316
   },
   {
    "appid": 2582960,
@@ -9031,7 +9302,8 @@
     "공포",
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 12
   },
   {
    "appid": 2917940,
@@ -9063,7 +9335,8 @@
     "Magic Design Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/2917940/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 326
   },
   {
    "appid": 5253370,
@@ -9095,7 +9368,8 @@
     "Daniel Aagentah"
    ],
    "steam_url": "https://store.steampowered.com/app/5253370/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 378
   },
   {
    "appid": 3280240,
@@ -9127,7 +9401,8 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 277
   },
   {
    "appid": 5159870,
@@ -9157,7 +9432,8 @@
     "Studio Bitdot"
    ],
    "steam_url": "https://store.steampowered.com/app/5159870/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 104
   },
   {
    "appid": 2154420,
@@ -9188,7 +9464,8 @@
    "steam_url": "https://store.steampowered.com/app/2154420/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 363
   },
   {
    "appid": 3809080,
@@ -9221,7 +9498,8 @@
    "steam_url": "https://store.steampowered.com/app/3809080/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 207
   },
   {
    "appid": 4788240,
@@ -9252,7 +9530,8 @@
     "Knitted Cats"
    ],
    "steam_url": "https://store.steampowered.com/app/4788240/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 135
   },
   {
    "appid": 1363400,
@@ -9289,7 +9568,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 371
   },
   {
    "appid": 4279510,
@@ -9323,7 +9603,8 @@
    "steam_url": "https://store.steampowered.com/app/4279510/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 337
   },
   {
    "appid": 3424730,
@@ -9360,7 +9641,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 81
   },
   {
    "appid": 4555210,
@@ -9393,7 +9675,8 @@
    "steam_url": "https://store.steampowered.com/app/4555210/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 256
   },
   {
    "appid": 3757140,
@@ -9430,7 +9713,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 116
   },
   {
    "appid": 1685960,
@@ -9463,7 +9747,8 @@
     "Project Helius"
    ],
    "steam_url": "https://store.steampowered.com/app/1685960/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 19
   },
   {
    "appid": 2059980,
@@ -9499,7 +9784,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 304
   },
   {
    "appid": 3864580,
@@ -9532,7 +9818,8 @@
    "steam_url": "https://store.steampowered.com/app/3864580/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 20
   },
   {
    "appid": 4623290,
@@ -9566,7 +9853,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 206
   },
   {
    "appid": 3264150,
@@ -9603,7 +9891,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 245
   },
   {
    "appid": 4031890,
@@ -9637,7 +9926,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 34
   },
   {
    "appid": 3281420,
@@ -9674,7 +9964,8 @@
    "tags_ko": [
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 31
   },
   {
    "appid": 2666580,
@@ -9707,7 +9998,8 @@
    "steam_url": "https://store.steampowered.com/app/2666580/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 243
   },
   {
    "appid": 3001740,
@@ -9739,7 +10031,8 @@
     "pascl"
    ],
    "steam_url": "https://store.steampowered.com/app/3001740/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 204
   },
   {
    "appid": 2359600,
@@ -9772,7 +10065,8 @@
     "IRONCORE GAME STUDIO"
    ],
    "steam_url": "https://store.steampowered.com/app/2359600/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 84
   },
   {
    "appid": 2082980,
@@ -9808,7 +10102,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 187
   },
   {
    "appid": 4358270,
@@ -9843,7 +10138,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 241
   },
   {
    "appid": 3688240,
@@ -9874,7 +10170,8 @@
    "steam_url": "https://store.steampowered.com/app/3688240/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 342
   },
   {
    "appid": 4221910,
@@ -9907,7 +10204,8 @@
    "steam_url": "https://store.steampowered.com/app/4221910/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 102
   },
   {
    "appid": 2825550,
@@ -9939,7 +10237,8 @@
    "steam_url": "https://store.steampowered.com/app/2825550/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 312
   },
   {
    "appid": 443190,
@@ -9970,7 +10269,8 @@
     "Code Three Fifty One"
    ],
    "steam_url": "https://store.steampowered.com/app/443190/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 232
   },
   {
    "appid": 4683260,
@@ -10001,7 +10301,8 @@
     "novaflare"
    ],
    "steam_url": "https://store.steampowered.com/app/4683260/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 185
   },
   {
    "appid": 4174160,
@@ -10034,7 +10335,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 148
   },
   {
    "appid": 763310,
@@ -10069,7 +10371,8 @@
    "steam_url": "https://store.steampowered.com/app/763310/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 106
   },
   {
    "appid": 4892120,
@@ -10103,7 +10406,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 239
   },
   {
    "appid": 2936810,
@@ -10134,7 +10438,8 @@
     "Reikon Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2936810/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 252
   },
   {
    "appid": 5072700,
@@ -10167,7 +10472,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 144
   },
   {
    "appid": 1361090,
@@ -10200,7 +10506,8 @@
    "steam_url": "https://store.steampowered.com/app/1361090/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 267
   },
   {
    "appid": 4821880,
@@ -10237,7 +10544,8 @@
    "steam_url": "https://store.steampowered.com/app/4821880/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 127
   },
   {
    "appid": 1994000,
@@ -10271,7 +10579,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 122
   },
   {
    "appid": 3978820,
@@ -10307,7 +10616,8 @@
     "공포",
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 16
   },
   {
    "appid": 4529850,
@@ -10339,7 +10649,8 @@
     "FatHatCat"
    ],
    "steam_url": "https://store.steampowered.com/app/4529850/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 321
   },
   {
    "appid": 2768300,
@@ -10376,7 +10687,8 @@
    "tags_ko": [
     "공포",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 82
   },
   {
    "appid": 4940930,
@@ -10410,7 +10722,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 226
   },
   {
    "appid": 3617830,
@@ -10443,7 +10756,8 @@
    "steam_url": "https://store.steampowered.com/app/3617830/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 136
   },
   {
    "appid": 459920,
@@ -10475,7 +10789,8 @@
    "steam_url": "https://store.steampowered.com/app/459920/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 257
   },
   {
    "appid": 1051440,
@@ -10507,7 +10822,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 143
   },
   {
    "appid": 3348370,
@@ -10540,7 +10856,8 @@
     "Hypnotic Ants"
    ],
    "steam_url": "https://store.steampowered.com/app/3348370/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 260
   },
   {
    "appid": 2661310,
@@ -10570,7 +10887,8 @@
     "Yacht Club Games"
    ],
    "steam_url": "https://store.steampowered.com/app/2661310/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 343
   },
   {
    "appid": 4327300,
@@ -10602,7 +10920,8 @@
    "steam_url": "https://store.steampowered.com/app/4327300/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 372
   },
   {
    "appid": 4761940,
@@ -10636,7 +10955,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 322
   },
   {
    "appid": 4095380,
@@ -10670,7 +10990,8 @@
    "steam_url": "https://store.steampowered.com/app/4095380/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 6
   },
   {
    "appid": 3545200,
@@ -10704,7 +11025,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 314
   },
   {
    "appid": 1255460,
@@ -10738,7 +11060,8 @@
     "Space Wizards Federation"
    ],
    "steam_url": "https://store.steampowered.com/app/1255460/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 134
   },
   {
    "appid": 2750400,
@@ -10769,7 +11092,8 @@
     "MicroProse Software"
    ],
    "steam_url": "https://store.steampowered.com/app/2750400/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 288
   },
   {
    "appid": 3260750,
@@ -10801,7 +11125,8 @@
    "steam_url": "https://store.steampowered.com/app/3260750/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 51
   },
   {
    "appid": 1779540,
@@ -10835,7 +11160,8 @@
     "Jonathan Smårs"
    ],
    "steam_url": "https://store.steampowered.com/app/1779540/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 192
   },
   {
    "appid": 1332100,
@@ -10870,7 +11196,8 @@
    "steam_url": "https://store.steampowered.com/app/1332100/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 132
   },
   {
    "appid": 3915840,
@@ -10903,7 +11230,8 @@
     "4Tale Production"
    ],
    "steam_url": "https://store.steampowered.com/app/3915840/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 229
   },
   {
    "appid": 2165810,
@@ -10939,7 +11267,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 37
   },
   {
    "appid": 3012600,
@@ -10972,7 +11301,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 174
   },
   {
    "appid": 3412600,
@@ -11004,7 +11334,8 @@
     "Grinding Simulator Games"
    ],
    "steam_url": "https://store.steampowered.com/app/3412600/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 339
   },
   {
    "appid": 2434830,
@@ -11035,7 +11366,8 @@
     "Double Stallion"
    ],
    "steam_url": "https://store.steampowered.com/app/2434830/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 186
   },
   {
    "appid": 4604540,
@@ -11066,7 +11398,8 @@
     "Boundary"
    ],
    "steam_url": "https://store.steampowered.com/app/4604540/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 97
   },
   {
    "appid": 2372340,
@@ -11099,7 +11432,8 @@
    "steam_url": "https://store.steampowered.com/app/2372340/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 258
   },
   {
    "appid": 4354610,
@@ -11138,7 +11472,8 @@
    "tags_ko": [
     "공포",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 335
   },
   {
    "appid": 2961930,
@@ -11172,7 +11507,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 176
   },
   {
    "appid": 3516100,
@@ -11206,7 +11542,8 @@
    "steam_url": "https://store.steampowered.com/app/3516100/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 58
   },
   {
    "appid": 3268370,
@@ -11244,7 +11581,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 213
   },
   {
    "appid": 3619580,
@@ -11284,7 +11622,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 353
   },
   {
    "appid": 1963190,
@@ -11319,7 +11658,8 @@
    "steam_url": "https://store.steampowered.com/app/1963190/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 336
   },
   {
    "appid": 3184960,
@@ -11352,7 +11692,8 @@
    "steam_url": "https://store.steampowered.com/app/3184960/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 62
   },
   {
    "appid": 3062170,
@@ -11385,7 +11726,8 @@
    "steam_url": "https://store.steampowered.com/app/3062170/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 111
   },
   {
    "appid": 3602260,
@@ -11418,7 +11760,8 @@
    "steam_url": "https://store.steampowered.com/app/3602260/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 227
   },
   {
    "appid": 2544820,
@@ -11449,7 +11792,8 @@
     "Buchwald Interactive"
    ],
    "steam_url": "https://store.steampowered.com/app/2544820/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 230
   },
   {
    "appid": 3846360,
@@ -11483,7 +11827,8 @@
    "steam_url": "https://store.steampowered.com/app/3846360/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 306
   },
   {
    "appid": 3345210,
@@ -11513,7 +11858,8 @@
     "Morefun Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/3345210/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 117
   },
   {
    "appid": 3440200,
@@ -11544,7 +11890,8 @@
     "NerveLabs"
    ],
    "steam_url": "https://store.steampowered.com/app/3440200/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 279
   },
   {
    "appid": 2550530,
@@ -11579,7 +11926,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 75
   },
   {
    "appid": 4096780,
@@ -11608,7 +11956,8 @@
     "Estoty LLC"
    ],
    "steam_url": "https://store.steampowered.com/app/4096780/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 56
   },
   {
    "appid": 4123800,
@@ -11644,7 +11993,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 233
   },
   {
    "appid": 1593010,
@@ -11679,7 +12029,8 @@
     "공포",
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 199
   },
   {
    "appid": 3223070,
@@ -11711,7 +12062,8 @@
     "Noble Muffins"
    ],
    "steam_url": "https://store.steampowered.com/app/3223070/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 145
   },
   {
    "appid": 3596040,
@@ -11744,7 +12096,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 221
   },
   {
    "appid": 4564150,
@@ -11778,7 +12131,8 @@
    "steam_url": "https://store.steampowered.com/app/4564150/",
    "tags_ko": [
     "파티"
-   ]
+   ],
+   "popularity_rank": 259
   },
   {
    "appid": 3301510,
@@ -11813,7 +12167,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 297
   },
   {
    "appid": 4916200,
@@ -11843,7 +12198,8 @@
     "Biotech Gameworks"
    ],
    "steam_url": "https://store.steampowered.com/app/4916200/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 377
   },
   {
    "appid": 4348760,
@@ -11874,7 +12230,8 @@
     "Longpines Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4348760/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 54
   },
   {
    "appid": 2593980,
@@ -11906,7 +12263,8 @@
    "steam_url": "https://store.steampowered.com/app/2593980/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 361
   },
   {
    "appid": 1149450,
@@ -11943,7 +12301,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 222
   },
   {
    "appid": 1967610,
@@ -11975,7 +12334,8 @@
    "steam_url": "https://store.steampowered.com/app/1967610/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 64
   },
   {
    "appid": 3377450,
@@ -12011,7 +12371,8 @@
     "공포",
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 289
   },
   {
    "appid": 1667040,
@@ -12045,7 +12406,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 45
   },
   {
    "appid": 3966800,
@@ -12078,7 +12440,8 @@
    "steam_url": "https://store.steampowered.com/app/3966800/",
    "tags_ko": [
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 349
   },
   {
    "appid": 2711690,
@@ -12112,7 +12475,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 307
   },
   {
    "appid": 306910,
@@ -12146,7 +12510,8 @@
    "steam_url": "https://store.steampowered.com/app/306910/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 74
   },
   {
    "appid": 3511540,
@@ -12176,7 +12541,8 @@
     "Greifenmaer"
    ],
    "steam_url": "https://store.steampowered.com/app/3511540/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 137
   },
   {
    "appid": 4239080,
@@ -12208,7 +12574,8 @@
     "Game Smithing Limited"
    ],
    "steam_url": "https://store.steampowered.com/app/4239080/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 325
   },
   {
    "appid": 3819700,
@@ -12246,7 +12613,8 @@
     "생존",
     "슈팅",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 324
   },
   {
    "appid": 1976830,
@@ -12277,7 +12645,8 @@
     "Hive5 Interactive"
    ],
    "steam_url": "https://store.steampowered.com/app/1976830/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 177
   },
   {
    "appid": 4455810,
@@ -12308,7 +12677,8 @@
    "steam_url": "https://store.steampowered.com/app/4455810/",
    "tags_ko": [
     "공포"
-   ]
+   ],
+   "popularity_rank": 334
   },
   {
    "appid": 3948160,
@@ -12341,7 +12711,8 @@
    "tags_ko": [
     "공포",
     "생존"
-   ]
+   ],
+   "popularity_rank": 217
   },
   {
    "appid": 2509360,
@@ -12375,7 +12746,8 @@
    "steam_url": "https://store.steampowered.com/app/2509360/",
    "tags_ko": [
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 193
   },
   {
    "appid": 4556530,
@@ -12408,7 +12780,8 @@
    "steam_url": "https://store.steampowered.com/app/4556530/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 286
   },
   {
    "appid": 1792460,
@@ -12440,7 +12813,8 @@
    "steam_url": "https://store.steampowered.com/app/1792460/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 159
   },
   {
    "appid": 2261560,
@@ -12474,7 +12848,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 237
   },
   {
    "appid": 4216080,
@@ -12505,7 +12880,8 @@
     "WOLCEN Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/4216080/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 194
   },
   {
    "appid": 3763470,
@@ -12536,7 +12912,8 @@
     "Brass Lion Entertainment"
    ],
    "steam_url": "https://store.steampowered.com/app/3763470/",
-   "tags_ko": []
+   "tags_ko": [],
+   "popularity_rank": 355
   },
   {
    "appid": 3642910,
@@ -12570,7 +12947,8 @@
    "steam_url": "https://store.steampowered.com/app/3642910/",
    "tags_ko": [
     "생존"
-   ]
+   ],
+   "popularity_rank": 24
   },
   {
    "appid": 4210060,
@@ -12605,7 +12983,8 @@
    "tags_ko": [
     "생존",
     "슈팅"
-   ]
+   ],
+   "popularity_rank": 66
   },
   {
    "appid": 3371050,
@@ -12640,7 +13019,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 26
   },
   {
    "appid": 1416070,
@@ -12677,7 +13057,8 @@
    "tags_ko": [
     "생존",
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 38
   },
   {
    "appid": 1958160,
@@ -12711,7 +13092,8 @@
    "steam_url": "https://store.steampowered.com/app/1958160/",
    "tags_ko": [
     "오픈월드"
-   ]
+   ],
+   "popularity_rank": 352
   },
   {
    "appid": 2468250,
@@ -12744,7 +13126,8 @@
    "tags_ko": [
     "공포",
     "퍼즐"
-   ]
+   ],
+   "popularity_rank": 347
   }
  ],
  "fetched_at": {
@@ -12917,8 +13300,8 @@
   "3606970": "2026-12-05T00:14:47.275223+00:00",
   "4859110": "2026-12-05T00:14:47.275223+00:00",
   "3802140": "2026-12-05T00:14:47.275223+00:00",
-  "1979810": "2026-12-05T00:14:47.275223+00:00",
   "2478130": "2026-12-05T00:14:47.275223+00:00",
+  "1979810": "2026-12-05T00:14:47.275223+00:00",
   "4414560": "2026-12-05T00:14:47.275223+00:00",
   "3081510": "2026-12-05T00:14:47.275223+00:00",
   "3012600": "2026-12-05T00:14:47.275223+00:00",
@@ -12927,11 +13310,11 @@
   "1976830": "2026-12-05T00:14:47.275223+00:00",
   "4518240": "2026-12-05T00:14:47.275223+00:00",
   "3694600": "2026-12-05T00:14:47.275223+00:00",
-  "3591510": "2026-12-05T00:14:47.275223+00:00",
   "2409660": "2026-12-05T00:14:47.275223+00:00",
+  "3591510": "2026-12-05T00:14:47.275223+00:00",
   "4507990": "2026-12-05T00:14:47.275223+00:00",
-  "4163270": "2026-12-05T00:14:47.275223+00:00",
   "5208540": "2026-12-05T00:14:47.275223+00:00",
+  "4163270": "2026-12-05T00:14:47.275223+00:00",
   "4683260": "2026-12-05T00:14:47.275223+00:00",
   "2434830": "2026-12-05T00:14:47.275223+00:00",
   "2082980": "2026-12-05T00:14:47.275223+00:00",
@@ -13023,16 +13406,16 @@
   "3758090": "2026-12-05T00:14:47.275223+00:00",
   "2156390": "2026-12-05T00:14:47.275223+00:00",
   "4085430": "2026-12-05T00:14:47.275223+00:00",
-  "3280240": "2026-12-05T00:14:47.275223+00:00",
   "4830110": "2026-12-05T00:14:47.275223+00:00",
+  "3280240": "2026-12-05T00:14:47.275223+00:00",
   "4420980": "2026-12-05T00:14:47.275223+00:00",
   "3440200": "2026-12-05T00:14:47.275223+00:00",
-  "1415230": "2026-12-05T00:14:47.275223+00:00",
   "5577160": "2026-12-05T00:14:47.275223+00:00",
+  "1415230": "2026-12-05T00:14:47.275223+00:00",
   "2548410": "2026-12-05T00:14:47.275223+00:00",
   "1803110": "2026-12-05T00:14:47.275223+00:00",
-  "2405340": "2026-12-05T00:14:47.275223+00:00",
   "2932260": "2026-12-05T00:14:47.275223+00:00",
+  "2405340": "2026-12-05T00:14:47.275223+00:00",
   "4556530": "2026-12-05T00:14:47.275223+00:00",
   "1362000": "2026-12-05T00:14:47.275223+00:00",
   "2750400": "2026-12-05T00:14:47.275223+00:00",
@@ -13043,15 +13426,15 @@
   "4631740": "2026-12-05T00:14:47.275223+00:00",
   "4374530": "2026-12-05T00:14:47.275223+00:00",
   "2700560": "2026-12-05T00:14:47.275223+00:00",
-  "3301510": "2026-12-05T00:14:47.275223+00:00",
   "4372950": "2026-12-05T00:14:47.275223+00:00",
+  "3301510": "2026-12-05T00:14:47.275223+00:00",
   "2999670": "2026-12-05T00:14:47.275223+00:00",
   "3939120": "2026-12-05T00:14:47.275223+00:00",
   "3620610": "2026-12-05T00:14:47.275223+00:00",
   "3050090": "2026-12-05T00:14:47.275223+00:00",
   "3504490": "2026-12-05T00:14:47.275223+00:00",
-  "2059980": "2026-12-05T00:14:47.275223+00:00",
   "4269150": "2026-12-05T00:14:47.275223+00:00",
+  "2059980": "2026-12-05T00:14:47.275223+00:00",
   "2713380": "2026-12-05T00:14:47.275223+00:00",
   "3846360": "2026-12-05T00:14:47.275223+00:00",
   "2711690": "2026-12-05T00:14:47.275223+00:00",
@@ -13097,8 +13480,8 @@
   "2468250": "2026-12-05T00:14:47.275223+00:00",
   "2621540": "2026-12-05T00:14:47.275223+00:00",
   "3966800": "2026-12-05T00:14:47.275223+00:00",
-  "2958550": "2026-12-05T00:14:47.275223+00:00",
   "4421670": "2026-12-05T00:14:47.275223+00:00",
+  "2958550": "2026-12-05T00:14:47.275223+00:00",
   "1958160": "2026-12-05T00:14:47.275223+00:00",
   "3619580": "2026-12-05T00:14:47.275223+00:00",
   "4314170": "2026-12-05T00:14:47.275223+00:00",
@@ -13125,10 +13508,10 @@
   "3316500": "2026-12-05T00:14:47.275223+00:00",
   "4341010": "2026-12-05T00:14:47.275223+00:00",
   "4916200": "2026-12-05T00:14:47.275223+00:00",
-  "1792390": "2026-12-05T00:14:47.275223+00:00",
   "5253370": "2026-12-05T00:14:47.275223+00:00",
-  "3366370": "2026-12-05T00:14:47.275223+00:00",
+  "1792390": "2026-12-05T00:14:47.275223+00:00",
   "2481240": "2026-12-05T00:14:47.275223+00:00",
-  "3121890": "2026-12-05T00:14:47.275223+00:00"
+  "3366370": "2026-12-05T00:14:47.275223+00:00",
+  "5593090": "2026-12-05T01:43:01.491900+00:00"
  }
 }
