@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50   # 상세 조회 1게임당 2번(영어·한국어)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7  # v7: Node.js 24 (v4 는 Node 20 지원 종료 경고)
 
       # 알림 비교용으로 갱신 전 데이터를 따로 복사
       - name: 이전 데이터 보관
