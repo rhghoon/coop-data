@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: pip install google-auth requests
+      - run: pip install google-auth==2.63.3 requests==2.34.2  # 버전 고정: 새 버전이 알림 전송을 갑자기 깨뜨리지 않게 (가끔 직접 올리기)
       - name: 시험 알림 전송
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

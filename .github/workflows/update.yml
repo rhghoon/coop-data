@@ -31,7 +31,7 @@ jobs:
 
       # 알림 전송에만 필요한 라이브러리 (서비스 계정 인증)
       - name: 알림 라이브러리 설치
-        run: pip install google-auth requests
+        run: pip install google-auth==2.63.3 requests==2.34.2  # 버전 고정: 새 버전이 알림 전송을 갑자기 깨뜨리지 않게 (가끔 직접 올리기)
 
       # 실패하면 아래 커밋 단계가 실행 안 됨 → 다음 실행 때 같은 비교로 재시도
       - name: 찜 알림 보내기
