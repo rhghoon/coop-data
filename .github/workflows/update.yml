@@ -49,5 +49,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "데이터 갱신: $(date -u +%Y-%m-%d)"
+            git pull --rebase   # 실행 도중 다른 push(스크립트 수정 등)가 있었으면 그 위에 얹기 (없으면 push 거절로 실패)
             git push
           fi
