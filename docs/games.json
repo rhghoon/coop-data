@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T03:03:47.228418+00:00",
+ "updated_at": "2026-12-30T01:54:24.366961+00:00",
  "source": "Steam Store (Valve와 무관한 비공식 앱)",
- "count": 609,
+ "count": 608,
  "games": [
   {
    "appid": 4170840,
@@ -67,7 +67,7 @@
    },
    "short_description": "Dive into the harsh world of post-apocalyptic Siberia. Extreme climate, limited resources, wild animals, and other players - all this is part of the daily struggle, where only the strongest survive. Are you ready to find out what life is like after the end?",
    "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792390/header.jpg?t=1771406843",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792390/header.jpg?t=1798417550",
    "developers": [
     "GreedyPannikin"
    ],
@@ -82,7 +82,7 @@
     "오픈월드",
     "파티"
    ],
-   "popularity_rank": 414
+   "popularity_rank": 417
   },
   {
    "appid": 3939120,
@@ -109,7 +109,7 @@
    },
    "short_description": "Foreign trawlers are emptying your sea and dumping their waste on your shore. Nobody is coming to help. Grab three friends, a skiff and whatever fuel you can scrape together, and go reclaim what once was yours, and then some. 4-player co-op piracy with proximity voice.",
    "short_description_ko": "외국 트롤선들이 당신의 바다를 약탈하고 해안에 쓰레기를 버립니다. 도와줄 사람은 없습니다. 친구 셋과 작은 배, 긁어모은 연료를 챙겨 원래 당신의 것을 되찾으세요. 그 이상도요. 근거리 음성 채팅을 지원하는 4인 협동 해적 게임.",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3939120/9d0cc9e482c70e436413e02813ef120fc81735a6/header.jpg?t=1796657065",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3939120/00b500ab0fea6a02ddda85e7366e14726fcef579/header.jpg?t=1798394417",
    "developers": [
     "halfbrain"
    ],
@@ -121,7 +121,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 254
+   "popularity_rank": 247
   },
   {
    "appid": 2402470,
@@ -160,7 +160,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 113
+   "popularity_rank": 114
   },
   {
    "appid": 4735330,
@@ -198,7 +198,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 346
+   "popularity_rank": 349
   },
   {
    "appid": 4314170,
@@ -1201,7 +1201,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 429
+   "popularity_rank": 430
   },
   {
    "appid": 2786760,
@@ -1242,7 +1242,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 200
+   "popularity_rank": 201
   },
   {
    "appid": 3673500,
@@ -1281,7 +1281,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 430
+   "popularity_rank": 432
   },
   {
    "appid": 3377830,
@@ -1318,7 +1318,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 496
+   "popularity_rank": 497
   },
   {
    "appid": 5337750,
@@ -1360,7 +1360,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 577
+   "popularity_rank": 561
   },
   {
    "appid": 2692660,
@@ -1473,7 +1473,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 384
+   "popularity_rank": 386
   },
   {
    "appid": 1808160,
@@ -1512,7 +1512,7 @@
     "공포",
     "슈팅"
    ],
-   "popularity_rank": 332
+   "popularity_rank": 334
   },
   {
    "appid": 5117520,
@@ -1550,7 +1550,7 @@
     "파티",
     "퍼즐"
    ],
-   "popularity_rank": 457
+   "popularity_rank": 458
   },
   {
    "appid": 3086590,
@@ -1586,7 +1586,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 123
+   "popularity_rank": 124
   },
   {
    "appid": 2620450,
@@ -1627,7 +1627,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 358
+   "popularity_rank": 360
   },
   {
    "appid": 4440650,
@@ -1694,7 +1694,7 @@
    },
    "short_description": "A chaotic co-op physics game where 1-4 players must keep a balloon off the ground or else it explodes. Slap, headbutt and chase your way through a mysterious facility while avoiding increasingly ridiculous obstacles.",
    "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374530/4f279368e03cb7de223a2bdf3243240bef43f5af/header_alt_assets_0.jpg?t=1797604232",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374530/f16124f7f29dc676319305b4e5a39ea45fd189b9/header.jpg?t=1797604232",
    "developers": [
     "Hitbox Entertainment"
    ],
@@ -1863,7 +1863,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 255
+   "popularity_rank": 256
   },
   {
    "appid": 1482470,
@@ -1902,7 +1902,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 374
+   "popularity_rank": 376
   },
   {
    "appid": 3620530,
@@ -1940,43 +1940,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 287
-  },
-  {
-   "appid": 3800200,
-   "name": "Ramshackle",
-   "release_raw": "Q1 2027",
-   "release_date": "2027-01-01",
-   "release_precision": "quarter",
-   "release_label_ko": "2027년 1분기",
-   "genres_ko": [
-    "액션",
-    "시뮬레이션",
-    "앞서 해보기"
-   ],
-   "price": null,
-   "korean": {
-    "supported": false,
-    "full_audio": false
-   },
-   "players": {
-    "min": null,
-    "max": null,
-    "source": null
-   },
-   "short_description": "Ramshackle is a multiplayer sandbox game where you design a combat vehicle out of destructible parts and armor, and put it to the test against other player-driven and AI Vessels. Share designs with other players on your server or license it out to the AI and encounter it in battle!",
-   "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3800200/6af1f16c35a98d4d80de830806b1c2c5deed58dc/header.jpg?t=1797050402",
-   "developers": [
-    "Mountainous Development"
-   ],
-   "steam_url": "https://store.steampowered.com/app/3800200/",
-   "coop_modes": [
-    "online"
-   ],
-   "released": false,
-   "tags_ko": [],
-   "popularity_rank": 582
+   "popularity_rank": 288
   },
   {
    "appid": 2915770,
@@ -2053,7 +2017,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 267
+   "popularity_rank": 268
   },
   {
    "appid": 3196640,
@@ -2089,7 +2053,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 314
+   "popularity_rank": 311
   },
   {
    "appid": 2713380,
@@ -2127,7 +2091,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 311
+   "popularity_rank": 312
   },
   {
    "appid": 1362000,
@@ -2284,7 +2248,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 418
+   "popularity_rank": 409
   },
   {
    "appid": 3050090,
@@ -2322,7 +2286,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 260
+   "popularity_rank": 259
   },
   {
    "appid": 1149450,
@@ -2402,7 +2366,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 375
+   "popularity_rank": 374
   },
   {
    "appid": 4311530,
@@ -2476,7 +2440,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 45
+   "popularity_rank": 46
   },
   {
    "appid": 2478130,
@@ -2557,7 +2521,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 423
+   "popularity_rank": 424
   },
   {
    "appid": 3918200,
@@ -2626,7 +2590,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 37
+   "popularity_rank": 36
   },
   {
    "appid": 3500460,
@@ -2663,7 +2627,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 426
+   "popularity_rank": 427
   },
   {
    "appid": 3013600,
@@ -2698,7 +2662,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 488
+   "popularity_rank": 490
   },
   {
    "appid": 1043460,
@@ -2814,7 +2778,7 @@
     "공포",
     "파티"
    ],
-   "popularity_rank": 501
+   "popularity_rank": 500
   },
   {
    "appid": 1586260,
@@ -2969,7 +2933,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 313
+   "popularity_rank": 314
   },
   {
    "appid": 3370270,
@@ -3010,7 +2974,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 408
+   "popularity_rank": 410
   },
   {
    "appid": 4113160,
@@ -3048,7 +3012,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 438
+   "popularity_rank": 439
   },
   {
    "appid": 2974160,
@@ -3121,7 +3085,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 105
+   "popularity_rank": 107
   },
   {
    "appid": 3606970,
@@ -3197,7 +3161,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 326
+   "popularity_rank": 327
   },
   {
    "appid": 4414560,
@@ -3313,7 +3277,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 121
+   "popularity_rank": 122
   },
   {
    "appid": 3631230,
@@ -3351,7 +3315,7 @@
     "공포",
     "오픈월드"
    ],
-   "popularity_rank": 201
+   "popularity_rank": 202
   },
   {
    "appid": 2231020,
@@ -3428,7 +3392,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 364
+   "popularity_rank": 365
   },
   {
    "appid": 2512880,
@@ -3469,7 +3433,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 117
+   "popularity_rank": 119
   },
   {
    "appid": 3647010,
@@ -3593,7 +3557,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 450
+   "popularity_rank": 451
   },
   {
    "appid": 4393700,
@@ -3824,7 +3788,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 500
+   "popularity_rank": 502
   },
   {
    "appid": 4908460,
@@ -3860,7 +3824,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 334
+   "popularity_rank": 335
   },
   {
    "appid": 5518060,
@@ -3933,7 +3897,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 316
+   "popularity_rank": 318
   },
   {
    "appid": 3081510,
@@ -4088,7 +4052,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 566
+   "popularity_rank": 567
   },
   {
    "appid": 3613860,
@@ -4130,7 +4094,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 475
+   "popularity_rank": 477
   },
   {
    "appid": 1728620,
@@ -4277,7 +4241,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 524
+   "popularity_rank": 523
   },
   {
    "appid": 2708040,
@@ -4429,7 +4393,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 432
+   "popularity_rank": 434
   },
   {
    "appid": 2271150,
@@ -4470,7 +4434,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 519
+   "popularity_rank": 520
   },
   {
    "appid": 3209950,
@@ -4511,7 +4475,7 @@
     "슈팅",
     "파티"
    ],
-   "popularity_rank": 461
+   "popularity_rank": 462
   },
   {
    "appid": 4992430,
@@ -4547,7 +4511,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 376
+   "popularity_rank": 377
   },
   {
    "appid": 5069130,
@@ -4581,7 +4545,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 413
+   "popularity_rank": 416
   },
   {
    "appid": 2304360,
@@ -4622,7 +4586,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 446
+   "popularity_rank": 447
   },
   {
    "appid": 4631740,
@@ -4703,7 +4667,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 422
+   "popularity_rank": 423
   },
   {
    "appid": 4713940,
@@ -4781,7 +4745,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 487
+   "popularity_rank": 489
   },
   {
    "appid": 3199500,
@@ -4897,7 +4861,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 296
+   "popularity_rank": 297
   },
   {
    "appid": 2953540,
@@ -5058,7 +5022,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 127
+   "popularity_rank": 128
   },
   {
    "appid": 2340970,
@@ -5328,7 +5292,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 199
+   "popularity_rank": 200
   },
   {
    "appid": 3340880,
@@ -5479,7 +5443,7 @@
     "생존",
     "파티"
    ],
-   "popularity_rank": 503
+   "popularity_rank": 504
   },
   {
    "appid": 2411280,
@@ -5516,7 +5480,7 @@
     "공포",
     "슈팅"
    ],
-   "popularity_rank": 111
+   "popularity_rank": 113
   },
   {
    "appid": 2566700,
@@ -5631,7 +5595,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 523
+   "popularity_rank": 525
   },
   {
    "appid": 4182190,
@@ -5669,7 +5633,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 128
+   "popularity_rank": 129
   },
   {
    "appid": 2287780,
@@ -5824,7 +5788,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 110
+   "popularity_rank": 111
   },
   {
    "appid": 2156390,
@@ -5937,7 +5901,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 417
+   "popularity_rank": 420
   },
   {
    "appid": 5483960,
@@ -5964,7 +5928,7 @@
    },
    "short_description": "Team up as three soldiers forgotten in the evacuation on their journey home by tank!",
    "short_description_ko": "철수할 때 깜빡 잊힌 세 병사가 되어 힘을 합치고, 전차를 타고 집으로 돌아가세요!",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483960/755334a1e632cf773a7e6e546f257df7f461288b/header.jpg?t=1797774228",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483960/755334a1e632cf773a7e6e546f257df7f461288b/header.jpg?t=1798526017",
    "developers": [
     "Full Tank Games"
    ],
@@ -5977,7 +5941,7 @@
     "슈팅",
     "퍼즐"
    ],
-   "popularity_rank": 337
+   "popularity_rank": 336
   },
   {
    "appid": 5586390,
@@ -6016,7 +5980,7 @@
     "파티",
     "퍼즐"
    ],
-   "popularity_rank": 396
+   "popularity_rank": 384
   },
   {
    "appid": 4421670,
@@ -6055,7 +6019,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 361
+   "popularity_rank": 363
   },
   {
    "appid": 5604610,
@@ -6096,7 +6060,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 129
+   "popularity_rank": 103
   },
   {
    "appid": 5159870,
@@ -6131,7 +6095,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 115
+   "popularity_rank": 116
   },
   {
    "appid": 5577160,
@@ -6167,7 +6131,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 107
+   "popularity_rank": 106
   },
   {
    "appid": 2348250,
@@ -6320,7 +6284,42 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 381
+   "popularity_rank": 382
+  },
+  {
+   "appid": 5344530,
+   "name": "WarFront",
+   "release_raw": "15 Jan, 2027",
+   "release_date": "2027-01-15",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 15일",
+   "genres_ko": [
+    "인디",
+    "전략"
+   ],
+   "price": null,
+   "korean": {
+    "supported": false,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "Oil is the only money, and every barrel has to drive home. Take the rigs, hold your roads and cut theirs: a blown bridge starves an army faster than any tank. A pixel RTS on nine hand-built maps, against bots or online, with a map editor and a zombie survival mode.",
+   "short_description_ko": null,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344530/7b73bcce66aeb0edc3a9aeab9911c43d177166ca/header.jpg?t=1798362048",
+   "developers": [
+    " Shu'la Lab LLC"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5344530/",
+   "coop_modes": [
+    "online"
+   ],
+   "released": false,
+   "tags_ko": [],
+   "popularity_rank": 353
   },
   {
    "appid": 2139040,
@@ -6357,7 +6356,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 471
+   "popularity_rank": 473
   },
   {
    "appid": 2174060,
@@ -6399,7 +6398,7 @@
     "생존",
     "파티"
    ],
-   "popularity_rank": 466
+   "popularity_rank": 469
   },
   {
    "appid": 3948460,
@@ -6435,7 +6434,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 359
+   "popularity_rank": 361
   },
   {
    "appid": 5538810,
@@ -6471,7 +6470,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 362
+   "popularity_rank": 358
   },
   {
    "appid": 4900890,
@@ -6510,7 +6509,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 288
+   "popularity_rank": 286
   },
   {
    "appid": 3810050,
@@ -6547,7 +6546,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 270
+   "popularity_rank": 271
   },
   {
    "appid": 3377450,
@@ -6668,7 +6667,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 246
+   "popularity_rank": 248
   },
   {
    "appid": 4085430,
@@ -6743,7 +6742,7 @@
     "생존",
     "파티"
    ],
-   "popularity_rank": 517
+   "popularity_rank": 514
   },
   {
    "appid": 3517740,
@@ -6786,6 +6785,43 @@
     "오픈월드"
    ],
    "popularity_rank": 25
+  },
+  {
+   "appid": 5538020,
+   "name": "Greenbound",
+   "release_raw": "21 Jan, 2027",
+   "release_date": "2027-01-21",
+   "release_precision": "day",
+   "release_label_ko": "2027년 1월 21일",
+   "genres_ko": [
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "price": null,
+   "korean": {
+    "supported": true,
+    "full_audio": false
+   },
+   "players": {
+    "min": null,
+    "max": null,
+    "source": null
+   },
+   "short_description": "An addictive incremental game about greening the Sahara! Water the desert solo or with friends, watch grass spring up beneath your feet, get paid for every square meter, upgrade your equipment and buy drones. Turn 4 million square meters of barren sand into a green oasis!",
+   "short_description_ko": "사하라 사막을 푸르게 가꾸는 중독성 강한 인크리멘탈 게임! 혼자 또는 친구들과 사막에 물을 주고 발밑에서 풀이 돋아나는 모습을 지켜보세요. 녹지로 바꾼 면적 1제곱미터마다 돈을 벌어 장비를 업그레이드하고 드론을 구입하세요. 400만 제곱미터의 황량한 모래밭을 푸른 오아시스로 바꿔 보세요!",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538020/db4aa6c7dcd41b644d48375a8b7273454e4f1fce/header.jpg?t=1798480421",
+   "developers": [
+    "Fat Cat Studio"
+   ],
+   "steam_url": "https://store.steampowered.com/app/5538020/",
+   "coop_modes": [
+    "online"
+   ],
+   "released": false,
+   "tags_ko": [
+    "오픈월드"
+   ],
+   "popularity_rank": 354
   },
   {
    "appid": 3106270,
@@ -6897,7 +6933,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 368
+   "popularity_rank": 369
   },
   {
    "appid": 4674810,
@@ -6935,7 +6971,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 421
+   "popularity_rank": 419
   },
   {
    "appid": 3366370,
@@ -6974,7 +7010,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 409
+   "popularity_rank": 412
   },
   {
    "appid": 1837730,
@@ -7011,7 +7047,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 342
+   "popularity_rank": 343
   },
   {
    "appid": 3376960,
@@ -7053,7 +7089,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 265
+   "popularity_rank": 266
   },
   {
    "appid": 3620610,
@@ -7081,7 +7117,7 @@
    },
    "short_description": "A realistic prehistoric survival game where you play as Homo habilis, Homo erectus or Paranthropus boisei on the African savanna. Craft primitive tools, hunt and tame wild animals, build shelter, and survive the forces of nature alone or in online co-op.",
    "short_description_ko": "아프리카 사바나에서 호모 하빌리스, 호모 에렉투스 또는 파란트로푸스 보이세이가 되어 즐기는 사실적인 선사 시대 생존 게임. 원시 도구를 만들고, 야생 동물을 사냥하고 길들이고, 은신처를 짓고, 혼자서 또는 온라인 협동으로 자연의 힘에 맞서 살아남으세요.",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620610/d308355147302f2bbf75a0cf0ba174af8df3c525/header.jpg?t=1798207158",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3620610/d308355147302f2bbf75a0cf0ba174af8df3c525/header.jpg?t=1798407555",
    "developers": [
     "Quantum Box"
    ],
@@ -7132,7 +7168,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 274
+   "popularity_rank": 272
   },
   {
    "appid": 3644020,
@@ -7205,7 +7241,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 401
+   "popularity_rank": 400
   },
   {
    "appid": 2321890,
@@ -7321,41 +7357,6 @@
    "popularity_rank": 5
   },
   {
-   "appid": 5344530,
-   "name": "WarFront",
-   "release_raw": "29 Jan, 2027",
-   "release_date": "2027-01-29",
-   "release_precision": "day",
-   "release_label_ko": "2027년 1월 29일",
-   "genres_ko": [
-    "인디",
-    "전략"
-   ],
-   "price": null,
-   "korean": {
-    "supported": false,
-    "full_audio": false
-   },
-   "players": {
-    "min": null,
-    "max": null,
-    "source": null
-   },
-   "short_description": "Oil is the only money, and every barrel has to drive home. Take the rigs, hold your roads and cut theirs: a blown bridge starves an army faster than any tank. A pixel RTS on nine hand-built maps, against bots or online, with a map editor and a zombie survival mode.",
-   "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344530/7b73bcce66aeb0edc3a9aeab9911c43d177166ca/header.jpg?t=1798323886",
-   "developers": [
-    " Shu'la Lab LLC"
-   ],
-   "steam_url": "https://store.steampowered.com/app/5344530/",
-   "coop_modes": [
-    "online"
-   ],
-   "released": false,
-   "tags_ko": [],
-   "popularity_rank": 352
-  },
-  {
    "appid": 4703930,
    "name": "Grilluminati",
    "release_raw": "February 2027",
@@ -7391,7 +7392,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 340
+   "popularity_rank": 342
   },
   {
    "appid": 3749580,
@@ -7542,7 +7543,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 34
+   "popularity_rank": 33
   },
   {
    "appid": 5576650,
@@ -7581,7 +7582,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 367
+   "popularity_rank": 366
   },
   {
    "appid": 2409660,
@@ -7690,7 +7691,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 120
+   "popularity_rank": 121
   },
   {
    "appid": 4213930,
@@ -7765,7 +7766,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 510
+   "popularity_rank": 508
   },
   {
    "appid": 2168390,
@@ -7920,7 +7921,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 489
+   "popularity_rank": 486
   },
   {
    "appid": 2242340,
@@ -7959,7 +7960,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 385
+   "popularity_rank": 387
   },
   {
    "appid": 3073940,
@@ -8077,7 +8078,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 509
+   "popularity_rank": 348
   },
   {
    "appid": 1340720,
@@ -8152,7 +8153,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 176
+   "popularity_rank": 177
   },
   {
    "appid": 1963680,
@@ -8227,7 +8228,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 297
+   "popularity_rank": 296
   },
   {
    "appid": 4507990,
@@ -8263,7 +8264,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 187
+   "popularity_rank": 186
   },
   {
    "appid": 3061930,
@@ -8413,7 +8414,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 330
+   "popularity_rank": 332
   },
   {
    "appid": 2454980,
@@ -8453,7 +8454,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 33
+   "popularity_rank": 34
   },
   {
    "appid": 4379350,
@@ -8493,7 +8494,7 @@
     "생존",
     "파티"
    ],
-   "popularity_rank": 382
+   "popularity_rank": 383
   },
   {
    "appid": 2468200,
@@ -8614,7 +8615,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 345
+   "popularity_rank": 347
   },
   {
    "appid": 2302120,
@@ -8693,7 +8694,7 @@
     "공포",
     "슈팅"
    ],
-   "popularity_rank": 146
+   "popularity_rank": 145
   },
   {
    "appid": 5639770,
@@ -8735,7 +8736,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 202
+   "popularity_rank": 199
   },
   {
    "appid": 4228630,
@@ -8776,7 +8777,7 @@
     "생존",
     "파티"
    ],
-   "popularity_rank": 239
+   "popularity_rank": 237
   },
   {
    "appid": 5593090,
@@ -8816,7 +8817,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 333
+   "popularity_rank": 330
   },
   {
    "appid": 3676080,
@@ -8895,7 +8896,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 515
+   "popularity_rank": 513
   },
   {
    "appid": 4767480,
@@ -9084,7 +9085,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 338
+   "popularity_rank": 339
   },
   {
    "appid": 2573060,
@@ -9160,7 +9161,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 103
+   "popularity_rank": 104
   },
   {
    "appid": 3262820,
@@ -9198,7 +9199,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 273
+   "popularity_rank": 274
   },
   {
    "appid": 3332120,
@@ -9238,7 +9239,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 448
+   "popularity_rank": 449
   },
   {
    "appid": 1872800,
@@ -9351,7 +9352,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 506
+   "popularity_rank": 507
   },
   {
    "appid": 1699050,
@@ -9386,7 +9387,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 109
+   "popularity_rank": 110
   },
   {
    "appid": 3847920,
@@ -9466,7 +9467,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 407
+   "popularity_rank": 408
   },
   {
    "appid": 2708860,
@@ -9654,7 +9655,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 119
+   "popularity_rank": 120
   },
   {
    "appid": 1941640,
@@ -9691,7 +9692,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 452
+   "popularity_rank": 453
   },
   {
    "appid": 5437270,
@@ -9717,7 +9718,7 @@
    },
    "short_description": "AEROSET is a retro-futuristic volleyball arcade game where every mechanic is reimagined. Air-dash across the court, launch your teammates into the sky or wall-run into a spike in online PvP and solo/co-op roguelike runs. Explore freedom of movement within a sport you thought you already knew.",
    "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437270/db2ce4f6ac6dd9b8fe2ee8176dd9d3e1a17f3464/header.jpg?t=1796808335",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437270/1aa423cd7c881fbd491ff18acf2cdb651222e590/header.jpg?t=1798343470",
    "developers": [
     "aerosetdev"
    ],
@@ -9727,7 +9728,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 310
+   "popularity_rank": 309
   },
   {
    "appid": 2050420,
@@ -9846,7 +9847,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 469
+   "popularity_rank": 471
   },
   {
    "appid": 3713440,
@@ -9886,7 +9887,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 435
+   "popularity_rank": 433
   },
   {
    "appid": 2597200,
@@ -9925,7 +9926,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 567
+   "popularity_rank": 568
   },
   {
    "appid": 1624930,
@@ -10000,7 +10001,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 186
+   "popularity_rank": 187
   },
   {
    "appid": 2375790,
@@ -10041,7 +10042,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 393
+   "popularity_rank": 396
   },
   {
    "appid": 4920230,
@@ -10077,7 +10078,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 99
+   "popularity_rank": 98
   },
   {
    "appid": 2643540,
@@ -10217,7 +10218,7 @@
    },
    "short_description": "In this 1-4 player co-op simulator, you are aliens stealing people's personal belongings straight from their homes to study their DNA. Use telekinesis, turn invisible, and deploy advanced sci-fi gadgets to rob houses clean. Just avoid getting caught by angry Earthlings!",
    "short_description_ko": "이 1-4인 협동 시뮬레이터에서 당신은 사람들의 집에서 직접 개인 물품을 훔쳐 DNA를 연구하는 외계인입니다. 염력, 투명화, SF 가제트를 사용해 집을 싹쓸이하세요. 다만 화난 지구인에게 잡히지 마세요!",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4441950/b6dd53b0519add2851781a2f577027eaf56f4fac/header.jpg?t=1797848119",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4441950/b6dd53b0519add2851781a2f577027eaf56f4fac/header.jpg?t=1798473801",
    "developers": [
     "Red Core Games"
    ],
@@ -10229,7 +10230,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 436
+   "popularity_rank": 437
   },
   {
    "appid": 3547910,
@@ -10269,7 +10270,7 @@
     "슈팅",
     "퍼즐"
    ],
-   "popularity_rank": 470
+   "popularity_rank": 472
   },
   {
    "appid": 4158980,
@@ -10304,7 +10305,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 473
+   "popularity_rank": 476
   },
   {
    "appid": 1440570,
@@ -10412,7 +10413,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 521
+   "popularity_rank": 522
   },
   {
    "appid": 2275010,
@@ -10453,7 +10454,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 495
+   "popularity_rank": 496
   },
   {
    "appid": 2441590,
@@ -10488,7 +10489,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 331
+   "popularity_rank": 333
   },
   {
    "appid": 1286190,
@@ -10525,7 +10526,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 379
+   "popularity_rank": 380
   },
   {
    "appid": 2131860,
@@ -10563,7 +10564,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 98
+   "popularity_rank": 99
   },
   {
    "appid": 3230430,
@@ -10642,7 +10643,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 370
+   "popularity_rank": 371
   },
   {
    "appid": 895160,
@@ -10720,7 +10721,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 394
+   "popularity_rank": 397
   },
   {
    "appid": 3774860,
@@ -10757,7 +10758,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 434
+   "popularity_rank": 436
   },
   {
    "appid": 4287480,
@@ -10796,7 +10797,7 @@
     "공포",
     "퍼즐"
    ],
-   "popularity_rank": 272
+   "popularity_rank": 273
   },
   {
    "appid": 2118890,
@@ -10833,7 +10834,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 479
+   "popularity_rank": 480
   },
   {
    "appid": 5346730,
@@ -10871,7 +10872,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 391
+   "popularity_rank": 392
   },
   {
    "appid": 2192380,
@@ -10908,7 +10909,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 106
+   "popularity_rank": 108
   },
   {
    "appid": 3397040,
@@ -11095,7 +11096,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 343
+   "popularity_rank": 344
   },
   {
    "appid": 3485580,
@@ -11210,7 +11211,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 377
+   "popularity_rank": 378
   },
   {
    "appid": 2850290,
@@ -11286,7 +11287,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 328
+   "popularity_rank": 329
   },
   {
    "appid": 4089520,
@@ -11430,7 +11431,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 244
+   "popularity_rank": 245
   },
   {
    "appid": 2022610,
@@ -11456,19 +11457,20 @@
    },
    "short_description": "Fight against the Ancestors and other biopunk creatures. Use their DNA to build your own procedural weapons, find a friend and combine your skills to be even more powerful. The further you go, the better rewards you will get for the next run. It is up to you to reveal what is up there in the north.",
    "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022610/14e3e05fd5ae4115d1ad5507e96905d302b823cf/header.jpg?t=1797427869",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022610/14e3e05fd5ae4115d1ad5507e96905d302b823cf/header.jpg?t=1798583853",
    "developers": [
     "Mayhem Mirror Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/2022610/",
    "coop_modes": [
-    "online"
+    "online",
+    "local"
    ],
    "released": false,
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 400
+   "popularity_rank": 402
   },
   {
    "appid": 4269150,
@@ -11509,7 +11511,7 @@
     "오픈월드",
     "퍼즐"
    ],
-   "popularity_rank": 323
+   "popularity_rank": 324
   },
   {
    "appid": 3012300,
@@ -11545,7 +11547,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 357
+   "popularity_rank": 359
   },
   {
    "appid": 3327430,
@@ -11620,7 +11622,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 46
+   "popularity_rank": 45
   },
   {
    "appid": 4328440,
@@ -11697,7 +11699,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 312
+   "popularity_rank": 313
   },
   {
    "appid": 2517940,
@@ -11881,7 +11883,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 508
+   "popularity_rank": 510
   },
   {
    "appid": 5092080,
@@ -11917,7 +11919,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 460
+   "popularity_rank": 461
   },
   {
    "appid": 884670,
@@ -11990,7 +11992,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 355
+   "popularity_rank": 356
   },
   {
    "appid": 4518240,
@@ -12066,7 +12068,7 @@
     "공포",
     "퍼즐"
    ],
-   "popularity_rank": 486
+   "popularity_rank": 488
   },
   {
    "appid": 3333990,
@@ -12144,7 +12146,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 563
+   "popularity_rank": 564
   },
   {
    "appid": 5219690,
@@ -12182,7 +12184,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 420
+   "popularity_rank": 421
   },
   {
    "appid": 2470010,
@@ -12258,7 +12260,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 459
+   "popularity_rank": 460
   },
   {
    "appid": 3316500,
@@ -12299,7 +12301,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 411
+   "popularity_rank": 413
   },
   {
    "appid": 2707980,
@@ -12338,7 +12340,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 584
+   "popularity_rank": 583
   },
   {
    "appid": 4591520,
@@ -12563,7 +12565,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 177
+   "popularity_rank": 176
   },
   {
    "appid": 2405340,
@@ -12602,7 +12604,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 309
+   "popularity_rank": 310
   },
   {
    "appid": 5609230,
@@ -12641,7 +12643,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 527
+   "popularity_rank": 521
   },
   {
    "appid": 5631960,
@@ -12679,7 +12681,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 350
+   "popularity_rank": 322
   },
   {
    "appid": 4213030,
@@ -12906,7 +12908,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 520
+   "popularity_rank": 515
   },
   {
    "appid": 2590330,
@@ -12943,7 +12945,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 467
+   "popularity_rank": 470
   },
   {
    "appid": 2239770,
@@ -13100,7 +13102,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 397
+   "popularity_rank": 399
   },
   {
    "appid": 3479080,
@@ -13140,7 +13142,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 416
+   "popularity_rank": 418
   },
   {
    "appid": 1684370,
@@ -13180,7 +13182,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 445
+   "popularity_rank": 446
   },
   {
    "appid": 4420980,
@@ -13257,7 +13259,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 462
+   "popularity_rank": 463
   },
   {
    "appid": 5268340,
@@ -13376,7 +13378,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 522
+   "popularity_rank": 524
   },
   {
    "appid": 2058960,
@@ -13411,7 +13413,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 463
+   "popularity_rank": 465
   },
   {
    "appid": 3074980,
@@ -13448,7 +13450,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 437
+   "popularity_rank": 438
   },
   {
    "appid": 3136340,
@@ -13491,7 +13493,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 424
+   "popularity_rank": 425
   },
   {
    "appid": 3970880,
@@ -13533,7 +13535,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 465
+   "popularity_rank": 466
   },
   {
    "appid": 1468110,
@@ -13723,7 +13725,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 249
+   "popularity_rank": 251
   },
   {
    "appid": 3274530,
@@ -13802,7 +13804,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 419
+   "popularity_rank": 422
   },
   {
    "appid": 3600170,
@@ -13841,7 +13843,7 @@
     "공포",
     "퍼즐"
    ],
-   "popularity_rank": 363
+   "popularity_rank": 364
   },
   {
    "appid": 1668340,
@@ -13880,7 +13882,7 @@
     "공포",
     "오픈월드"
    ],
-   "popularity_rank": 474
+   "popularity_rank": 475
   },
   {
    "appid": 3746560,
@@ -13920,7 +13922,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 453
+   "popularity_rank": 455
   },
   {
    "appid": 2177510,
@@ -14003,7 +14005,7 @@
     "오픈월드",
     "퍼즐"
    ],
-   "popularity_rank": 318
+   "popularity_rank": 320
   },
   {
    "appid": 4039200,
@@ -14077,7 +14079,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 502
+   "popularity_rank": 503
   },
   {
    "appid": 3514750,
@@ -14153,7 +14155,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 427
+   "popularity_rank": 428
   },
   {
    "appid": 1415230,
@@ -14231,7 +14233,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 389
+   "popularity_rank": 394
   },
   {
    "appid": 3560050,
@@ -14307,7 +14309,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 339
+   "popularity_rank": 340
   },
   {
    "appid": 3182050,
@@ -14502,7 +14504,7 @@
     "오픈월드",
     "퍼즐"
    ],
-   "popularity_rank": 433
+   "popularity_rank": 435
   },
   {
    "appid": 2626570,
@@ -14539,7 +14541,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 329
+   "popularity_rank": 331
   },
   {
    "appid": 1725980,
@@ -14576,7 +14578,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 525
+   "popularity_rank": 526
   },
   {
    "appid": 2885380,
@@ -14653,44 +14655,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 472
-  },
-  {
-   "appid": 5538020,
-   "name": "Greenbound",
-   "release_raw": "Coming soon",
-   "release_date": null,
-   "release_precision": "unknown",
-   "release_label_ko": "출시일 미정",
-   "genres_ko": [
-    "캐주얼",
-    "시뮬레이션"
-   ],
-   "price": null,
-   "korean": {
-    "supported": true,
-    "full_audio": false
-   },
-   "players": {
-    "min": null,
-    "max": null,
-    "source": null
-   },
-   "short_description": "An addictive incremental game about greening the Sahara! Water the desert solo or with friends, watch grass spring up beneath your feet, get paid for every square meter, upgrade your equipment and buy drones. Turn 4 million square meters of barren sand into a green oasis!",
-   "short_description_ko": "사하라 사막을 푸르게 가꾸는 중독성 강한 인크리멘탈 게임! 혼자 또는 친구들과 사막에 물을 주고 발밑에서 풀이 돋아나는 모습을 지켜보세요. 녹지로 바꾼 면적 1제곱미터마다 돈을 벌어 장비를 업그레이드하고 드론을 구입하세요. 400만 제곱미터의 황량한 모래밭을 푸른 오아시스로 바꿔 보세요!",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538020/db4aa6c7dcd41b644d48375a8b7273454e4f1fce/header.jpg?t=1797961906",
-   "developers": [
-    "Fat Cat Studio"
-   ],
-   "steam_url": "https://store.steampowered.com/app/5538020/",
-   "coop_modes": [
-    "online"
-   ],
-   "released": false,
-   "tags_ko": [
-    "오픈월드"
-   ],
-   "popularity_rank": 353
+   "popularity_rank": 474
   },
   {
    "appid": 1858700,
@@ -14725,7 +14690,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 574
+   "popularity_rank": 577
   },
   {
    "appid": 1579420,
@@ -14839,7 +14804,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 455
+   "popularity_rank": 454
   },
   {
    "appid": 3524720,
@@ -14917,7 +14882,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 237
+   "popularity_rank": 238
   },
   {
    "appid": 4664240,
@@ -15031,7 +14996,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 518
+   "popularity_rank": 519
   },
   {
    "appid": 3564490,
@@ -15068,7 +15033,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 126
+   "popularity_rank": 127
   },
   {
    "appid": 3245140,
@@ -15106,7 +15071,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 114
+   "popularity_rank": 115
   },
   {
    "appid": 4043740,
@@ -15144,7 +15109,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 266
+   "popularity_rank": 267
   },
   {
    "appid": 3883590,
@@ -15181,7 +15146,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 387
+   "popularity_rank": 388
   },
   {
    "appid": 4498480,
@@ -15257,7 +15222,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 262
+   "popularity_rank": 263
   },
   {
    "appid": 4244910,
@@ -15484,7 +15449,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 447
+   "popularity_rank": 448
   },
   {
    "appid": 1675680,
@@ -15678,7 +15643,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 403
+   "popularity_rank": 404
   },
   {
    "appid": 3689540,
@@ -15716,7 +15681,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 360
+   "popularity_rank": 362
   },
   {
    "appid": 3337850,
@@ -15794,7 +15759,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 230
+   "popularity_rank": 228
   },
   {
    "appid": 3688110,
@@ -15833,7 +15798,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 336
+   "popularity_rank": 338
   },
   {
    "appid": 3729700,
@@ -15905,7 +15870,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 483
+   "popularity_rank": 484
   },
   {
    "appid": 3942260,
@@ -16057,7 +16022,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 291
+   "popularity_rank": 292
   },
   {
    "appid": 4369620,
@@ -16137,7 +16102,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 263
+   "popularity_rank": 264
   },
   {
    "appid": 2743290,
@@ -16243,8 +16208,8 @@
     "source": null
    },
    "short_description": "Fight as one soldier, command as a general, rule as a lord. Build your ancestral home from ruin into the heart of a kingdom in a grounded medieval RPG of war, conquest and strategy.",
-   "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3504490/082dea58c7abd74a96e6dc0852f1d1b87edeb43d/header.jpg?t=1797417185",
+   "short_description_ko": "병사 한 명으로 싸우고, 장군으로 지휘하고, 영주로 다스리세요. 전쟁과 정복, 전략을 그린 현실감 있는 중세 RPG에서 폐허가 된 선조의 고향을 왕국의 중심으로 일으켜 세우세요.",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3504490/082dea58c7abd74a96e6dc0852f1d1b87edeb43d/header.jpg?t=1798372226",
    "developers": [
     "Black Banner Studios"
    ],
@@ -16330,7 +16295,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 425
+   "popularity_rank": 426
   },
   {
    "appid": 2470990,
@@ -16484,7 +16449,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 412
+   "popularity_rank": 415
   },
   {
    "appid": 2537650,
@@ -16522,7 +16487,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 439
+   "popularity_rank": 442
   },
   {
    "appid": 3975260,
@@ -16559,7 +16524,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 268
+   "popularity_rank": 269
   },
   {
    "appid": 1847180,
@@ -16599,7 +16564,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 480
+   "popularity_rank": 481
   },
   {
    "appid": 3474070,
@@ -16640,7 +16605,7 @@
     "생존",
     "퍼즐"
    ],
-   "popularity_rank": 494
+   "popularity_rank": 495
   },
   {
    "appid": 2165530,
@@ -16718,7 +16683,7 @@
   {
    "appid": 2621540,
    "name": "Masada",
-   "release_raw": "To be announced",
+   "release_raw": "Coming soon",
    "release_date": null,
    "release_precision": "unknown",
    "release_label_ko": "출시일 미정",
@@ -16741,7 +16706,7 @@
    },
    "short_description": "Masada is a open world RTS / RPG set in an isolated and exotic nebula.",
    "short_description_ko": null,
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2621540/header.jpg?t=1796854978",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2621540/header.jpg?t=1798568905",
    "developers": [
     "Studio Messiah"
    ],
@@ -16755,7 +16720,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 365
+   "popularity_rank": 367
   },
   {
    "appid": 4588510,
@@ -16794,7 +16759,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 492
+   "popularity_rank": 493
   },
   {
    "appid": 1826380,
@@ -16871,7 +16836,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 572
+   "popularity_rank": 573
   },
   {
    "appid": 2937690,
@@ -16985,7 +16950,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 292
+   "popularity_rank": 291
   },
   {
    "appid": 4003030,
@@ -17024,7 +16989,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 570
+   "popularity_rank": 572
   },
   {
    "appid": 669270,
@@ -17062,7 +17027,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 347
+   "popularity_rank": 350
   },
   {
    "appid": 4123070,
@@ -17103,7 +17068,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 344
+   "popularity_rank": 345
   },
   {
    "appid": 3040020,
@@ -17176,7 +17141,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 402
+   "popularity_rank": 403
   },
   {
    "appid": 3280240,
@@ -17250,7 +17215,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 392
+   "popularity_rank": 393
   },
   {
    "appid": 3809080,
@@ -17401,7 +17366,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 485
+   "popularity_rank": 487
   },
   {
    "appid": 1313210,
@@ -17485,7 +17450,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 406
+   "popularity_rank": 407
   },
   {
    "appid": 4279510,
@@ -17524,7 +17489,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 366
+   "popularity_rank": 368
   },
   {
    "appid": 1876420,
@@ -17563,7 +17528,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 526
+   "popularity_rank": 527
   },
   {
    "appid": 3070430,
@@ -17644,7 +17609,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 125
+   "popularity_rank": 126
   },
   {
    "appid": 3523850,
@@ -17684,7 +17649,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 481
+   "popularity_rank": 482
   },
   {
    "appid": 1685960,
@@ -17763,7 +17728,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 482
+   "popularity_rank": 483
   },
   {
    "appid": 2059980,
@@ -17804,7 +17769,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 322
+   "popularity_rank": 323
   },
   {
    "appid": 3864580,
@@ -17883,7 +17848,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 484
+   "popularity_rank": 485
   },
   {
    "appid": 4623290,
@@ -17964,7 +17929,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 269
+   "popularity_rank": 270
   },
   {
    "appid": 4031890,
@@ -18045,7 +18010,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 36
+   "popularity_rank": 37
   },
   {
    "appid": 2666580,
@@ -18084,7 +18049,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 264
+   "popularity_rank": 265
   },
   {
    "appid": 3001740,
@@ -18240,7 +18205,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 251
+   "popularity_rank": 254
   },
   {
    "appid": 2676350,
@@ -18316,7 +18281,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 415
+   "popularity_rank": 414
   },
   {
    "appid": 3688240,
@@ -18352,7 +18317,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 371
+   "popularity_rank": 373
   },
   {
    "appid": 4203890,
@@ -18393,7 +18358,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 568
+   "popularity_rank": 570
   },
   {
    "appid": 4221910,
@@ -18431,7 +18396,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 108
+   "popularity_rank": 109
   },
   {
    "appid": 2539340,
@@ -18471,7 +18436,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 410
+   "popularity_rank": 411
   },
   {
    "appid": 2825550,
@@ -18544,7 +18509,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 477
+   "popularity_rank": 478
   },
   {
    "appid": 443190,
@@ -18580,7 +18545,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 250
+   "popularity_rank": 253
   },
   {
    "appid": 4683260,
@@ -18694,7 +18659,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 116
+   "popularity_rank": 117
   },
   {
    "appid": 3710560,
@@ -18730,7 +18695,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 516
+   "popularity_rank": 518
   },
   {
    "appid": 4252280,
@@ -18771,7 +18736,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 348
+   "popularity_rank": 346
   },
   {
    "appid": 4892120,
@@ -18810,7 +18775,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 248
+   "popularity_rank": 250
   },
   {
    "appid": 2936810,
@@ -18885,7 +18850,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 499
+   "popularity_rank": 501
   },
   {
    "appid": 1865770,
@@ -18921,7 +18886,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 564
+   "popularity_rank": 566
   },
   {
    "appid": 5072700,
@@ -19240,7 +19205,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 349
+   "popularity_rank": 351
   },
   {
    "appid": 2768300,
@@ -19365,7 +19330,7 @@
     "공포",
     "슈팅"
    ],
-   "popularity_rank": 443
+   "popularity_rank": 444
   },
   {
    "appid": 2938800,
@@ -19405,7 +19370,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 451
+   "popularity_rank": 452
   },
   {
    "appid": 4940930,
@@ -19444,7 +19409,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 238
+   "popularity_rank": 239
   },
   {
    "appid": 2784900,
@@ -19521,7 +19486,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 442
+   "popularity_rank": 443
   },
   {
    "appid": 2413800,
@@ -19595,7 +19560,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 145
+   "popularity_rank": 146
   },
   {
    "appid": 459920,
@@ -19708,7 +19673,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 507
+   "popularity_rank": 509
   },
   {
    "appid": 2396760,
@@ -19745,7 +19710,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 454
+   "popularity_rank": 456
   },
   {
    "appid": 1051440,
@@ -19858,7 +19823,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 583
+   "popularity_rank": 582
   },
   {
    "appid": 2661310,
@@ -19894,7 +19859,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 378
+   "popularity_rank": 379
   },
   {
    "appid": 4327300,
@@ -19931,7 +19896,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 404
+   "popularity_rank": 406
   },
   {
    "appid": 1472730,
@@ -19971,7 +19936,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 512
+   "popularity_rank": 516
   },
   {
    "appid": 4433220,
@@ -20007,7 +19972,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 444
+   "popularity_rank": 445
   },
   {
    "appid": 4761940,
@@ -20123,7 +20088,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 490
+   "popularity_rank": 491
   },
   {
    "appid": 4095380,
@@ -20201,7 +20166,7 @@
     "공포",
     "생존"
    ],
-   "popularity_rank": 335
+   "popularity_rank": 337
   },
   {
    "appid": 1255460,
@@ -20311,7 +20276,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 449
+   "popularity_rank": 450
   },
   {
    "appid": 4374390,
@@ -20349,7 +20314,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 476
+   "popularity_rank": 468
   },
   {
    "appid": 3260750,
@@ -20575,7 +20540,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 428
+   "popularity_rank": 429
   },
   {
    "appid": 3866080,
@@ -20730,7 +20695,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 468
+   "popularity_rank": 467
   },
   {
    "appid": 3412600,
@@ -20767,7 +20732,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 373
+   "popularity_rank": 375
   },
   {
    "appid": 2434830,
@@ -20842,7 +20807,7 @@
    "tags_ko": [
     "슈팅"
    ],
-   "popularity_rank": 491
+   "popularity_rank": 492
   },
   {
    "appid": 4604540,
@@ -20878,7 +20843,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 104
+   "popularity_rank": 105
   },
   {
    "appid": 2372340,
@@ -20960,7 +20925,7 @@
     "공포",
     "오픈월드"
    ],
-   "popularity_rank": 356
+   "popularity_rank": 357
   },
   {
    "appid": 2961930,
@@ -21081,7 +21046,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 227
+   "popularity_rank": 230
   },
   {
    "appid": 4416380,
@@ -21159,7 +21124,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 497
+   "popularity_rank": 499
   },
   {
    "appid": 3619580,
@@ -21204,7 +21169,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 386
+   "popularity_rank": 389
   },
   {
    "appid": 1963190,
@@ -21244,7 +21209,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 369
+   "popularity_rank": 370
   },
   {
    "appid": 3184960,
@@ -21320,7 +21285,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 122
+   "popularity_rank": 123
   },
   {
    "appid": 3602260,
@@ -21359,7 +21324,7 @@
    "tags_ko": [
     "퍼즐"
    ],
-   "popularity_rank": 228
+   "popularity_rank": 227
   },
   {
    "appid": 2544820,
@@ -21395,7 +21360,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 245
+   "popularity_rank": 246
   },
   {
    "appid": 3846360,
@@ -21434,7 +21399,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 327
+   "popularity_rank": 328
   },
   {
    "appid": 3345210,
@@ -21469,7 +21434,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 124
+   "popularity_rank": 125
   },
   {
    "appid": 3440200,
@@ -21583,7 +21548,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 478
+   "popularity_rank": 479
   },
   {
    "appid": 4096780,
@@ -21653,7 +21618,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 561
+   "popularity_rank": 563
   },
   {
    "appid": 1723610,
@@ -21735,7 +21700,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 253
+   "popularity_rank": 255
   },
   {
    "appid": 1593010,
@@ -21890,7 +21855,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 513
+   "popularity_rank": 517
   },
   {
    "appid": 2525210,
@@ -21927,7 +21892,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 390
+   "popularity_rank": 391
   },
   {
    "appid": 4564150,
@@ -21966,7 +21931,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 286
+   "popularity_rank": 287
   },
   {
    "appid": 3301510,
@@ -22006,7 +21971,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 320
+   "popularity_rank": 321
   },
   {
    "appid": 4916200,
@@ -22041,7 +22006,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 399
+   "popularity_rank": 401
   },
   {
    "appid": 4348760,
@@ -22116,7 +22081,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 504
+   "popularity_rank": 506
   },
   {
    "appid": 2593980,
@@ -22153,7 +22118,7 @@
    "tags_ko": [
     "생존"
    ],
-   "popularity_rank": 321
+   "popularity_rank": 316
   },
   {
    "appid": 1040240,
@@ -22228,7 +22193,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 458
+   "popularity_rank": 459
   },
   {
    "appid": 1967610,
@@ -22340,7 +22305,7 @@
     "공포",
     "파티"
    ],
-   "popularity_rank": 271
+   "popularity_rank": 262
   },
   {
    "appid": 1667040,
@@ -22413,7 +22378,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 493
+   "popularity_rank": 494
   },
   {
    "appid": 3966800,
@@ -22490,7 +22455,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 324
+   "popularity_rank": 326
   },
   {
    "appid": 306910,
@@ -22601,7 +22566,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 351
+   "popularity_rank": 352
   },
   {
    "appid": 748810,
@@ -22639,7 +22604,7 @@
    "tags_ko": [
     "파티"
    ],
-   "popularity_rank": 514
+   "popularity_rank": 512
   },
   {
    "appid": 3819700,
@@ -22682,7 +22647,7 @@
     "슈팅",
     "오픈월드"
    ],
-   "popularity_rank": 354
+   "popularity_rank": 355
   },
   {
    "appid": 3488690,
@@ -22796,7 +22761,7 @@
     "생존",
     "오픈월드"
    ],
-   "popularity_rank": 456
+   "popularity_rank": 457
   },
   {
    "appid": 4455810,
@@ -22832,7 +22797,7 @@
    "tags_ko": [
     "공포"
    ],
-   "popularity_rank": 256
+   "popularity_rank": 244
   },
   {
    "appid": 3948160,
@@ -22936,7 +22901,7 @@
    },
    "short_description": "A co-op simulator about building wooden houses in the Canadian wilderness. Fell trees, saw logs, strip the bark and raise homes by blueprint. The locals are already waiting for you to take on their orders!",
    "short_description_ko": "캐나다의 대자연에서 목조 주택을 짓는 협동 시뮬레이터. 나무를 베고, 통나무를 자르고, 껍질을 벗긴 뒤 설계도대로 집을 지으세요. 현지 주민들이 여러분의 주문 수락을 기다리고 있습니다!",
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556530/4fdd4800088a9f539c8579b55a7955a7e1d7fd0b/header.jpg?t=1797434724",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556530/4fdd4800088a9f539c8579b55a7955a7e1d7fd0b/header.jpg?t=1798473873",
    "developers": [
     "Project Zima"
    ],
@@ -22948,7 +22913,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 247
+   "popularity_rank": 249
   },
   {
    "appid": 5509830,
@@ -23060,7 +23025,7 @@
     "생존",
     "슈팅"
    ],
-   "popularity_rank": 259
+   "popularity_rank": 260
   },
   {
    "appid": 1368180,
@@ -23169,7 +23134,7 @@
    ],
    "released": false,
    "tags_ko": [],
-   "popularity_rank": 388
+   "popularity_rank": 390
   },
   {
    "appid": 4210060,
@@ -23288,7 +23253,7 @@
     "오픈월드",
     "퍼즐"
    ],
-   "popularity_rank": 573
+   "popularity_rank": 574
   },
   {
    "appid": 1958160,
@@ -23327,7 +23292,7 @@
    "tags_ko": [
     "오픈월드"
    ],
-   "popularity_rank": 383
+   "popularity_rank": 385
   },
   {
    "appid": 2468250,
@@ -23365,7 +23330,7 @@
     "공포",
     "퍼즐"
    ],
-   "popularity_rank": 380
+   "popularity_rank": 381
   }
  ],
  "fetched_at": {
@@ -23398,14 +23363,14 @@
   "3371050": "2026-12-28T01:59:22.735487+00:00",
   "4767480": "2026-12-28T01:59:22.735487+00:00",
   "1586260": "2026-12-28T01:59:22.735487+00:00",
-  "4377440": "2026-12-27T01:50:08.119142+00:00",
+  "4377440": "2026-12-30T01:54:24.366961+00:00",
   "3337850": "2026-12-28T01:59:22.735487+00:00",
   "2239770": "2026-12-28T01:59:22.735487+00:00",
-  "2454980": "2026-12-28T01:59:22.735487+00:00",
   "2849490": "2026-12-28T01:59:22.735487+00:00",
+  "2454980": "2026-12-28T01:59:22.735487+00:00",
   "4031890": "2026-12-28T01:59:22.735487+00:00",
+  "4413800": "2026-12-30T01:54:24.366961+00:00",
   "3281420": "2026-12-28T01:59:22.735487+00:00",
-  "4413800": "2026-12-27T01:50:08.119142+00:00",
   "1818140": "2026-12-28T01:59:22.735487+00:00",
   "1416070": "2026-12-28T01:59:22.735487+00:00",
   "2165810": "2026-12-28T01:59:22.735487+00:00",
@@ -23413,8 +23378,8 @@
   "4369620": "2026-12-28T01:59:22.735487+00:00",
   "3260750": "2026-12-28T01:59:22.735487+00:00",
   "2437390": "2026-12-28T01:59:22.735487+00:00",
-  "4258290": "2026-12-28T01:59:22.735487+00:00",
   "4614080": "2026-12-28T01:59:22.735487+00:00",
+  "4258290": "2026-12-28T01:59:22.735487+00:00",
   "3126410": "2026-12-28T01:59:22.735487+00:00",
   "1579420": "2026-12-28T01:59:22.735487+00:00",
   "4210060": "2026-12-28T01:59:22.735487+00:00",
@@ -23434,9 +23399,9 @@
   "3516100": "2026-12-28T01:59:22.735487+00:00",
   "3184960": "2026-12-28T01:59:22.735487+00:00",
   "1203170": "2026-12-28T01:59:22.735487+00:00",
-  "3352490": "2026-12-27T01:50:08.119142+00:00",
+  "3352490": "2026-12-30T01:54:24.366961+00:00",
   "4910490": "2026-12-28T01:59:22.735487+00:00",
-  "1728620": "2026-12-27T01:50:08.119142+00:00",
+  "1728620": "2026-12-30T01:54:24.366961+00:00",
   "3209660": "2026-12-28T01:59:22.735487+00:00",
   "3942260": "2026-12-28T01:59:22.735487+00:00",
   "2177510": "2026-12-28T01:59:22.735487+00:00",
@@ -23463,30 +23428,31 @@
   "4311530": "2026-12-28T01:59:22.735487+00:00",
   "4328440": "2026-12-28T01:59:22.735487+00:00",
   "3438920": "2026-12-28T01:59:22.735487+00:00",
-  "4005900": "2026-12-27T01:50:08.119142+00:00",
+  "4005900": "2026-12-30T01:54:24.366961+00:00",
   "3847920": "2026-12-28T01:59:22.735487+00:00",
   "2168390": "2026-12-28T01:59:22.735487+00:00",
-  "2131860": "2026-12-28T01:59:22.735487+00:00",
   "4920230": "2026-12-28T01:59:22.735487+00:00",
+  "2131860": "2026-12-28T01:59:22.735487+00:00",
   "3767660": "2026-12-28T01:59:22.735487+00:00",
   "3729700": "2026-12-28T01:59:22.735487+00:00",
-  "2411680": "2026-12-27T01:50:08.119142+00:00",
+  "2411680": "2026-12-30T01:54:24.366961+00:00",
+  "5604610": "2026-12-28T01:59:22.735487+00:00",
   "3680170": "2026-12-28T01:59:22.735487+00:00",
   "4604540": "2026-12-28T01:59:22.735487+00:00",
-  "1883810": "2026-12-27T01:50:08.119142+00:00",
+  "5577160": "2026-12-30T01:54:24.366961+00:00",
+  "1883810": "2026-12-30T01:54:24.366961+00:00",
   "2192380": "2026-12-28T01:59:22.735487+00:00",
-  "5577160": "2026-12-27T01:50:08.119142+00:00",
   "4221910": "2026-12-28T01:59:22.735487+00:00",
   "1699050": "2026-12-28T01:59:22.735487+00:00",
   "3886530": "2026-12-28T01:59:22.735487+00:00",
-  "2411280": "2026-12-28T01:59:22.735487+00:00",
   "3061930": "2026-12-28T01:59:22.735487+00:00",
+  "2411280": "2026-12-28T01:59:22.735487+00:00",
   "2402470": "2026-12-28T01:59:22.735487+00:00",
   "3245140": "2026-12-28T01:59:22.735487+00:00",
   "5159870": "2026-12-28T01:59:22.735487+00:00",
   "763310": "2026-12-28T01:59:22.735487+00:00",
-  "2512880": "2026-12-28T01:59:22.735487+00:00",
   "4119710": "2026-12-28T01:59:22.735487+00:00",
+  "2512880": "2026-12-28T01:59:22.735487+00:00",
   "3355360": "2026-12-28T01:59:22.735487+00:00",
   "2365790": "2026-12-28T01:59:22.735487+00:00",
   "3765640": "2026-12-28T01:59:22.735487+00:00",
@@ -23497,7 +23463,6 @@
   "3564490": "2026-12-28T01:59:22.735487+00:00",
   "2400840": "2026-12-28T01:59:22.735487+00:00",
   "4182190": "2026-12-28T01:59:22.735487+00:00",
-  "5604610": "2026-12-28T01:59:22.735487+00:00",
   "2303200": "2026-12-28T01:59:22.735487+00:00",
   "2478130": "2026-12-28T01:59:22.735487+00:00",
   "2638690": "2026-12-28T01:59:22.735487+00:00",
@@ -23513,11 +23478,11 @@
   "1332100": "2026-12-28T01:59:22.735487+00:00",
   "1255460": "2026-12-28T01:59:22.735487+00:00",
   "3582810": "2026-12-28T01:59:22.735487+00:00",
-  "3617830": "2026-12-28T01:59:22.735487+00:00",
   "3545560": "2026-12-28T01:59:22.735487+00:00",
+  "3617830": "2026-12-28T01:59:22.735487+00:00",
   "3560050": "2026-12-28T01:59:22.735487+00:00",
   "5072700": "2026-12-28T01:59:22.735487+00:00",
-  "3023930": "2026-12-27T01:50:08.119142+00:00",
+  "3023930": "2026-12-30T01:54:24.366961+00:00",
   "3918200": "2026-12-28T01:59:22.735487+00:00",
   "2468200": "2026-12-28T01:59:22.735487+00:00",
   "1872800": "2026-12-28T01:59:22.735487+00:00",
@@ -23536,7 +23501,7 @@
   "1787230": "2026-12-28T01:59:22.735487+00:00",
   "2348250": "2026-12-28T01:59:22.735487+00:00",
   "1747470": "2026-12-28T01:59:22.735487+00:00",
-  "3749580": "2026-12-27T01:50:08.119142+00:00",
+  "3749580": "2026-12-30T01:54:24.366961+00:00",
   "4822580": "2026-12-28T01:59:22.735487+00:00",
   "3591510": "2026-12-28T01:59:22.735487+00:00",
   "1924600": "2026-12-28T01:59:22.735487+00:00",
@@ -23544,8 +23509,8 @@
   "1792460": "2026-12-28T01:59:22.735487+00:00",
   "2175840": "2026-12-28T01:59:22.735487+00:00",
   "3333990": "2026-12-28T01:59:22.735487+00:00",
+  "5322830": "2026-12-30T01:54:24.366961+00:00",
   "3802140": "2026-12-28T01:59:22.735487+00:00",
-  "5322830": "2026-12-27T01:50:08.119142+00:00",
   "3081510": "2026-12-28T01:59:22.735487+00:00",
   "2708040": "2026-12-28T01:59:22.735487+00:00",
   "4393700": "2026-12-28T01:59:22.735487+00:00",
@@ -23554,8 +23519,8 @@
   "4414560": "2026-12-28T01:59:22.735487+00:00",
   "2409660": "2026-12-28T01:59:22.735487+00:00",
   "4859110": "2026-12-28T01:59:22.735487+00:00",
-  "1979810": "2026-12-28T01:59:22.735487+00:00",
   "4507990": "2026-12-28T01:59:22.735487+00:00",
+  "1979810": "2026-12-28T01:59:22.735487+00:00",
   "3012600": "2026-12-28T01:59:22.735487+00:00",
   "2961930": "2026-12-28T01:59:22.735487+00:00",
   "3274530": "2026-12-28T01:59:22.735487+00:00",
@@ -23565,18 +23530,18 @@
   "4683260": "2026-12-28T01:59:22.735487+00:00",
   "2643540": "2026-12-28T01:59:22.735487+00:00",
   "2434830": "2026-12-28T01:59:22.735487+00:00",
-  "2917940": "2026-12-27T01:50:08.119142+00:00",
+  "2917940": "2026-12-30T01:54:24.366961+00:00",
   "2082980": "2026-12-28T01:59:22.735487+00:00",
+  "5639770": "2026-12-29T03:03:47.228418+00:00",
   "4280880": "2026-12-28T01:59:22.735487+00:00",
   "2786760": "2026-12-28T01:59:22.735487+00:00",
   "3631230": "2026-12-28T01:59:22.735487+00:00",
-  "5639770": "2026-12-29T03:03:47.228418+00:00",
   "4216080": "2026-12-28T01:59:22.735487+00:00",
   "1779540": "2026-12-28T01:59:22.735487+00:00",
   "2509360": "2026-12-28T01:59:22.735487+00:00",
   "2573060": "2026-12-28T01:59:22.735487+00:00",
   "4244910": "2026-12-28T01:59:22.735487+00:00",
-  "1415230": "2026-12-27T01:50:08.119142+00:00",
+  "1415230": "2026-12-30T01:54:24.366961+00:00",
   "4438080": "2026-12-28T01:59:22.735487+00:00",
   "2915770": "2026-12-28T01:59:22.735487+00:00",
   "4498480": "2026-12-28T01:59:22.735487+00:00",
@@ -23595,307 +23560,307 @@
   "2974160": "2026-12-28T01:59:22.735487+00:00",
   "2852700": "2026-12-28T01:59:22.735487+00:00",
   "3664440": "2026-12-28T01:59:22.735487+00:00",
-  "3268370": "2026-12-28T01:59:22.735487+00:00",
   "3602260": "2026-12-28T01:59:22.735487+00:00",
-  "4691270": "2026-12-28T01:59:22.735487+00:00",
   "3744040": "2026-12-28T01:59:22.735487+00:00",
+  "4691270": "2026-12-28T01:59:22.735487+00:00",
+  "3268370": "2026-12-28T01:59:22.735487+00:00",
   "4108680": "2026-12-28T01:59:22.735487+00:00",
   "3948160": "2026-12-28T01:59:22.735487+00:00",
   "3587020": "2026-12-28T01:59:22.735487+00:00",
   "3596040": "2026-12-28T01:59:22.735487+00:00",
   "1688640": "2026-12-28T01:59:22.735487+00:00",
   "1149450": "2026-12-28T01:59:22.735487+00:00",
+  "4228630": "2026-12-30T01:54:24.366961+00:00",
   "4771290": "2026-12-28T01:59:22.735487+00:00",
   "4940930": "2026-12-28T01:59:22.735487+00:00",
-  "4228630": "2026-12-27T01:50:08.119142+00:00",
   "3397040": "2026-12-28T01:59:22.735487+00:00",
   "4430020": "2026-12-28T01:59:22.735487+00:00",
   "3915840": "2026-12-28T01:59:22.735487+00:00",
-  "5518060": "2026-12-27T01:50:08.119142+00:00",
-  "5081550": "2026-12-27T01:50:08.119142+00:00",
+  "5518060": "2026-12-30T01:54:24.366961+00:00",
+  "4455810": "2026-12-30T01:54:24.366961+00:00",
+  "5081550": "2026-12-30T01:54:24.366961+00:00",
   "2544820": "2026-12-28T01:59:22.735487+00:00",
-  "4308420": "2026-12-27T01:50:08.119142+00:00",
-  "4556530": "2026-12-27T01:50:08.119142+00:00",
+  "3939120": "2026-12-30T01:54:24.366961+00:00",
+  "4308420": "2026-12-30T01:54:24.366961+00:00",
+  "4556530": "2026-12-30T01:54:24.366961+00:00",
   "4892120": "2026-12-28T01:59:22.735487+00:00",
   "1937070": "2026-12-28T01:59:22.735487+00:00",
+  "3617990": "2026-12-28T01:59:22.735487+00:00",
   "443190": "2026-12-28T01:59:22.735487+00:00",
   "4358270": "2026-12-28T01:59:22.735487+00:00",
-  "3617990": "2026-12-28T01:59:22.735487+00:00",
   "4123800": "2026-12-28T01:59:22.735487+00:00",
-  "3939120": "2026-12-27T01:50:08.119142+00:00",
   "2751070": "2026-12-28T01:59:22.735487+00:00",
-  "4455810": "2026-12-27T01:50:08.119142+00:00",
   "2975680": "2026-12-28T01:59:22.735487+00:00",
   "4186890": "2026-12-28T01:59:22.735487+00:00",
+  "3050090": "2026-12-30T01:54:24.366961+00:00",
   "2261560": "2026-12-28T01:59:22.735487+00:00",
-  "3050090": "2026-12-27T01:50:08.119142+00:00",
   "4170840": "2026-12-28T01:59:22.735487+00:00",
-  "3618000": "2026-12-27T01:50:08.119142+00:00",
-  "1108600": "2026-12-27T01:50:08.119142+00:00",
-  "2666580": "2026-12-28T01:59:22.735487+00:00",
-  "3376960": "2026-12-27T01:50:08.119142+00:00",
-  "4043740": "2026-12-27T01:50:08.119142+00:00",
-  "3434920": "2026-12-27T01:50:08.119142+00:00",
-  "3975260": "2026-12-27T01:50:08.119142+00:00",
-  "3264150": "2026-12-27T01:50:08.119142+00:00",
-  "3810050": "2026-12-27T01:50:08.119142+00:00",
   "5402540": "2026-12-29T03:03:47.228418+00:00",
-  "4287480": "2026-12-27T01:50:08.119142+00:00",
-  "3262820": "2026-12-27T01:50:08.119142+00:00",
-  "4555210": "2026-12-27T01:50:08.119142+00:00",
-  "2936810": "2026-12-27T01:50:08.119142+00:00",
-  "4061090": "2026-12-27T01:50:08.119142+00:00",
-  "459920": "2026-12-27T01:50:08.119142+00:00",
-  "3340880": "2026-12-27T01:50:08.119142+00:00",
-  "2372340": "2026-12-27T01:50:08.119142+00:00",
-  "2413800": "2026-12-27T01:50:08.119142+00:00",
-  "2676350": "2026-12-27T01:50:08.119142+00:00",
-  "3602270": "2026-12-27T01:50:08.119142+00:00",
-  "3106270": "2026-12-27T01:50:08.119142+00:00",
-  "3348370": "2026-12-27T01:50:08.119142+00:00",
-  "4085430": "2026-12-27T01:50:08.119142+00:00",
-  "4564150": "2026-12-27T01:50:08.119142+00:00",
-  "3620530": "2026-12-27T01:50:08.119142+00:00",
-  "4900890": "2026-12-27T01:50:08.119142+00:00",
-  "3266110": "2026-12-27T01:50:08.119142+00:00",
-  "1361090": "2026-12-27T01:50:08.119142+00:00",
-  "3764400": "2026-12-27T01:50:08.119142+00:00",
-  "4633090": "2026-12-27T01:50:08.119142+00:00",
-  "2228250": "2026-12-27T01:50:08.119142+00:00",
-  "2743290": "2026-12-27T01:50:08.119142+00:00",
-  "3718160": "2026-12-27T01:50:08.119142+00:00",
-  "3758090": "2026-12-27T01:50:08.119142+00:00",
-  "2932260": "2026-12-27T01:50:08.119142+00:00",
-  "3620610": "2026-12-27T01:50:08.119142+00:00",
-  "3280240": "2026-12-27T01:50:08.119142+00:00",
-  "2156390": "2026-12-27T01:50:08.119142+00:00",
-  "3440200": "2026-12-27T01:50:08.119142+00:00",
-  "3377450": "2026-12-27T01:50:08.119142+00:00",
-  "4420980": "2026-12-27T01:50:08.119142+00:00",
-  "2548410": "2026-12-27T01:50:08.119142+00:00",
-  "2750400": "2026-12-27T01:50:08.119142+00:00",
-  "1803110": "2026-12-27T01:50:08.119142+00:00",
-  "4631740": "2026-12-27T01:50:08.119142+00:00",
-  "1362000": "2026-12-27T01:50:08.119142+00:00",
-  "2405340": "2026-12-27T01:50:08.119142+00:00",
-  "5437270": "2026-12-27T01:50:08.119142+00:00",
-  "2713380": "2026-12-27T01:50:08.119142+00:00",
-  "4372950": "2026-12-27T01:50:08.119142+00:00",
-  "3035270": "2026-12-27T01:50:08.119142+00:00",
+  "3618000": "2026-12-30T01:54:24.366961+00:00",
+  "1108600": "2026-12-30T01:54:24.366961+00:00",
+  "2666580": "2026-12-28T01:59:22.735487+00:00",
+  "3376960": "2026-12-30T01:54:24.366961+00:00",
+  "4043740": "2026-12-30T01:54:24.366961+00:00",
+  "3434920": "2026-12-30T01:54:24.366961+00:00",
+  "3975260": "2026-12-30T01:54:24.366961+00:00",
+  "3264150": "2026-12-30T01:54:24.366961+00:00",
+  "3810050": "2026-12-30T01:54:24.366961+00:00",
+  "4555210": "2026-12-30T01:54:24.366961+00:00",
+  "4287480": "2026-12-30T01:54:24.366961+00:00",
+  "3262820": "2026-12-30T01:54:24.366961+00:00",
+  "2936810": "2026-12-30T01:54:24.366961+00:00",
+  "4061090": "2026-12-30T01:54:24.366961+00:00",
+  "459920": "2026-12-30T01:54:24.366961+00:00",
+  "3340880": "2026-12-30T01:54:24.366961+00:00",
+  "2372340": "2026-12-30T01:54:24.366961+00:00",
+  "2413800": "2026-12-30T01:54:24.366961+00:00",
+  "2676350": "2026-12-30T01:54:24.366961+00:00",
+  "3602270": "2026-12-30T01:54:24.366961+00:00",
+  "3106270": "2026-12-30T01:54:24.366961+00:00",
+  "3348370": "2026-12-30T01:54:24.366961+00:00",
+  "4085430": "2026-12-30T01:54:24.366961+00:00",
+  "4900890": "2026-12-30T01:54:24.366961+00:00",
+  "4564150": "2026-12-30T01:54:24.366961+00:00",
+  "3620530": "2026-12-30T01:54:24.366961+00:00",
+  "3266110": "2026-12-30T01:54:24.366961+00:00",
+  "1361090": "2026-12-30T01:54:24.366961+00:00",
+  "4633090": "2026-12-30T01:54:24.366961+00:00",
+  "3764400": "2026-12-30T01:54:24.366961+00:00",
+  "2228250": "2026-12-30T01:54:24.366961+00:00",
+  "2743290": "2026-12-30T01:54:24.366961+00:00",
+  "3718160": "2026-12-30T01:54:24.366961+00:00",
+  "2932260": "2026-12-30T01:54:24.366961+00:00",
+  "3758090": "2026-12-30T01:54:24.366961+00:00",
+  "3620610": "2026-12-30T01:54:24.366961+00:00",
+  "3280240": "2026-12-30T01:54:24.366961+00:00",
+  "2156390": "2026-12-30T01:54:24.366961+00:00",
+  "3440200": "2026-12-30T01:54:24.366961+00:00",
+  "3377450": "2026-12-30T01:54:24.366961+00:00",
+  "4420980": "2026-12-30T01:54:24.366961+00:00",
+  "2548410": "2026-12-30T01:54:24.366961+00:00",
+  "2750400": "2026-12-30T01:54:24.366961+00:00",
+  "1803110": "2026-12-30T01:54:24.366961+00:00",
+  "4631740": "2026-12-30T01:54:24.366961+00:00",
+  "1362000": "2026-12-30T01:54:24.366961+00:00",
+  "5437270": "2026-12-30T01:54:24.366961+00:00",
+  "2405340": "2026-12-30T01:54:24.366961+00:00",
   "3196640": "2026-12-29T03:03:47.228418+00:00",
-  "4374530": "2026-12-27T01:50:08.119142+00:00",
-  "2999670": "2026-12-27T01:50:08.119142+00:00",
-  "2825550": "2026-12-27T01:50:08.119142+00:00",
-  "2700560": "2026-12-27T01:50:08.119142+00:00",
-  "3504490": "2026-12-27T01:50:08.119142+00:00",
-  "3301510": "2026-12-27T01:50:08.119142+00:00",
-  "2593980": "2026-12-27T01:50:08.119142+00:00",
-  "2059980": "2026-12-27T01:50:08.119142+00:00",
-  "4269150": "2026-12-27T01:50:08.119142+00:00",
-  "2711690": "2026-12-27T01:50:08.119142+00:00",
-  "4761940": "2026-12-27T01:50:08.119142+00:00",
-  "4996830": "2026-12-27T01:50:08.119142+00:00",
-  "3846360": "2026-12-27T01:50:08.119142+00:00",
-  "5452900": "2026-12-27T01:50:08.119142+00:00",
-  "2626570": "2026-12-27T01:50:08.119142+00:00",
-  "2303850": "2026-12-27T01:50:08.119142+00:00",
-  "2441590": "2026-12-27T01:50:08.119142+00:00",
-  "1808160": "2026-12-27T01:50:08.119142+00:00",
-  "5593090": "2026-12-27T01:50:08.119142+00:00",
-  "4908460": "2026-12-27T01:50:08.119142+00:00",
-  "3545200": "2026-12-27T01:50:08.119142+00:00",
-  "3688110": "2026-12-27T01:50:08.119142+00:00",
-  "5483960": "2026-12-27T01:50:08.119142+00:00",
-  "3475880": "2026-12-27T01:50:08.119142+00:00",
-  "2583660": "2026-12-27T01:50:08.119142+00:00",
-  "4703930": "2026-12-27T01:50:08.119142+00:00",
-  "2517940": "2026-12-27T01:50:08.119142+00:00",
-  "1837730": "2026-12-27T01:50:08.119142+00:00",
-  "4997000": "2026-12-27T01:50:08.119142+00:00",
-  "4123070": "2026-12-27T01:50:08.119142+00:00",
-  "4110140": "2026-12-27T01:50:08.119142+00:00",
+  "2713380": "2026-12-30T01:54:24.366961+00:00",
+  "4372950": "2026-12-30T01:54:24.366961+00:00",
+  "3035270": "2026-12-30T01:54:24.366961+00:00",
+  "4374530": "2026-12-30T01:54:24.366961+00:00",
+  "2593980": "2026-12-30T01:54:24.366961+00:00",
+  "2825550": "2026-12-30T01:54:24.366961+00:00",
+  "2999670": "2026-12-30T01:54:24.366961+00:00",
+  "3504490": "2026-12-30T01:54:24.366961+00:00",
+  "2700560": "2026-12-30T01:54:24.366961+00:00",
+  "3301510": "2026-12-30T01:54:24.366961+00:00",
+  "5631960": "2026-12-30T01:54:24.366961+00:00",
+  "2059980": "2026-12-30T01:54:24.366961+00:00",
+  "4269150": "2026-12-30T01:54:24.366961+00:00",
+  "4761940": "2026-12-30T01:54:24.366961+00:00",
+  "2711690": "2026-12-30T01:54:24.366961+00:00",
+  "4996830": "2026-12-30T01:54:24.366961+00:00",
+  "3846360": "2026-12-30T01:54:24.366961+00:00",
+  "5452900": "2026-12-30T01:54:24.366961+00:00",
+  "5593090": "2026-12-30T01:54:24.366961+00:00",
+  "2626570": "2026-12-30T01:54:24.366961+00:00",
+  "2303850": "2026-12-30T01:54:24.366961+00:00",
+  "2441590": "2026-12-30T01:54:24.366961+00:00",
+  "1808160": "2026-12-30T01:54:24.366961+00:00",
+  "4908460": "2026-12-30T01:54:24.366961+00:00",
+  "5483960": "2026-12-30T01:54:24.366961+00:00",
+  "3545200": "2026-12-30T01:54:24.366961+00:00",
+  "3688110": "2026-12-30T01:54:24.366961+00:00",
+  "3475880": "2026-12-30T01:54:24.366961+00:00",
+  "2583660": "2026-12-30T01:54:24.366961+00:00",
+  "2517940": "2026-12-30T01:54:24.366961+00:00",
+  "4703930": "2026-12-30T01:54:24.366961+00:00",
+  "1837730": "2026-12-30T01:54:24.366961+00:00",
+  "4997000": "2026-12-30T01:54:24.366961+00:00",
+  "4123070": "2026-12-30T01:54:24.366961+00:00",
+  "4252280": "2026-12-30T01:54:24.366961+00:00",
+  "4110140": "2026-12-30T01:54:24.366961+00:00",
+  "5818620": "2026-12-29T03:03:47.228418+00:00",
   "4735330": "2026-12-29T03:03:47.228418+00:00",
-  "669270": "2026-12-27T01:50:08.119142+00:00",
-  "4252280": "2026-12-27T01:50:08.119142+00:00",
-  "4529850": "2026-12-27T01:50:08.119142+00:00",
-  "5631960": "2026-12-27T01:50:08.119142+00:00",
-  "4239080": "2026-12-27T01:50:08.119142+00:00",
-  "5344530": "2026-12-27T01:50:08.119142+00:00",
-  "5538020": "2026-12-27T01:50:08.119142+00:00",
-  "3819700": "2026-12-27T01:50:08.119142+00:00",
-  "2697620": "2026-12-27T01:50:08.119142+00:00",
-  "4354610": "2026-12-27T01:50:08.119142+00:00",
-  "3012300": "2026-12-27T01:50:08.119142+00:00",
-  "2620450": "2026-12-27T01:50:08.119142+00:00",
-  "3948460": "2026-12-29T03:03:47.228418+00:00",
-  "3689540": "2026-12-27T01:50:08.119142+00:00",
-  "4421670": "2026-12-27T01:50:08.119142+00:00",
+  "669270": "2026-12-30T01:54:24.366961+00:00",
+  "4529850": "2026-12-30T01:54:24.366961+00:00",
+  "4239080": "2026-12-30T01:54:24.366961+00:00",
+  "5344530": "2026-12-30T01:54:24.366961+00:00",
+  "5538020": "2026-12-30T01:54:24.366961+00:00",
+  "3819700": "2026-12-30T01:54:24.366961+00:00",
+  "2697620": "2026-12-30T01:54:24.366961+00:00",
+  "4354610": "2026-12-30T01:54:24.366961+00:00",
   "5538810": "2026-12-29T03:03:47.228418+00:00",
-  "3600170": "2026-12-27T01:50:08.119142+00:00",
-  "5367670": "2026-12-27T01:50:08.119142+00:00",
-  "2621540": "2026-12-27T01:50:08.119142+00:00",
-  "4279510": "2026-12-27T01:50:08.119142+00:00",
+  "3012300": "2026-12-30T01:54:24.366961+00:00",
+  "2620450": "2026-12-30T01:54:24.366961+00:00",
+  "3948460": "2026-12-29T03:03:47.228418+00:00",
+  "3689540": "2026-12-30T01:54:24.366961+00:00",
+  "4421670": "2026-12-30T01:54:24.366961+00:00",
+  "3600170": "2026-12-30T01:54:24.366961+00:00",
+  "5367670": "2026-12-30T01:54:24.366961+00:00",
   "5576650": "2026-12-29T03:03:47.228418+00:00",
-  "4180840": "2026-12-27T01:50:08.119142+00:00",
-  "1963190": "2026-12-27T01:50:08.119142+00:00",
-  "2564450": "2026-12-27T01:50:08.119142+00:00",
-  "3688240": "2026-12-27T01:50:08.119142+00:00",
-  "3966800": "2026-12-27T01:50:08.119142+00:00",
-  "3412600": "2026-12-27T01:50:08.119142+00:00",
-  "1482470": "2026-12-27T01:50:08.119142+00:00",
+  "2621540": "2026-12-30T01:54:24.366961+00:00",
+  "4279510": "2026-12-30T01:54:24.366961+00:00",
+  "4180840": "2026-12-30T01:54:24.366961+00:00",
+  "1963190": "2026-12-30T01:54:24.366961+00:00",
+  "2564450": "2026-12-30T01:54:24.366961+00:00",
+  "3966800": "2026-12-30T01:54:24.366961+00:00",
+  "3688240": "2026-12-30T01:54:24.366961+00:00",
   "4959400": "2026-12-29T03:03:47.228418+00:00",
-  "4992430": "2026-12-27T01:50:08.119142+00:00",
-  "2027760": "2026-12-27T01:50:08.119142+00:00",
-  "2661310": "2026-12-27T01:50:08.119142+00:00",
-  "1286190": "2026-12-27T01:50:08.119142+00:00",
-  "2468250": "2026-12-27T01:50:08.119142+00:00",
-  "5039630": "2026-12-27T01:50:08.119142+00:00",
+  "3412600": "2026-12-30T01:54:24.366961+00:00",
+  "1482470": "2026-12-30T01:54:24.366961+00:00",
+  "4992430": "2026-12-30T01:54:24.366961+00:00",
+  "2027760": "2026-12-30T01:54:24.366961+00:00",
+  "2661310": "2026-12-30T01:54:24.366961+00:00",
+  "1286190": "2026-12-30T01:54:24.366961+00:00",
+  "2468250": "2026-12-30T01:54:24.366961+00:00",
+  "5039630": "2026-12-30T01:54:24.366961+00:00",
   "4379350": "2026-12-29T03:03:47.228418+00:00",
-  "1958160": "2026-12-27T01:50:08.119142+00:00",
-  "2958550": "2026-12-27T01:50:08.119142+00:00",
-  "2242340": "2026-12-27T01:50:08.119142+00:00",
-  "3619580": "2026-12-27T01:50:08.119142+00:00",
-  "3883590": "2026-12-27T01:50:08.119142+00:00",
-  "3763470": "2026-12-27T01:50:08.119142+00:00",
-  "2379820": "2026-12-27T01:50:08.119142+00:00",
-  "2525210": "2026-12-27T01:50:08.119142+00:00",
-  "5346730": "2026-12-27T01:50:08.119142+00:00",
-  "2154420": "2026-12-27T01:50:08.119142+00:00",
-  "2375790": "2026-12-27T01:50:08.119142+00:00",
-  "3334760": "2026-12-27T01:50:08.119142+00:00",
-  "4356360": "2026-12-27T01:50:08.119142+00:00",
   "5586390": "2026-12-29T03:03:47.228418+00:00",
-  "1468400": "2026-12-27T01:50:08.119142+00:00",
-  "3833730": "2026-12-27T01:50:08.119142+00:00",
-  "4916200": "2026-12-27T01:50:08.119142+00:00",
-  "2022610": "2026-12-27T01:50:08.119142+00:00",
-  "3380100": "2026-12-27T01:50:08.119142+00:00",
-  "5253370": "2026-12-27T01:50:08.119142+00:00",
-  "612660": "2026-12-27T01:50:08.119142+00:00",
-  "4327300": "2026-12-27T01:50:08.119142+00:00",
-  "2784900": "2026-12-27T01:50:08.119142+00:00",
-  "1363400": "2026-12-27T01:50:08.119142+00:00",
-  "4176640": "2026-12-27T01:50:08.119142+00:00",
-  "3370270": "2026-12-27T01:50:08.119142+00:00",
-  "3366370": "2026-12-27T01:50:08.119142+00:00",
-  "2539340": "2026-12-27T01:50:08.119142+00:00",
-  "3316500": "2026-12-27T01:50:08.119142+00:00",
-  "4341010": "2026-12-27T01:50:08.119142+00:00",
-  "5069130": "2026-12-27T01:50:08.119142+00:00",
-  "1792390": "2026-12-27T01:50:08.119142+00:00",
-  "4625350": "2026-12-27T01:50:08.119142+00:00",
-  "3479080": "2026-12-27T01:50:08.119142+00:00",
-  "3513120": "2026-12-27T01:50:08.119142+00:00",
+  "1958160": "2026-12-30T01:54:24.366961+00:00",
+  "2958550": "2026-12-30T01:54:24.366961+00:00",
+  "2242340": "2026-12-30T01:54:24.366961+00:00",
+  "3883590": "2026-12-30T01:54:24.366961+00:00",
+  "3619580": "2026-12-30T01:54:24.366961+00:00",
+  "3763470": "2026-12-30T01:54:24.366961+00:00",
+  "2525210": "2026-12-30T01:54:24.366961+00:00",
+  "5346730": "2026-12-30T01:54:24.366961+00:00",
+  "2154420": "2026-12-30T01:54:24.366961+00:00",
+  "2379820": "2026-12-30T01:54:24.366961+00:00",
+  "4356360": "2026-12-30T01:54:24.366961+00:00",
+  "2375790": "2026-12-30T01:54:24.366961+00:00",
+  "3334760": "2026-12-30T01:54:24.366961+00:00",
+  "3833730": "2026-12-30T01:54:24.366961+00:00",
+  "1468400": "2026-12-30T01:54:24.366961+00:00",
+  "3380100": "2026-12-30T01:54:24.366961+00:00",
+  "4916200": "2026-12-30T01:54:24.366961+00:00",
+  "2022610": "2026-12-30T01:54:24.366961+00:00",
+  "5253370": "2026-12-30T01:54:24.366961+00:00",
+  "612660": "2026-12-30T01:54:24.366961+00:00",
+  "2784900": "2026-12-30T01:54:24.366961+00:00",
+  "4327300": "2026-12-30T01:54:24.366961+00:00",
+  "1363400": "2026-12-30T01:54:24.366961+00:00",
+  "4176640": "2026-12-30T01:54:24.366961+00:00",
   "4416430": "2026-12-29T03:03:47.228418+00:00",
-  "3121890": "2026-12-27T01:50:08.119142+00:00",
-  "5219690": "2026-12-27T01:50:08.119142+00:00",
-  "4674810": "2026-12-27T01:50:08.119142+00:00",
-  "2981400": "2026-12-27T01:50:08.119142+00:00",
-  "4149610": "2026-12-27T01:50:08.119142+00:00",
-  "3136340": "2026-12-27T01:50:08.119142+00:00",
-  "4559400": "2026-12-27T01:50:08.119142+00:00",
-  "3500460": "2026-12-27T01:50:08.119142+00:00",
-  "3533390": "2026-12-27T01:50:08.119142+00:00",
-  "4183270": "2026-12-27T01:50:08.119142+00:00",
-  "3769800": "2026-12-27T01:50:08.119142+00:00",
-  "3673500": "2026-12-27T01:50:08.119142+00:00",
-  "4416380": "2026-12-27T01:50:08.119142+00:00",
-  "4034350": "2026-12-27T01:50:08.119142+00:00",
-  "3156020": "2026-12-27T01:50:08.119142+00:00",
-  "3774860": "2026-12-27T01:50:08.119142+00:00",
+  "3370270": "2026-12-30T01:54:24.366961+00:00",
+  "2539340": "2026-12-30T01:54:24.366961+00:00",
+  "3366370": "2026-12-30T01:54:24.366961+00:00",
+  "3316500": "2026-12-30T01:54:24.366961+00:00",
+  "4625350": "2026-12-30T01:54:24.366961+00:00",
+  "4341010": "2026-12-30T01:54:24.366961+00:00",
+  "5069130": "2026-12-30T01:54:24.366961+00:00",
+  "1792390": "2026-12-30T01:54:24.366961+00:00",
+  "3479080": "2026-12-30T01:54:24.366961+00:00",
+  "4674810": "2026-12-30T01:54:24.366961+00:00",
+  "3513120": "2026-12-30T01:54:24.366961+00:00",
+  "5219690": "2026-12-30T01:54:24.366961+00:00",
+  "3121890": "2026-12-30T01:54:24.366961+00:00",
+  "2981400": "2026-12-30T01:54:24.366961+00:00",
+  "4149610": "2026-12-30T01:54:24.366961+00:00",
+  "3136340": "2026-12-30T01:54:24.366961+00:00",
+  "4559400": "2026-12-30T01:54:24.366961+00:00",
+  "3500460": "2026-12-30T01:54:24.366961+00:00",
+  "3533390": "2026-12-30T01:54:24.366961+00:00",
+  "4183270": "2026-12-30T01:54:24.366961+00:00",
+  "3769800": "2026-12-30T01:54:24.366961+00:00",
+  "4416380": "2026-12-30T01:54:24.366961+00:00",
+  "3673500": "2026-12-30T01:54:24.366961+00:00",
   "3713440": "2026-12-29T03:03:47.228418+00:00",
-  "4441950": "2026-12-27T01:50:08.119142+00:00",
-  "3074980": "2026-12-27T01:50:08.119142+00:00",
-  "4113160": "2026-12-27T01:50:08.119142+00:00",
-  "2537650": "2026-12-27T01:50:08.119142+00:00",
-  "1468110": "2026-12-27T01:50:08.119142+00:00",
-  "4353330": "2026-12-27T01:50:08.119142+00:00",
-  "4193590": "2026-12-27T01:50:08.119142+00:00",
-  "2707670": "2026-12-27T01:50:08.119142+00:00",
-  "4433220": "2026-12-27T01:50:08.119142+00:00",
-  "1684370": "2026-12-27T01:50:08.119142+00:00",
-  "2304360": "2026-12-27T01:50:08.119142+00:00",
-  "2921580": "2026-12-27T01:50:08.119142+00:00",
-  "3332120": "2026-12-27T01:50:08.119142+00:00",
-  "2976030": "2026-12-27T01:50:08.119142+00:00",
-  "2636460": "2026-12-27T01:50:08.119142+00:00",
-  "2938800": "2026-12-27T01:50:08.119142+00:00",
-  "1941640": "2026-12-27T01:50:08.119142+00:00",
-  "3746560": "2026-12-27T01:50:08.119142+00:00",
-  "2396760": "2026-12-27T01:50:08.119142+00:00",
-  "4055780": "2026-12-27T01:50:08.119142+00:00",
-  "1261370": "2026-12-27T01:50:08.119142+00:00",
-  "5117520": "2026-12-27T01:50:08.119142+00:00",
-  "5107900": "2026-12-27T01:50:08.119142+00:00",
-  "2605900": "2026-12-27T01:50:08.119142+00:00",
-  "5092080": "2026-12-27T01:50:08.119142+00:00",
-  "3209950": "2026-12-27T01:50:08.119142+00:00",
-  "4620600": "2026-12-27T01:50:08.119142+00:00",
-  "2058960": "2026-12-27T01:50:08.119142+00:00",
+  "4034350": "2026-12-30T01:54:24.366961+00:00",
+  "3156020": "2026-12-30T01:54:24.366961+00:00",
+  "3774860": "2026-12-30T01:54:24.366961+00:00",
+  "4441950": "2026-12-30T01:54:24.366961+00:00",
+  "3074980": "2026-12-30T01:54:24.366961+00:00",
+  "4113160": "2026-12-30T01:54:24.366961+00:00",
+  "1468110": "2026-12-30T01:54:24.366961+00:00",
+  "4353330": "2026-12-30T01:54:24.366961+00:00",
+  "2537650": "2026-12-30T01:54:24.366961+00:00",
+  "4193590": "2026-12-30T01:54:24.366961+00:00",
+  "2707670": "2026-12-30T01:54:24.366961+00:00",
+  "4433220": "2026-12-30T01:54:24.366961+00:00",
+  "1684370": "2026-12-30T01:54:24.366961+00:00",
+  "2304360": "2026-12-30T01:54:24.366961+00:00",
+  "2921580": "2026-12-30T01:54:24.366961+00:00",
+  "3332120": "2026-12-30T01:54:24.366961+00:00",
+  "2976030": "2026-12-30T01:54:24.366961+00:00",
+  "2636460": "2026-12-30T01:54:24.366961+00:00",
+  "2938800": "2026-12-30T01:54:24.366961+00:00",
+  "1941640": "2026-12-30T01:54:24.366961+00:00",
+  "4055780": "2026-12-30T01:54:24.366961+00:00",
+  "3746560": "2026-12-30T01:54:24.366961+00:00",
+  "2396760": "2026-12-30T01:54:24.366961+00:00",
+  "1261370": "2026-12-30T01:54:24.366961+00:00",
+  "5117520": "2026-12-30T01:54:24.366961+00:00",
+  "5107900": "2026-12-30T01:54:24.366961+00:00",
+  "2605900": "2026-12-30T01:54:24.366961+00:00",
+  "5092080": "2026-12-30T01:54:24.366961+00:00",
+  "3209950": "2026-12-30T01:54:24.366961+00:00",
+  "4620600": "2026-12-30T01:54:24.366961+00:00",
   "5517850": "2026-12-29T03:03:47.228418+00:00",
-  "3970880": "2026-12-27T01:50:08.119142+00:00",
-  "2174060": "2026-12-29T03:03:47.228418+00:00",
-  "2590330": "2026-12-27T01:50:08.119142+00:00",
+  "2058960": "2026-12-30T01:54:24.366961+00:00",
+  "3970880": "2026-12-30T01:54:24.366961+00:00",
   "4787210": "2026-12-29T03:03:47.228418+00:00",
-  "3429280": "2026-12-27T01:50:08.119142+00:00",
-  "3547910": "2026-12-27T01:50:08.119142+00:00",
-  "2139040": "2026-12-27T01:50:08.119142+00:00",
-  "4216840": "2026-12-27T01:50:08.119142+00:00",
-  "4158980": "2026-12-27T01:50:08.119142+00:00",
-  "1668340": "2026-12-27T01:50:08.119142+00:00",
-  "3613860": "2026-12-27T01:50:08.119142+00:00",
   "4374390": "2026-12-29T03:03:47.228418+00:00",
-  "4704920": "2026-12-27T01:50:08.119142+00:00",
-  "1325580": "2026-12-27T01:50:08.119142+00:00",
-  "2118890": "2026-12-27T01:50:08.119142+00:00",
-  "1847180": "2026-12-27T01:50:08.119142+00:00",
+  "2174060": "2026-12-29T03:03:47.228418+00:00",
+  "2590330": "2026-12-30T01:54:24.366961+00:00",
+  "3429280": "2026-12-30T01:54:24.366961+00:00",
+  "3547910": "2026-12-30T01:54:24.366961+00:00",
+  "2139040": "2026-12-30T01:54:24.366961+00:00",
+  "4216840": "2026-12-30T01:54:24.366961+00:00",
+  "1668340": "2026-12-30T01:54:24.366961+00:00",
+  "4158980": "2026-12-30T01:54:24.366961+00:00",
+  "3613860": "2026-12-30T01:54:24.366961+00:00",
+  "4704920": "2026-12-30T01:54:24.366961+00:00",
+  "1325580": "2026-12-30T01:54:24.366961+00:00",
+  "2118890": "2026-12-30T01:54:24.366961+00:00",
+  "1847180": "2026-12-30T01:54:24.366961+00:00",
   "3523850": "2026-12-29T03:03:47.228418+00:00",
-  "3988530": "2026-12-27T01:50:08.119142+00:00",
-  "4096150": "2026-12-27T01:50:08.119142+00:00",
+  "3988530": "2026-12-30T01:54:24.366961+00:00",
+  "4096150": "2026-12-30T01:54:24.366961+00:00",
   "2329070": "2026-12-29T03:03:47.228418+00:00",
-  "4247260": "2026-12-27T01:50:08.119142+00:00",
-  "3630010": "2026-12-27T01:50:08.119142+00:00",
-  "3153700": "2026-12-27T01:50:08.119142+00:00",
-  "3013600": "2026-12-29T03:03:47.228418+00:00",
   "5439750": "2026-12-29T03:03:47.228418+00:00",
-  "3404880": "2026-12-27T01:50:08.119142+00:00",
-  "847720": "2026-12-27T01:50:08.119142+00:00",
-  "4588510": "2026-12-27T01:50:08.119142+00:00",
+  "4247260": "2026-12-30T01:54:24.366961+00:00",
+  "3630010": "2026-12-30T01:54:24.366961+00:00",
+  "3153700": "2026-12-30T01:54:24.366961+00:00",
+  "3013600": "2026-12-29T03:03:47.228418+00:00",
+  "3404880": "2026-12-30T01:54:24.366961+00:00",
+  "847720": "2026-12-30T01:54:24.366961+00:00",
+  "4588510": "2026-12-30T01:54:24.366961+00:00",
   "5100450": "2026-12-29T03:03:47.228418+00:00",
   "3474070": "2026-12-29T03:03:47.228418+00:00",
-  "2275010": "2026-12-27T01:50:08.119142+00:00",
+  "2275010": "2026-12-30T01:54:24.366961+00:00",
   "3377830": "2026-12-29T03:03:47.228418+00:00",
-  "3323210": "2026-12-29T03:03:47.228418+00:00",
   "5327580": "2026-12-29T03:03:47.228418+00:00",
+  "3323210": "2026-12-29T03:03:47.228418+00:00",
+  "5285870": "2026-12-29T03:03:47.228418+00:00",
   "3948470": "2026-12-29T03:03:47.228418+00:00",
   "473750": "2026-12-29T03:03:47.228418+00:00",
-  "5285870": "2026-12-29T03:03:47.228418+00:00",
   "4508230": "2026-12-29T03:03:47.228418+00:00",
   "2507690": "2026-12-29T03:03:47.228418+00:00",
-  "3128360": "2026-12-29T03:03:47.228418+00:00",
   "4591520": "2026-12-29T03:03:47.228418+00:00",
+  "3128360": "2026-12-29T03:03:47.228418+00:00",
   "1292510": "2026-12-29T03:03:47.228418+00:00",
+  "5380800": "2026-12-29T03:03:47.228418+00:00",
   "3151140": "2026-12-29T03:03:47.228418+00:00",
   "4882500": "2026-12-29T03:03:47.228418+00:00",
-  "5818620": "2026-12-29T03:03:47.228418+00:00",
-  "5380800": "2026-12-29T03:03:47.228418+00:00",
   "1368180": "2026-12-29T03:03:47.228418+00:00",
-  "1472730": "2026-12-29T03:03:47.228418+00:00",
-  "2999040": "2026-12-29T03:03:47.228418+00:00",
   "748810": "2026-12-29T03:03:47.228418+00:00",
   "3471750": "2026-12-29T03:03:47.228418+00:00",
-  "3710560": "2026-12-29T03:03:47.228418+00:00",
   "4425090": "2026-12-29T03:03:47.228418+00:00",
+  "4221820": "2026-12-29T03:03:47.228418+00:00",
+  "1472730": "2026-12-29T03:03:47.228418+00:00",
+  "2999040": "2026-12-29T03:03:47.228418+00:00",
+  "3710560": "2026-12-29T03:03:47.228418+00:00",
   "2218540": "2026-12-29T03:03:47.228418+00:00",
   "2271150": "2026-12-29T03:03:47.228418+00:00",
-  "4221820": "2026-12-29T03:03:47.228418+00:00",
+  "5609230": "2026-12-29T03:03:47.228418+00:00",
   "1889700": "2026-12-29T03:03:47.228418+00:00",
+  "2667460": "2026-12-29T03:03:47.228418+00:00",
   "1188870": "2026-12-29T03:03:47.228418+00:00",
   "2642390": "2026-12-29T03:03:47.228418+00:00",
-  "2667460": "2026-12-29T03:03:47.228418+00:00",
   "1725980": "2026-12-29T03:03:47.228418+00:00",
   "1876420": "2026-12-29T03:03:47.228418+00:00",
-  "5609230": "2026-12-29T03:03:47.228418+00:00",
   "4089520": "2026-12-29T03:03:47.228418+00:00",
   "3488690": "2026-12-29T03:03:47.228418+00:00",
   "3485580": "2026-12-29T03:03:47.228418+00:00",
@@ -23929,28 +23894,27 @@
   "5173880": "2026-12-29T03:03:47.228418+00:00",
   "4843910": "2026-12-29T03:03:47.228418+00:00",
   "3866080": "2026-12-29T03:03:47.228418+00:00",
-  "2427530": "2026-12-29T03:03:47.228418+00:00",
+  "5337750": "2026-12-29T03:03:47.228418+00:00",
   "3182050": "2026-12-29T03:03:47.228418+00:00",
+  "2427530": "2026-12-29T03:03:47.228418+00:00",
   "2541930": "2026-12-29T03:03:47.228418+00:00",
-  "1865770": "2026-12-29T03:03:47.228418+00:00",
   "3832660": "2026-12-29T03:03:47.228418+00:00",
+  "1865770": "2026-12-29T03:03:47.228418+00:00",
   "2714930": "2026-12-29T03:03:47.228418+00:00",
   "2597200": "2026-12-29T03:03:47.228418+00:00",
-  "4203890": "2026-12-29T03:03:47.228418+00:00",
   "4989380": "2026-12-29T03:03:47.228418+00:00",
-  "4003030": "2026-12-29T03:03:47.228418+00:00",
+  "4203890": "2026-12-29T03:03:47.228418+00:00",
   "2470990": "2026-12-29T03:03:47.228418+00:00",
+  "4003030": "2026-12-29T03:03:47.228418+00:00",
   "2175890": "2026-12-29T03:03:47.228418+00:00",
   "3797460": "2026-12-29T03:03:47.228418+00:00",
-  "1858700": "2026-12-29T03:03:47.228418+00:00",
   "4556190": "2026-12-29T03:03:47.228418+00:00",
-  "4572060": "2026-12-27T01:50:08.119142+00:00",
-  "5337750": "2026-12-29T03:03:47.228418+00:00",
+  "4572060": "2026-12-30T01:54:24.366961+00:00",
+  "1858700": "2026-12-29T03:03:47.228418+00:00",
   "5235740": "2026-12-29T03:03:47.228418+00:00",
   "2287780": "2026-12-29T03:03:47.228418+00:00",
   "1425660": "2026-12-29T03:03:47.228418+00:00",
   "5208530": "2026-12-29T03:03:47.228418+00:00",
-  "3800200": "2026-12-29T03:03:47.228418+00:00",
   "4144090": "2026-12-29T03:03:47.228418+00:00",
   "2707980": "2026-12-29T03:03:47.228418+00:00",
   "4314170": "2026-12-07T02:18:18.002900+00:00",
